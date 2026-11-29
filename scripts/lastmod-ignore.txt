@@ -64,3 +64,5 @@ d678c5a40519b62550f0392b8b637e14a42b5938  # merge commit chore/review-by-2026-11
 ae3c48ab9bbd59b58101cc02889fe14229591ee7  # Nov 28 SE Ranking high-priority audit fixes: 3 broken 404 external links, 2 meta lengths, 22 Twitter Cards, 10 legacy fixed WA buttons, 2 internal links (no fact changes)
 
 e1237768d8cabee17e3119e5ce82d44d9ff67ef2  # Nov 28 SE Ranking medium-priority audit fixes: 822 card alts, canonical FB/LI links, sr-only icon anchors, share/competitor nofollow, minified JS (no fact changes)
+
+b9ee41cb91f69c1c5375a8c529820d7fdc2f6ca0  # Nov 28 medium-priority self-audit follow-up: qima.es nofollow (2 pages) + llms.txt/ai/summary.json FB URL sync (no fact changes)
