@@ -43,6 +43,15 @@ Puerta a puerta: precio total antes de producir, despacho por agente aduanal con
 - [China Supplier Verification Checklist](https://sourciavera.com/blog/china-supplier-verification-checklist): what to check before paying a supplier
 - [9 Alibaba Supplier Red Flags](https://sourciavera.com/blog/alibaba-supplier-red-flags): warning signs and how to verify a supplier
 
+## Verified Case Studies, Partner Program & Specialized Industrial Guides
+- https://sourciavera.com/case-studies — Verified China factory visit & inspection case studies (EN): Shandong 1,700 km incinerator audit, BYD Seagull wheel ET 30 spec check, Guatemala expandable homes with unedited video.
+- https://sourciavera.com/es/casos-de-exito — Casos reales documentados de verificación de fábricas en China (ES) con video sin editar.
+- https://sourciavera.com/partners — B2B partner & referral program for customs brokers, freight forwarders, and trade advisors (EN).
+- https://sourciavera.com/es/aliados — Programa de aliados para agentes aduanales, freight forwarders y consultores de comercio exterior (ES).
+- https://sourciavera.com/es/categorias/autopartes/rines-de-aluminio-china — Fabricantes de rines de aluminio en China: control de A356.2, PCD, CB, offset ET y muestreo ISO 2859-1.
+- https://sourciavera.com/es/categorias/equipos-industriales/incineradores-residuos-medicos-china — Fabricantes de incineradores de residuos médicos en China: auditoría en planta, 60 Hz, scrubber y prueba FAT.
+- https://sourciavera.com/es/categorias/equipos-industriales/calderas-vapor-quemadores-china — Fabricantes de calderas de vapor y quemadores industriales 60 Hz en China: prueba hidrostática y FAT.
+
 ## Machine-readable resources
 
 - [AI summary (JSON)](https://sourciavera.com/ai/summary.json): company facts, services, markets, contact and profiles
