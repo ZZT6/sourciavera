@@ -4,7 +4,8 @@
 
   <!-- Home and core pages (EN) -->
   <url><loc>https://sourciavera.com/</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://sourciavera.com/about</loc><lastmod>2026-10-29</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sourciavera.com/about</loc><lastmod>2026-12-04</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sourciavera.com/case-studies</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://sourciavera.com/china-sourcing-agent</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://sourciavera.com/china-sourcing-process</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://sourciavera.com/contact</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
@@ -14,6 +15,7 @@
   <url><loc>https://sourciavera.com/import-glossary</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://sourciavera.com/inspection-standards</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/live-video-factory-verification</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://sourciavera.com/partners</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://sourciavera.com/press</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://sourciavera.com/privacy</loc><lastmod>2026-10-16</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://sourciavera.com/sample-report</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -78,12 +80,12 @@
   <url><loc>https://sourciavera.com/blog/chinese-supplier-changed-bank-account-bec-scam-verification</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/chinese-supplier-quotation-red-flags-b2b-buyers</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/custom-mold-tooling-ownership-chinese-factory-risks</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sourciavera.com/blog/deposit-protection-balance-payment-control-china-equipment</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/deposit-protection-balance-payment-control-china-equipment</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/direct-alibaba-or-sourciavera-transparent-sourcing</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/documents-to-request-chinese-manufacturer</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/does-ce-or-iso-certificate-replace-pre-shipment-inspection-china</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/dpi-vs-psi-vs-container-loading-inspection-china</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sourciavera.com/blog/factory-acceptance-test-fat-checklist-industrial-equipment-china</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/factory-acceptance-test-fat-checklist-industrial-equipment-china</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/factory-acceptance-test-fat-industrial-equipment-china</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/factory-audit-before-importing-mexico</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/factory-supervision-companies-china-spanish-compared</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -132,6 +134,7 @@
   <url><loc>https://sourciavera.com/blog/sourcing-led-auto-parts-from-china</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/squishy-toys-wholesale-china-mexico</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/things-to-check-before-paying-supplier-deposit</loc><lastmod>2026-10-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/top-10-defects-chinese-industrial-equipment-pre-shipment-check</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/trading-company-vs-factory</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/us-cbp-foreign-importer-of-record-rule-ctpat-january-5-2027-what-importers-check</loc><lastmod>2026-11-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/us-cbp-proposed-rule-low-value-imports-arrival-filing-bond-china-suppliers</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -151,8 +154,10 @@
 
   <!-- Home and core pages (ES) -->
   <url><loc>https://sourciavera.com/es</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://sourciavera.com/es/about</loc><lastmod>2026-10-29</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sourciavera.com/es/about</loc><lastmod>2026-12-04</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
   <url><loc>https://sourciavera.com/es/agente-de-compras-china</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://sourciavera.com/es/aliados</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://sourciavera.com/es/casos-de-exito</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://sourciavera.com/es/como-elegir</loc><lastmod>2026-10-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/es/contacto</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://sourciavera.com/es/datos/autopartes-china-mexico-importaciones-reforma-arancelaria-2026</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -179,31 +184,34 @@
 
   <!-- Product categories (ES) -->
   <url><loc>https://sourciavera.com/es/categorias</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://sourciavera.com/es/categorias/autopartes</loc><lastmod>2026-10-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sourciavera.com/es/categorias/autopartes</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sourciavera.com/es/categorias/autopartes/rines-de-aluminio-china</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://sourciavera.com/es/categorias/construccion</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://sourciavera.com/es/categorias/empaques-bebidas</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://sourciavera.com/es/categorias/equipos-industriales</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sourciavera.com/es/categorias/equipos-industriales</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sourciavera.com/es/categorias/equipos-industriales/calderas-vapor-quemadores-china</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://sourciavera.com/es/categorias/equipos-industriales/incineradores-residuos-medicos-china</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://sourciavera.com/es/categorias/insignias-medallas-llaveros</loc><lastmod>2026-10-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://sourciavera.com/es/categorias/squishies</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
   <!-- Blog (ES) -->
   <url><loc>https://sourciavera.com/blog/es</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://sourciavera.com/blog/es/10-defectos-comunes-autopartes-china-antes-de-embarcar</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/es/10-defectos-comunes-autopartes-china-antes-de-embarcar</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/5-cosas-videollamada-revela-fotos-no</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sourciavera.com/blog/es/6-verificaciones-calidad-autopartes-antes-embarque</loc><lastmod>2026-11-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/es/6-verificaciones-calidad-autopartes-antes-embarque</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/7-preguntas-antes-transferir-dinero-proveedor-alibaba</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/8-documentos-solicitar-fabricante-chino</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/agente-independiente-vs-empresa-sourcing</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/alibaba-confiable</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/antes-fabricar-hardware-en-china</loc><lastmod>2026-10-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sourciavera.com/blog/es/anticipo-30-alibaba-vendedor-desaparecio-incinerador-shandong-panama</loc><lastmod>2026-11-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/es/anticipo-30-alibaba-vendedor-desaparecio-incinerador-shandong-panama</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/aranceles-1463-fracciones-caida-28-importaciones-carga-aerea-china-mexico-2026</loc><lastmod>2026-11-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/auditoria-fabrica-antes-importar-mexico</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/autos-chinos-america-latina-argentina-mexico-brasil-rutas-distintas-byd</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/cajas-bebidas-tetra-pak-china-llenado-manual-imposible</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/cantidad-minima-de-pedido-importar-de-china</loc><lastmod>2026-10-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/caso-casas-expandibles-guatemala</loc><lastmod>2026-10-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sourciavera.com/blog/es/caso-verificacion-llanta-refaccion-byd-seagull</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/es/caso-verificacion-llanta-refaccion-byd-seagull</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/cbp-importador-de-registro-extranjero-ctpat-5-enero-2027-que-revisar-empresas-mexico</loc><lastmod>2026-11-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/china-baterias-reembolso-iva-exportacion-6-por-ciento-cero-enero-2027-compradores</loc><lastmod>2026-10-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/china-controles-exportacion-baterias-litio-grafito-suspension-10-noviembre-2026</loc><lastmod>2026-11-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -214,7 +222,7 @@
   <url><loc>https://sourciavera.com/blog/es/como-comprar-al-por-mayor-de-una-fabrica</loc><lastmod>2026-10-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/como-encontrar-agente-de-compras-china</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/como-encontrar-proveedores-chinos-confiables</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sourciavera.com/blog/es/como-importar-autopartes-de-china-a-mexico</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/es/como-importar-autopartes-de-china-a-mexico</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/como-optimizar-tamano-cajas-maximizar-espacio-contenedor-china</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/como-pagar-proveedor-chino-transferencia-trade-assurance-carta-de-credito</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/como-preparar-checklist-inspeccion-calidad-china-paso-a-paso</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -231,6 +239,7 @@
   <url><loc>https://sourciavera.com/blog/es/cuando-proveedor-chino-dice-no-hay-problema</loc><lastmod>2026-10-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/cuantos-proveedores-contactar-china-comparar</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/deficit-comercial-mexico-china-enero-septiembre-2026-viaje-sheinbaum-shenzhen-que-revisar</loc><lastmod>2026-11-13</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/es/despacho-de-aduanas-mexico-china-documentos-antes-del-embarque</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/diferencia-set-pieza-moq-alibaba</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/elecciones-eeuu-tmec-ebrard-sheinbaum-xi-apec-que-cambia-para-importar-de-china</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/empresas-inspeccion-china-comparativa-latinoamerica</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -242,7 +251,7 @@
   <url><loc>https://sourciavera.com/blog/es/ficha-tecnica-especificacion-cotizar-proveedor-chino-que-incluir</loc><lastmod>2026-10-28</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/flete-asia-mexico-sube-5-6-septiembre-2026-como-proteger-su-pedido</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/fob-exw-cif-ddp-cotizacion-proveedor-chino</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sourciavera.com/blog/es/fraccion-arancelaria-codigo-hs-proveedor-chino-mexico-que-pedir</loc><lastmod>2026-10-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/es/fraccion-arancelaria-codigo-hs-proveedor-chino-mexico-que-pedir</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/glosario-terminos-verificacion</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://sourciavera.com/blog/es/guia-estafas-piezas-led-alibaba</loc><lastmod>2026-10-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/guia-terminologia-autopartes-mexico</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -258,7 +267,7 @@
   <url><loc>https://sourciavera.com/blog/es/mejores-plataformas-de-dropshipping</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/mexico-aduanas-certificados-de-molino-acero-firmas-sellos-importadores</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/mexico-arancel-cero-partes-ensamble-vehiculos-quien-aplica</loc><lastmod>2026-10-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sourciavera.com/blog/es/mexico-mve-manifestacion-valor-electronica-fechas-importadores-china</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/es/mexico-mve-manifestacion-valor-electronica-fechas-importadores-china</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/mexico-permiso-previo-partes-ensamble-fraccion-9803-armadoras-lineamientos-snice</loc><lastmod>2026-10-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/mexico-reforma-ley-aduanera-embargo-mercancia-subvaluada-importadores</loc><lastmod>2026-10-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/mexico-retira-proveedores-acero-asia-plantas-inexistentes-que-revisar</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -277,7 +286,7 @@
   <url><loc>https://sourciavera.com/blog/es/producto-defectuoso-pedido-china-como-documentar-reclamo-proveedor</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/productos-mas-importados-china-mexico-guangzhou</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/proveedor-chino-cambio-cuenta-bancaria-como-verificar-estafa</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sourciavera.com/blog/es/prueba-aceptacion-fabrica-fat-maquinaria-china-guia</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/es/prueba-aceptacion-fabrica-fat-maquinaria-china-guia</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/puerto-chancay-dos-anos-340000-teu-ruta-directa-23-dias-que-revisar-importadores</loc><lastmod>2026-11-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/que-es-certificacion-inmetro-brasil-importar-de-china</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/que-verificar-antes-pagar-deposito-proveedor-china</loc><lastmod>2026-10-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -286,7 +295,7 @@
   <url><loc>https://sourciavera.com/blog/es/se-puede-hacer-dropshipping-con-alibaba</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/seguro-de-carga-embarque-china-quien-contrata-que-cubre</loc><lastmod>2026-10-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/senales-alerta-proveedor</loc><lastmod>2026-10-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://sourciavera.com/blog/es/senales-fabrica-trading-company</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://sourciavera.com/blog/es/senales-fabrica-trading-company</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/software-no-resuelve-productos-falsificados</loc><lastmod>2026-10-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/sourcing-transparente-alibaba-o-sourciavera</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://sourciavera.com/blog/es/squishies-mexico-por-mayoreo-china</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
