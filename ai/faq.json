@@ -4,14 +4,29 @@
     "name": "SourciaVera",
     "url": "https://sourciavera.com"
   },
-  "updated": "2026-11-13",
+  "updated": "2026-12-04",
   "note": "Questions and answers copied from the FAQPage markup of the site's non-blog pages. Blog articles carry their own FAQ sections.",
   "counts": {
-    "en": 64,
-    "es": 59
+    "en": 96,
+    "es": 96
   },
   "faq": {
     "en": [
+      {
+        "question": "Are the factory visits and cases shown here real client engagements?",
+        "answer": "Yes. Every case documented on this page comes from an actual factory visit, technical check, or procurement assignment handled by our Guangzhou-based team. Client company names, supplier identities, and confidential commercial terms are masked to protect buyer privacy.",
+        "source": "https://sourciavera.com/case-studies"
+      },
+      {
+        "question": "What evidence do I receive after an on-site factory verification?",
+        "answer": "On-site factory verification starts from $449 per visit with a written report delivered within 48 hours and unedited walkthrough video with our team on camera. Pre-shipment inspection is $399 per man-day, full factory audit is $499 per man-day, and all three on-site services qualify for 20% off after a detailed consultation.",
+        "source": "https://sourciavera.com/case-studies"
+      },
+      {
+        "question": "Can I start with a lower-cost check before booking a factory visit?",
+        "answer": "Yes. A $49 remote supplier check delivers a written business license, registration, and factory-versus-trader assessment within 48 hours. You can also book a live video factory verification at $120 per hour (1-hour minimum) in English or Spanish via WhatsApp, Zoom, Google Meet, or Teams.",
+        "source": "https://sourciavera.com/case-studies"
+      },
       {
         "question": "What's the difference between OEM and ODM for auto parts?",
         "answer": "OEM means you supply the design and the factory builds dedicated tooling to your spec, typically 500 to 5,000+ units with a $2,000–$15,000 tooling deposit. ODM means the factory already owns the design and tooling and you put your brand on it, with MOQs closer to 100–300 units and little or no tooling cost.",
@@ -36,6 +51,116 @@
         "question": "How much does a factory verification cost?",
         "answer": "Factory verification starts at $449 per visit. Pre-shipment inspection runs $399 per man-day, and a full factory audit is $499 per man-day.",
         "source": "https://sourciavera.com/categories/auto-parts"
+      },
+      {
+        "question": "What defects do inspectors check on custom enamel pins and medals before shipment?",
+        "answer": "Inspectors verify mold sharpness, Pantone enamel color matching, plating finish without bubbles or peeling, back-clasp retention strength, dimensions against the approved golden sample, and individual polybag or card packaging under ISO 2859-1 AQL sampling before you pay the balance.",
+        "source": "https://sourciavera.com/categories/badges-medals-keychains"
+      },
+      {
+        "question": "How can I verify a Zhongshan or Guangdong metal craft factory before paying mold fees?",
+        "answer": "You can start with a $49 remote supplier check (48-hour report) to verify company registration and factory vs. trading company status, or book a $120/hour live video factory tour to inspect stamping presses, die-casting lines, and plating partners before wiring tooling deposits.",
+        "source": "https://sourciavera.com/categories/badges-medals-keychains"
+      },
+      {
+        "question": "What does a pre-shipment inspection for custom badges or keychains cost?",
+        "answer": "Pre-shipment inspection is $399 per man-day, and on-site factory verification starts at $449 per visit (both eligible for 20% off after detailed consultation). Each on-site visit includes unedited video with our team on camera and a written report within 48 hours.",
+        "source": "https://sourciavera.com/categories/badges-medals-keychains"
+      },
+      {
+        "question": "Can SourciaVera source custom metal crafts and manage production as well?",
+        "answer": "Yes. If you want end-to-end sourcing from factory selection through quality inspection and door-to-door shipping coordination, the sourcing commission is 10% of the order value, charged only after you confirm the order. You may also book inspection-only services.",
+        "source": "https://sourciavera.com/categories/badges-medals-keychains"
+      },
+      {
+        "question": "Can I fill Tetra Pak cartons manually if the factory pre-seals the top and bottom?",
+        "answer": "No. Aseptic Tetra Pak cartons require automatic filling machinery and cannot be filled by hand. Anyone can verify this directly with Chinese packaging factories; manual filling through a spout is not viable.",
+        "source": "https://sourciavera.com/categories/beverage-packaging"
+      },
+      {
+        "question": "Do cheaper gable-top milk cartons work without filling machines?",
+        "answer": "No. Even lower-cost pure PE gable-top milk cartons still require at least a semi-automatic top-sealing machine on site. Attempting pure manual filling through a small screw cap on pre-sealed cartons fails physically.",
+        "source": "https://sourciavera.com/categories/beverage-packaging"
+      },
+      {
+        "question": "What beverage packaging works if my operation is 100% manual?",
+        "answer": "Abandon the milk-carton shape and use screw-cap plastic bottles or wide-mouth containers. Workers fill the water, juice, or beverage first and twist the cap on afterward.",
+        "source": "https://sourciavera.com/categories/beverage-packaging"
+      },
+      {
+        "question": "Why are 10,000-piece custom beverage carton quotes so much higher than $0.05 per unit?",
+        "answer": "Unit prices of $0.03 to $0.07 apply at 100,000+ units per size. On 10,000-piece trial orders, setup waste and printing plates raise unit quotes to roughly $0.40 to $0.74 USD.",
+        "source": "https://sourciavera.com/categories/beverage-packaging"
+      },
+      {
+        "question": "What do you check during an on-site container house inspection in China?",
+        "answer": "We measure structural steel thickness with micrometers, inspect welds and galvanizing, verify wall panel insulation density, test the folding hinge cycle on camera, and confirm factory registration on GSXT. On-site factory verification starts at $449 per visit with unedited video and a written report in 48 hours.",
+        "source": "https://sourciavera.com/categories/construction"
+      },
+      {
+        "question": "How do I verify a Chinese steel structure or prefab supplier is a real factory?",
+        "answer": "Start with a $49 remote supplier check (48-hour written report) to verify business license scope, legal representative, and operating history. For orders requiring physical proof, book a $120/hour live video factory tour or an on-site visit starting at $449 with unedited video.",
+        "source": "https://sourciavera.com/categories/construction"
+      },
+      {
+        "question": "Can SourciaVera perform pre-shipment inspection before I wire the balance payment?",
+        "answer": "Yes. Pre-shipment inspection is $399 per man-day (20% off after detailed consultation). We check steel gauge, hardware completeness, waterproofing seals, packaging protection, and container loading quantities against your purchase order before you release the final balance.",
+        "source": "https://sourciavera.com/categories/construction"
+      },
+      {
+        "question": "Do I have to use SourciaVera as my sourcing agent to book a factory inspection?",
+        "answer": "No. You can hire SourciaVera strictly for remote verification ($49), live video verification ($120/hour), on-site factory verification (from $449), or pre-shipment inspection ($399/man-day). SourciaVera charges only the buyer and takes no factory commissions.",
+        "source": "https://sourciavera.com/categories/construction"
+      },
+      {
+        "question": "How much does a dual-shaft industrial shredder cost in China?",
+        "answer": "A standard type-600 dual-shaft shredder with two 15 kW motors (30 kW total) and a 4-meter conveyor belt serves as a reference between US$5,000 and 6,300 FOB at Chinese ports like Qingdao (as of November 2026). The price depends on blade steel quality (such as Cr12MoV vs 9CrSi), motor and gearbox brands, and customized 60 Hz electrical systems (such as 220 V or 440 V).",
+        "source": "https://sourciavera.com/categories/industrial-equipment"
+      },
+      {
+        "question": "What type of shredder is used for medical waste?",
+        "answer": "The dual-shaft shredder is the standard industrial choice for regulated medical waste because its low-speed, high-torque shearing cuts through bags, sharps boxes, dense plastics, and fabric without flinging infectious material or generating excessive heat. If local regulations require very fine particle size following autoclave sterilization, facilities pair it with a second-stage screening unit.",
+        "source": "https://sourciavera.com/categories/industrial-equipment"
+      },
+      {
+        "question": "Can the machine be manufactured for 220 V / 440 V and 60 Hz?",
+        "answer": "Yes. Chinese factories default to their domestic 380 V / 50 Hz grid, but for Mexico, Panama, and across the Americas, motors and control panels must be custom-wound for three-phase 60 Hz power (typically 220 V, 440 V, or 480 V). Custom motor winding and starter components typically add 4 to 5 working days to the manufacturing lead time.",
+        "source": "https://sourciavera.com/categories/industrial-equipment"
+      },
+      {
+        "question": "How can I tell if the supplier is a real factory or a trading company?",
+        "answer": "We audit the Chinese business license (营业执照) and national corporate database: the registered address reveals whether it is an industrial machine shop or an office cubicle, social-insurance employee headcounts show actual production scale, and the business scope indicates manufacturing vs trading. In addition, an unedited video walkthrough or on-site audit verifies physical machining and assembly bays.",
+        "source": "https://sourciavera.com/categories/industrial-equipment"
+      },
+      {
+        "question": "How long does manufacturing and shipping take to Mexico or Panama?",
+        "answer": "Manufacturing a standard type-600 shredder with customized 60 Hz motors takes 15 to 20 calendar days from receipt of deposit. Ocean transit time varies depending on the shipping line and direct port call schedule to Pacific gateways (such as Manzanillo, Lazaro Cardenas, or Balboa), typically ranging from 22 to 35 days on the water.",
+        "source": "https://sourciavera.com/categories/industrial-equipment"
+      },
+      {
+        "question": "Can we see the machine running before paying the final balance?",
+        "answer": "Yes, this is a non-negotiable step in our verification workflow. Before you release the final 70% payment, we inspect or record an unedited continuous video test run showing the motor running under load, the PLC auto-reverse feature engaging, and close-ups of the metal machine nameplate displaying serial numbers and verified voltage.",
+        "source": "https://sourciavera.com/categories/industrial-equipment"
+      },
+      {
+        "question": "What quality and safety points should I verify before importing squishy toys from China?",
+        "answer": "Check PU or TPR material odor, tear resistance, paint adhesion, slow-rising recovery, choking-hazard small parts, and required commercial labeling (such as NOM-050 in Mexico) or third-party lab test reports (EN 71 / ASTM F963) matching your target market before shipping.",
+        "source": "https://sourciavera.com/categories/squishy-toys"
+      },
+      {
+        "question": "How do I confirm a squishy toy supplier in China is a manufacturer and not a trading company?",
+        "answer": "Order a $49 remote supplier check to verify the business license scope on GSXT within 48 hours, or schedule a $120/hour live video tour to walk the foaming, molding, and painting workshops live. On-site factory verification starts at $449 with unedited video.",
+        "source": "https://sourciavera.com/categories/squishy-toys"
+      },
+      {
+        "question": "Can SourciaVera inspect my bulk squishy toy order before I release the balance payment?",
+        "answer": "Yes. Pre-shipment inspection is $399 per man-day (20% off after detailed consultation). We sample units using ISO 2859-1 AQL tables, test rebound and paint rub-off on unedited video, and verify carton counts and barcode labels before shipment.",
+        "source": "https://sourciavera.com/categories/squishy-toys"
+      },
+      {
+        "question": "Does SourciaVera handle customs clearance for squishy toys entering Mexico?",
+        "answer": "We coordinate door-to-door shipping, while customs clearance is performed by a licensed customs broker (agente aduanal con patente) in Mexico. Shipments are declared at true invoice value; importers with a padrón de importadores clear under their own name. If you do not yet hold a padrón, clearance can go through a licensed comercializadora (a registered Mexican trading company that acts as importer of record and issues a local CFDI invoice).",
+        "source": "https://sourciavera.com/categories/squishy-toys"
       },
       {
         "question": "How much does a sourcing agent in China charge?",
@@ -74,7 +199,7 @@
       },
       {
         "question": "Who handles customs clearance in Mexico?",
-        "answer": "A licensed customs broker (agente aduanal). If you have a Mexican importer registration (padrón de importadores), the goods are imported under your name so you can credit the VAT. We declare the real invoice value — no undervaluation.",
+        "answer": "A licensed customs broker (agente aduanal). If you have a Mexican importer registration (padrón de importadores), the goods are imported under your name so you can credit the VAT. If you do not yet hold a padrón, clearance can go through a licensed comercializadora (a registered Mexican trading company that acts as importer of record and issues a local CFDI invoice). We declare the real invoice value — no undervaluation.",
         "source": "https://sourciavera.com/china-sourcing-process"
       },
       {
@@ -86,6 +211,26 @@
         "question": "Does anyone from your team appear in the inspection video?",
         "answer": "Yes. We inspect on unedited video and appear on camera: the people you see in our inspection videos are on our team, about 30 people across purchasing, transport and logistics, and foreign trade.",
         "source": "https://sourciavera.com/china-sourcing-process"
+      },
+      {
+        "question": "How fast does SourciaVera reply to WhatsApp or form inquiries?",
+        "answer": "We reply within 24 hours in English or Spanish, with no commitment required. Our team operates from Guangzhou, China (UTC+8), and reviews your product requirements before sending a quote.",
+        "source": "https://sourciavera.com/contact"
+      },
+      {
+        "question": "What details should I include in my first inquiry?",
+        "answer": "Put your requirements in writing: the product name or reference link, estimated order quantity, destination country, and—if you already have a supplier—the Chinese company name, Alibaba link, or proforma invoice.",
+        "source": "https://sourciavera.com/contact"
+      },
+      {
+        "question": "Can I book only a factory verification or inspection without sourcing?",
+        "answer": "Yes. You can book a standalone remote check ($49, report in 48 hours), live video verification ($120/hour), on-site factory verification (from $449), or pre-shipment inspection ($399/man-day) with no obligation to use our sourcing service.",
+        "source": "https://sourciavera.com/contact"
+      },
+      {
+        "question": "Does SourciaVera accept commissions from Chinese factories?",
+        "answer": "No. We charge the client only and never take commissions or rebates from factories. All verification fees, inspection day rates, and sourcing commission terms (10% charged only when an order closes) are confirmed in writing upfront.",
+        "source": "https://sourciavera.com/contact"
       },
       {
         "question": "What are the main types of China verification and inspection providers?",
@@ -238,6 +383,21 @@
         "source": "https://sourciavera.com/live-video-factory-verification"
       },
       {
+        "question": "Does SourciaVera compete with customs brokers or freight forwarders?",
+        "answer": "No. SourciaVera operates on the China factory side: supplier vetting, live video checks, on-site factory audits, pre-shipment inspections, and procurement coordination. Customs clearance in the destination country is always handled by the buyer's licensed customs broker or freight forwarder.",
+        "source": "https://sourciavera.com/partners"
+      },
+      {
+        "question": "Who is the SourciaVera partner program designed for?",
+        "answer": "We collaborate with licensed customs brokers, freight forwarders, import consultants, and B2B trade educators in the US, Mexico, and Latin America whose clients import auto parts, industrial equipment, or building materials from China.",
+        "source": "https://sourciavera.com/partners"
+      },
+      {
+        "question": "Does a partner referral change SourciaVera's impartiality toward Chinese factories?",
+        "answer": "No. We never take commissions, kickbacks, or rebates from Chinese factories. Referral arrangements with client-side logistics or trade partners are agreed transparently in writing so inspection findings remain strictly independent.",
+        "source": "https://sourciavera.com/partners"
+      },
+      {
         "question": "Is this a real report?",
         "answer": "No. This page shows the structure of a factory verification report with example entries. The names, findings and numbers are illustrative and do not describe a real factory or client.",
         "source": "https://sourciavera.com/sample-report"
@@ -294,7 +454,7 @@
       },
       {
         "question": "How is the price for production supervision calculated?",
-        "answer": "We charge per man-day of factory visit: $399/day for pre-shipment quality inspection, $499/day for a full structured audit. For continuous supervision (multiple visits across production), total cost depends on the number of agreed visits and the distance from Guangzhou. Request a quote now — on that call, we define how many visits make sense for your specific order and give you a fixed budget.",
+        "answer": "We charge per man-day of factory visit: $399/man-day for pre-shipment quality inspection, $499/man-day for a full structured audit. For continuous supervision (multiple visits across production), total cost depends on the number of agreed visits and the distance from Guangzhou. Request a quote now — on that call, we define how many visits make sense for your specific order and give you a fixed budget.",
         "source": "https://sourciavera.com/supply-chain-supervision-china"
       },
       {
@@ -365,6 +525,36 @@
         "source": "https://sourciavera.com/es/agente-de-compras-china"
       },
       {
+        "question": "¿SourciaVera compite con agentes aduanales o freight forwarders en México y Latinoamérica?",
+        "answer": "No. Nuestro trabajo se concentra del lado de la fábrica en China: verificación de proveedores, videollamadas en planta, auditorías, inspección preembarque y compras. El despacho aduanal en su país siempre corresponde al agente aduanal autorizado o al forwarder del comprador.",
+        "source": "https://sourciavera.com/es/aliados"
+      },
+      {
+        "question": "¿Para quién está diseñado el programa de aliados de SourciaVera?",
+        "answer": "Colaboramos con agentes aduanales, freight forwarders, comercializadoras, consultores de comercio exterior y creadores de contenido de importación en México, Colombia, Chile, Panamá y EE. UU. cuyos clientes compran autopartes, maquinaria o materiales en China.",
+        "source": "https://sourciavera.com/es/aliados"
+      },
+      {
+        "question": "¿Una colaboración con aliados afecta la imparcialidad frente a las fábricas chinas?",
+        "answer": "No. Nunca cobramos comisiones ni sobornos a las fábricas en China. Cualquier esquema de colaboración o referencia con socios del lado del importador se acuerda por escrito con total transparencia, manteniendo reportes técnicos 100% independientes.",
+        "source": "https://sourciavera.com/es/aliados"
+      },
+      {
+        "question": "¿Las visitas a fábrica y casos mostrados en esta página son reales?",
+        "answer": "Sí. Cada caso documentado proviene de una visita presencial, verificación técnica o gestión de compra ejecutada por nuestro equipo con base en Guangzhou. Ocultamos nombres de clientes, datos de fábricas y condiciones comerciales confidenciales para proteger la privacidad de cada comprador.",
+        "source": "https://sourciavera.com/es/casos-de-exito"
+      },
+      {
+        "question": "¿Qué evidencias entrega SourciaVera tras una verificación presencial de fábrica?",
+        "answer": "La verificación presencial de fábrica parte de $449 por visita e incluye informe escrito en 48 horas y video sin editar con nuestro equipo en cámara. La inspección preembarque cuesta $399 por día-hombre y la auditoría completa $499 por día-hombre; los tres servicios presenciales tienen 20% de descuento tras consulta detallada.",
+        "source": "https://sourciavera.com/es/casos-de-exito"
+      },
+      {
+        "question": "¿Puedo empezar con una revisión más económica antes de contratar una visita a planta?",
+        "answer": "Sí. La revisión remota de proveedor cuesta $49 y entrega informe escrito en 48 horas sobre licencia comercial, fabricante frente a comercializadora y datos bancarios. También puede reservar una verificación por videollamada en vivo por $120 la hora (mínimo 1 hora) en español o inglés.",
+        "source": "https://sourciavera.com/es/casos-de-exito"
+      },
+      {
         "question": "¿Cuál es la diferencia entre OEM y ODM para autopartes?",
         "answer": "OEM significa que usted entrega el diseño y la fábrica construye una herramienta dedicada según su especificación, típicamente 500 a 5,000+ unidades con un depósito de herramienta de $2,000–$15,000. ODM significa que la fábrica ya es dueña del diseño y la herramienta y usted pone su marca, con MOQs más cercanos a 100–300 unidades y poco o ningún costo de herramienta.",
         "source": "https://sourciavera.com/es/categorias/autopartes"
@@ -390,6 +580,81 @@
         "source": "https://sourciavera.com/es/categorias/autopartes"
       },
       {
+        "question": "¿Cuál es el pedido mínimo habitual para importar rines de aluminio desde China?",
+        "answer": "Para diseños ya existentes en stock de fábrica (ODM), muchos fabricantes aceptan desde 40 a 60 piezas por medida y acabado para consolidar un contenedor de 20 pies (aproximadamente 320 a 450 rines según diámetro de 15\" a 20\"). Los moldes exclusivos OEM suelen exigir pedidos mayores y costo de herramental.",
+        "source": "https://sourciavera.com/es/categorias/autopartes/rines-de-aluminio-china"
+      },
+      {
+        "question": "¿Una inspección preembarque de $399 reemplaza pruebas destructivas JWL o VIA?",
+        "answer": "No. La inspección preembarque en planta ($399 por día-hombre) valida dimensiones con calibrador, acabado visual, peso, grabado en molde, pruebas de estanqueidad disponibles en fábrica y empaque. Las pruebas destructivas de impacto radial o fatiga en esquina requieren un laboratorio acreditado.",
+        "source": "https://sourciavera.com/es/categorias/autopartes/rines-de-aluminio-china"
+      },
+      {
+        "question": "¿Cómo verifican si un proveedor de rines en Alibaba es fundición real o comercializadora?",
+        "answer": "Cruzamos su código unificado chino de 18 dígitos (GSXT) en la revisión remota de $49 y confirmamos en videollamada ($120/h) o visita presencial ($449+) la presencia real de hornos de fusión, inyectoras de baja presión, tornos CNC y cabina de pintura en la dirección declarada.",
+        "source": "https://sourciavera.com/es/categorias/autopartes/rines-de-aluminio-china"
+      },
+      {
+        "question": "¿Una inspección de SourciaVera otorga estampa ASME U-Stamp o certificación local de calderas?",
+        "answer": "No. El estampado ASME y las inspecciones reglamentarias de recipientes sujetos a presión (como NOM-020-STPS en México) corresponden exclusivamente a inspectores autorizados y unidades verificadoras acreditadas. SourciaVera verifica la fábrica real en China, audita componentes 60 Hz, presencia pruebas hidrostáticas o de banco en taller y valida el embalaje antes de liberar el saldo.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales/calderas-vapor-quemadores-china"
+      },
+      {
+        "question": "¿Pueden verificar un solo quemador industrial antes de enviarlo por DHL o carga aérea?",
+        "answer": "Sí. Puede solicitar una videollamada en vivo en planta por $120/hora o una inspección preembarque presencial por $399 por día-hombre (20% de descuento tras consulta detallada) para confirmar voltaje 60 Hz, marcas reales de componentes, peso y empaque antes de liberar el envío aéreo.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales/calderas-vapor-quemadores-china"
+      },
+      {
+        "question": "¿Cómo se coordina la compra OEM con marca propia para distribuidores de calderas?",
+        "answer": "Validamos la capacidad técnica de la fábrica china, negociamos confidencialidad de marca y embalaje neutro u OEM, verificamos la muestra prototipo y supervisamos producción y pruebas antes del embarque bajo comisión transparente del 10% solo sobre pedidos cerrados.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales/calderas-vapor-quemadores-china"
+      },
+      {
+        "question": "¿SourciaVera certifica el cumplimiento de emisiones ambientales ante ministerios de salud o ambiente?",
+        "answer": "No. Las pruebas de chimenea y licencias ambientales en México, Panamá o Sudamérica son emitidas por laboratorios y autoridades locales tras la instalación en sitio. SourciaVera verifica en China que la fábrica exista y que los materiales, quemadores, espesores, voltaje 60 Hz y equipos de lavado coincidan con las especificaciones que usted contrató.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales/incineradores-residuos-medicos-china"
+      },
+      {
+        "question": "¿Cuánto cuesta auditar una fábrica de incineradores en Shandong antes de enviar el anticipo?",
+        "answer": "Puede iniciar con una revisión remota de documentos por $49 (informe en 48 h). La verificación presencial de fábrica parte de $449 (48 h con video sin editar) y la inspección preembarque / FAT cuesta $399 por día-hombre, con 20% de descuento tras consulta detallada; fuera de Guangzhou y alrededores se cotiza traslado por separado.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales/incineradores-residuos-medicos-china"
+      },
+      {
+        "question": "¿Pueden coordinar la compra completa y consolidar repuestos o trituradoras junto con el incinerador?",
+        "answer": "Sí. Si desea delegar selección de planta, negociación técnica, control de producción y coordinación de embarque, nuestro servicio de agente de compras cobra 10% transparente al cerrar el pedido, sin recibir comisiones de ninguna fábrica.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales/incineradores-residuos-medicos-china"
+      },
+      {
+        "question": "¿Cuánto cuesta una trituradora industrial de doble eje en China?",
+        "answer": "Una trituradora de doble eje tipo 600 con dos motores de 15 kW (30 kW en total) y banda transportadora de 4 metros se sitúa como referencia entre US$5,000 y 6,300 FOB en puertos de China como Qingdao (a noviembre de 2026). El precio varía según la calidad del acero de las cuchillas (como Cr12MoV o 9CrSi), la marca de motores y reductores, y el voltaje especial requerido (como 220 V o 440 V a 60 Hz).",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales"
+      },
+      {
+        "question": "¿Qué tipo de trituradora se utiliza para residuos hospitalarios?",
+        "answer": "La trituradora de doble eje es el estándar industrial para residuos hospitalarios (RPBI) debido a su alto torque a baja velocidad, que permite cortar bolsas, contenedores punzocortantes, plásticos y textiles sin que el material patológico salpique ni se caliente en exceso. Si la normativa local exige una reducción de tamaño muy fina tras la esterilización, suele integrarse una segunda etapa con criba.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales"
+      },
+      {
+        "question": "¿Pueden fabricar la máquina para 220 V / 440 V y 60 Hz?",
+        "answer": "Sí. Las fábricas chinas configuran comúnmente sus equipos para el estándar doméstico de 380 V y 50 Hz, pero para México, Panamá y el resto de Latinoamérica es indispensable solicitar bobinados de motor y arrancadores especiales trifásicos a 60 Hz (comúnmente 220 V, 440 V o 480 V). Esta personalización suele agregar entre 4 y 5 días al plazo de fabricación.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales"
+      },
+      {
+        "question": "¿Cómo saber si el proveedor es un fabricante real o un intermediario?",
+        "answer": "Revisamos la licencia comercial oficial china (营业执照) y el registro unificado: el domicilio fiscal revela si se trata de un taller industrial o una oficina en un edificio corporativo, el número de empleados inscritos en la seguridad social indica la escala real y el giro comercial muestra si son fabricantes mecánicos o comercializadoras generales. Además, una videollamada o inspección presencial confirma los talleres de mecanizado y ensamblaje.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales"
+      },
+      {
+        "question": "¿Cuánto tiempo tarda la fabricación y el envío a México o Panamá?",
+        "answer": "El tiempo de fabricación para un equipo estándar tipo 600 con motores a 60 Hz oscila entre 15 y 20 días hábiles a partir de la confirmación del anticipo. El tiempo de tránsito marítimo varía según la naviera y la ruta exacta hacia puertos del Pacífico (como Manzanillo, Lázaro Cárdenas o Balboa), oscilando comúnmente entre 22 y 35 días de navegación.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales"
+      },
+      {
+        "question": "¿Podemos ver la máquina funcionando antes de pagar el saldo?",
+        "answer": "Sí, es parte esencial de nuestro protocolo de verificación. Antes de liberar el 70 % restante del pago, exigimos o grabamos una prueba en video continuo y sin cortes donde se prueba el motor, el sistema de inversión automática del PLC y la trituración de material de prueba, enfocando la placa técnica con los números de serie y las especificaciones de voltaje.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales"
+      },
+      {
         "question": "¿Cuáles son los tipos principales de proveedores de verificación e inspección en China?",
         "answer": "Hay tres comunes: grandes empresas internacionales de inspección, empresas locales chinas de inspección, y agentes de compras o intermediarios individuales. Cambian en idioma de atención, transparencia de precios, forma de cobrar, si usted recibe video, seguimiento continuo y qué tan bien atienden pedidos pequeños.",
         "source": "https://sourciavera.com/es/como-elegir"
@@ -413,6 +678,26 @@
         "question": "¿En qué casos SourciaVera no es la mejor opción?",
         "answer": "Si necesita pruebas de laboratorio, certificados internacionales o un informe de inspección acreditado, una gran empresa de inspección o un laboratorio es una mejor opción.",
         "source": "https://sourciavera.com/es/como-elegir"
+      },
+      {
+        "question": "¿En cuánto tiempo responden una consulta por WhatsApp o formulario?",
+        "answer": "Respondemos en menos de 24 horas en español o inglés, sin compromiso. Nuestro equipo trabaja desde Guangzhou, China (UTC+8), y revisa cada consulta con el detalle técnico de su producto antes de cotizar.",
+        "source": "https://sourciavera.com/es/contacto"
+      },
+      {
+        "question": "¿Qué información conviene enviar en el primer mensaje?",
+        "answer": "Para darle una respuesta precisa desde el primer contacto, envíe por escrito el producto o enlace de referencia, la cantidad estimada, el país de destino y, si ya tiene proveedor, su nombre en chino o enlace de Alibaba.",
+        "source": "https://sourciavera.com/es/contacto"
+      },
+      {
+        "question": "¿Puedo contratar solo la verificación o inspección sin usar el servicio de compras?",
+        "answer": "Sí. Puede solicitar únicamente la revisión remota ($49 USD, informe en 48 horas), la videollamada en vivo ($120 USD/hora), la verificación en sitio (desde $449 USD) o la inspección preembarque ($399 USD/día-hombre), sin contratar gestión de compras.",
+        "source": "https://sourciavera.com/es/contacto"
+      },
+      {
+        "question": "¿SourciaVera cobra comisiones a las fábricas en China?",
+        "answer": "No. Solo cobramos al cliente y no aceptamos comisiones ni pagos de las fábricas. Todas las tarifas de verificación, inspección y comisión de compras (10% solo al cerrar pedido) se acuerdan por escrito antes de comenzar.",
+        "source": "https://sourciavera.com/es/contacto"
       },
       {
         "question": "¿Reciben comisiones o descuentos de las fábricas?",
@@ -485,6 +770,26 @@
         "source": "https://sourciavera.com/es/informe-de-ejemplo"
       },
       {
+        "question": "¿Cuál es la cantidad mínima para fabricar lotes pequeños en China con SourciaVera?",
+        "answer": "Trabajamos con fábricas chinas que aceptan pedidos personalizados desde 50 hasta 500 unidades según el producto y el proceso de fabricación. Validamos el mínimo real (MOQ), el costo de molde o personalización y el precio directo de fábrica antes de que usted pague un anticipo.",
+        "source": "https://sourciavera.com/es/lotes-pequenos"
+      },
+      {
+        "question": "¿Cómo cobra SourciaVera el servicio de compras para lotes pequeños?",
+        "answer": "La comisión de compras es del 10% sobre el valor del pedido y solo se cobra cuando usted confirma la operación. Si únicamente necesita verificar una fábrica que ya encontró, puede contratar la revisión remota de $49, videollamada de $120 por hora o visita presencial desde $449.",
+        "source": "https://sourciavera.com/es/lotes-pequenos"
+      },
+      {
+        "question": "¿Cómo se controla la calidad en un pedido de 50 a 500 unidades antes del embarque?",
+        "answer": "Antes de liberar el saldo final, realizamos inspección preembarque ($399 por día-hombre, con 20% de descuento tras consulta detallada) siguiendo tablas ISO 2859-1 AQL, con video sin editar y nosotros en cámara revisando medidas, acabado, empaque y etiquetas.",
+        "source": "https://sourciavera.com/es/lotes-pequenos"
+      },
+      {
+        "question": "¿Cómo funciona el envío puerta a puerta hacia México y otros países de Latinoamérica?",
+        "answer": "En México cotizamos el total puerta a puerta antes de producir, con despacho por agente aduanal con patente y declaración al valor real de factura; si usted cuenta con padrón de importadores, importa a su nombre para acreditar IVA. Si usted aún no tiene padrón, el despacho puede hacerse mediante una comercializadora autorizada (empresa mexicana con padrón vigente que actúa como importador de registro y le emite factura local CFDI). En otros países coordinamos la entrega con agente aduanal autorizado.",
+        "source": "https://sourciavera.com/es/lotes-pequenos"
+      },
+      {
         "question": "¿Qué es el AQL en palabras simples?",
         "answer": "El AQL (nivel de calidad aceptable) es el límite de defectos acordado para una muestra de inspección. Si la muestra no tiene más defectos que el número de aceptación de esa clase, el lote pasa; si tiene el número de rechazo o más, el lote no pasa.",
         "source": "https://sourciavera.com/es/normas-de-inspeccion"
@@ -521,7 +826,7 @@
       },
       {
         "question": "¿Quién hace el despacho aduanal en México?",
-        "answer": "Un agente aduanal con patente. Si usted cuenta con padrón de importadores, la importación va a su nombre y puede acreditar el IVA. Declaramos el valor real de la factura: no hacemos subvaluación.",
+        "answer": "Un agente aduanal con patente. Si usted cuenta con padrón de importadores, la importación va a su nombre y puede acreditar el IVA. Si usted aún no tiene padrón, el despacho puede hacerse mediante una comercializadora autorizada (empresa mexicana con padrón vigente que actúa como importador de registro y le emite factura local CFDI). Declaramos el valor real de la factura: no hacemos subvaluación.",
         "source": "https://sourciavera.com/es/proceso-de-compra-china"
       },
       {
@@ -566,7 +871,7 @@
       },
       {
         "question": "¿Cómo se calcula el precio de la supervisión de producción?",
-        "answer": "Cobramos por hombre-día de visita en fábrica: $399/día para inspección de calidad pre-embarque, $499/día para auditoría estructurada completa. Para supervisión continua (varias visitas a lo largo de la producción), el costo total depende del número de visitas acordadas y la distancia desde Guangzhou. Consulte ahora — en esa llamada definimos cuántas visitas tiene sentido para su pedido específico y le damos un presupuesto fijo.",
+        "answer": "Cobramos por hombre-día de visita en fábrica: $399/día-hombre para inspección de calidad pre-embarque, $499/día-hombre para auditoría estructurada completa. Para supervisión continua (varias visitas a lo largo de la producción), el costo total depende del número de visitas acordadas y la distancia desde Guangzhou. Consulte ahora — en esa llamada definimos cuántas visitas tiene sentido para su pedido específico y le damos un presupuesto fijo.",
         "source": "https://sourciavera.com/es/supervision-fabricas-china"
       },
       {
@@ -623,6 +928,46 @@
         "question": "¿Necesito un agente aduanero para importar de China a Guatemala?",
         "answer": "Sí, para mercancías comerciales. La SAT indica que las mercancías comerciales, sea cual sea su valor, se declaran con un agente aduanero autorizado por la SAT; solo las mercancías sin fines comerciales de hasta US$1,000 pueden declararse sin agente.",
         "source": "https://sourciavera.com/es/verificacion-fabricas/guatemala"
+      },
+      {
+        "question": "¿Qué incluye una verificación presencial de fábrica en China con SourciaVera?",
+        "answer": "Incluye visita presencial en planta, revisión de licencia comercial en GSXT para confirmar si es fabricante o intermediario, grabación de video sin editar con nosotros en cámara e informe escrito en español en 48 horas. El servicio parte de $449 por visita, con 20% de descuento tras consulta detallada.",
+        "source": "https://sourciavera.com/es/verificacion-fabricas"
+      },
+      {
+        "question": "¿Puedo contratar solo la verificación de fábrica sin usar el servicio de compras?",
+        "answer": "Sí. Usted puede contratar únicamente la revisión remota de $49, la videollamada en vivo de $120 por hora, la verificación presencial desde $449 o la inspección preembarque de $399 por día-hombre, sin obligación de comprar a través de SourciaVera.",
+        "source": "https://sourciavera.com/es/verificacion-fabricas"
+      },
+      {
+        "question": "¿Cuánto tarda el informe y en qué idioma se entrega?",
+        "answer": "La revisión remota de $49 y la verificación presencial desde $449 entregan informe escrito en español o inglés en 48 horas. En la verificación por videollamada en vivo ($120 por hora), la grabación completa se envía en un plazo de 24 horas al finalizar la llamada.",
+        "source": "https://sourciavera.com/es/verificacion-fabricas"
+      },
+      {
+        "question": "¿SourciaVera recibe comisiones de las fábricas chinas que inspecciona?",
+        "answer": "No. Cobramos tarifas fijas únicamente al comprador y no aceptamos comisiones, reembolsos ni incentivos de ninguna fábrica china. Puede revisar las reglas completas en nuestra declaración de imparcialidad.",
+        "source": "https://sourciavera.com/es/verificacion-fabricas"
+      },
+      {
+        "question": "¿Cómo verificar una fábrica en China desde México antes de pagar el anticipo?",
+        "answer": "Comience con una revisión remota de $49 (informe en 48 horas sobre licencia en GSXT y coincidencia bancaria) o una verificación presencial desde $449 con visita en sitio y video sin editar en español. Así confirma que el proveedor es fabricante antes de transferir dinero desde México.",
+        "source": "https://sourciavera.com/es/verificacion-fabricas/mexico"
+      },
+      {
+        "question": "¿Qué revisan durante una inspección preembarque para pedidos que van a México?",
+        "answer": "Aplicamos muestreo AQL bajo ISO 2859-1 ($399 por día-hombre, 20% menos tras consulta detallada) para revisar cantidades, medidas contra plano o muestra, acabado, etiquetado comercial y empaque de exportación antes de que usted libere el saldo final.",
+        "source": "https://sourciavera.com/es/verificacion-fabricas/mexico"
+      },
+      {
+        "question": "¿SourciaVera realiza el despacho aduanal en México?",
+        "answer": "No. El despacho aduanal en México lo realiza un agente aduanal con patente autorizado. En nuestros pedidos de gestión completa coordinamos la entrega hasta su puerta declarando el valor real de factura (sin subvaluación); si usted cuenta con padrón de importadores, puede importar a su nombre y acreditar el IVA. Si usted aún no tiene padrón, el despacho puede hacerse mediante una comercializadora autorizada (empresa mexicana con padrón vigente que actúa como importador de registro y le emite factura local CFDI).",
+        "source": "https://sourciavera.com/es/verificacion-fabricas/mexico"
+      },
+      {
+        "question": "¿Cuánto cuesta una videollamada en vivo desde la fábrica en China?",
+        "answer": "La verificación por videollamada en vivo cuesta $120 por hora (mínimo 1 hora, con cita previa en WhatsApp, Zoom, Google Meet o Teams). Incluye atención bilingüe en español y envío de la grabación en 24 horas; Guangzhou y alrededores están incluidos y otras regiones se cotizan aparte.",
+        "source": "https://sourciavera.com/es/verificacion-fabricas/mexico"
       },
       {
         "question": "¿Puedo importar de China sin corredor de aduanas?",
