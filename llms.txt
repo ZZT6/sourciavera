@@ -52,6 +52,18 @@ Puerta a puerta: precio total antes de producir, despacho por agente aduanal con
 - https://sourciavera.com/es/categorias/equipos-industriales/incineradores-residuos-medicos-china — Fabricantes de incineradores de residuos médicos en China: auditoría en planta, 60 Hz, scrubber y prueba FAT.
 - https://sourciavera.com/es/categorias/equipos-industriales/calderas-vapor-quemadores-china — Fabricantes de calderas de vapor y quemadores industriales 60 Hz en China: prueba hidrostática y FAT.
 
+- https://sourciavera.com/engagement-models — Compare China verification & sourcing engagement models ($49 remote, $120/hr live video, $399/man-day PSI, $449+ visit, $499 audit, 10% purchasing).
+- https://sourciavera.com/es/modelos-de-colaboracion — Comparativa de modelos de verificación y compras en China y control de saldo 30%/70% (ES).
+- https://sourciavera.com/links — Official SourciaVera quick contact & social bio hub (EN).
+- https://sourciavera.com/es/enlaces — Enlaces rápidos y contacto directo de SourciaVera para redes sociales (ES).
+- https://sourciavera.com/categories/auto-parts/alloy-wheels-china — China alloy wheel manufacturers (A356.2 / 6061-T6) verification & ISO 2859-1 QC (EN).
+- https://sourciavera.com/categories/industrial-equipment/medical-waste-incinerators-china — China medical waste incinerator factory audit & witnessed FAT (EN).
+- https://sourciavera.com/categories/industrial-equipment/industrial-steam-boilers-burners-china — China industrial steam boiler & 60 Hz burner factory audit (EN).
+- https://sourciavera.com/es/categorias/autopartes/faros-led-automotrices-china — Fabricantes de faros LED automotrices en China: prueba térmica 30 min, IP67 y NOM-024 (ES).
+- https://sourciavera.com/es/categorias/autopartes/balatas-frenos-china — Fabricantes de balatas y frenos en China: control dimensional 0.01 mm y adhesión AQL 0 (ES).
+- https://sourciavera.com/es/categorias/equipos-industriales/autoclaves-hospitalarios-china — Fabricantes de autoclaves hospitalarios y RPBI en China: SS316L, MTC y prueba FAT (ES).
+- https://sourciavera.com/es/categorias/construccion/casas-prefabricadas-plegables-china — Fabricantes de casas prefabricadas plegables (doble ala) en China con video real de fábrica (ES).
+
 ## Machine-readable resources
 
 - [AI summary (JSON)](https://sourciavera.com/ai/summary.json): company facts, services, markets, contact and profiles

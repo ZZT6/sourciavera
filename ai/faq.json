@@ -4,11 +4,11 @@
     "name": "SourciaVera",
     "url": "https://sourciavera.com"
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "note": "Questions and answers copied from the FAQPage markup of the site's non-blog pages. Blog articles carry their own FAQ sections.",
   "counts": {
-    "en": 96,
-    "es": 96
+    "en": 108,
+    "es": 115
   },
   "faq": {
     "en": [
@@ -26,6 +26,21 @@
         "question": "Can I start with a lower-cost check before booking a factory visit?",
         "answer": "Yes. A $49 remote supplier check delivers a written business license, registration, and factory-versus-trader assessment within 48 hours. You can also book a live video factory verification at $120 per hour (1-hour minimum) in English or Spanish via WhatsApp, Zoom, Google Meet, or Teams.",
         "source": "https://sourciavera.com/case-studies"
+      },
+      {
+        "question": "What is the typical MOQ for importing alloy wheels directly from a Chinese factory?",
+        "answer": "For existing ODM molds, many Chinese foundries accept 40 to 60 wheels per size and finish to consolidate a 20-foot container (roughly 320 to 450 wheels across 15\" to 20\" sizes). Custom OEM molds require higher volumes plus dedicated tooling costs.",
+        "source": "https://sourciavera.com/categories/auto-parts/alloy-wheels-china"
+      },
+      {
+        "question": "Does a $399 pre-shipment inspection replace accredited JWL, VIA, or TUV lab testing?",
+        "answer": "No. On-site PSI ($399 per man-day) checks caliper dimensions, finish, weight, mold markings, available in-house leak/run-out benches, and export packaging. Destructive impact, cornering fatigue, or formal regulatory certification requires an accredited testing laboratory.",
+        "source": "https://sourciavera.com/categories/auto-parts/alloy-wheels-china"
+      },
+      {
+        "question": "How do you verify whether an Alibaba wheel supplier is a real foundry or a trader?",
+        "answer": "We cross-check their 18-digit Chinese GSXT registration in our $49 remote check and confirm real melting furnaces, low-pressure casting machines, CNC lathes, and paint lines on live video ($120/hr) or an on-site visit (from $449).",
+        "source": "https://sourciavera.com/categories/auto-parts/alloy-wheels-china"
       },
       {
         "question": "What's the difference between OEM and ODM for auto parts?",
@@ -143,6 +158,36 @@
         "source": "https://sourciavera.com/categories/industrial-equipment"
       },
       {
+        "question": "Does SourciaVera issue ASME U-Stamp pressure vessel certification?",
+        "answer": "No. ASME stamping and local pressure-vessel regulatory inspections are performed exclusively by Authorized Inspectors and accredited inspection agencies. SourciaVera audits the Chinese factory floor, checks genuine 60 Hz components, witnesses hydrostatic or bench runs on video, and inspects crating before balance payment.",
+        "source": "https://sourciavera.com/categories/industrial-equipment/industrial-steam-boilers-burners-china"
+      },
+      {
+        "question": "Can you inspect a single industrial burner before express DHL or air freight?",
+        "answer": "Yes. Book a $120/hour live video factory check or a $399/man-day pre-shipment inspection (20% off after detailed consultation) to verify 60 Hz motor plates, contracted control brands, gross weight, and crate reinforcement prior to air dispatch.",
+        "source": "https://sourciavera.com/categories/industrial-equipment/industrial-steam-boilers-burners-china"
+      },
+      {
+        "question": "Do you support OEM private-label sourcing for regional boiler distributors?",
+        "answer": "Yes. Under our transparent 10% commission paid only on closed orders, we qualify factories, enforce neutral or OEM branding, inspect prototype runs, and verify every unit before balance release with zero factory kickbacks.",
+        "source": "https://sourciavera.com/categories/industrial-equipment/industrial-steam-boilers-burners-china"
+      },
+      {
+        "question": "Does SourciaVera certify environmental stack emissions for destination ministries?",
+        "answer": "No. Official stack emissions testing and operating permits are issued by accredited local laboratories and environmental authorities after installation. SourciaVera verifies the real Chinese plant, checks materials, 60 Hz components, scrubber assembly, and witnesses dry FAT trials on unedited video before balance release.",
+        "source": "https://sourciavera.com/categories/industrial-equipment/medical-waste-incinerators-china"
+      },
+      {
+        "question": "How much does it cost to verify an incinerator manufacturer in Shandong?",
+        "answer": "Start with a $49 remote check (48-hour written report). On-site factory verification starts from $449 (48-hour report + unedited video) and on-site FAT/PSI is $399 per man-day (20% off after detailed consultation); travel outside Guangzhou and surroundings is quoted separately.",
+        "source": "https://sourciavera.com/categories/industrial-equipment/medical-waste-incinerators-china"
+      },
+      {
+        "question": "Can you coordinate full purchasing and consolidate shredders or spares with the incinerator?",
+        "answer": "Yes. Under our transparent 10% sourcing commission (charged only on closed orders, zero factory kickbacks), we vet plants, lock specs, supervise FAT trials, and coordinate handover to your forwarder or door-to-door logistics.",
+        "source": "https://sourciavera.com/categories/industrial-equipment/medical-waste-incinerators-china"
+      },
+      {
         "question": "What makes these gothic plush bunnies different from ordinary stuffed toys?",
         "answer": "Instead of flat printed plush, these dolls combine layered fabrics and dark details — split obsidian and oxblood velvet, shaggy shadow-dyed faux fur, pleated jabot collars, black lace bow ties, high-density embroidered eyes and fangs, and real metal cross hardware. They are made for gothic aesthetics, personal taste, and memorable gifts.",
         "source": "https://sourciavera.com/categories/squishy-toys"
@@ -226,6 +271,26 @@
         "question": "Does SourciaVera accept commissions from Chinese factories?",
         "answer": "No. We charge the client only and never take commissions or rebates from factories. All verification fees, inspection day rates, and sourcing commission terms (10% charged only when an order closes) are confirmed in writing upfront.",
         "source": "https://sourciavera.com/contact"
+      },
+      {
+        "question": "Can I hire SourciaVera only for a factory verification or inspection without using your purchasing service?",
+        "answer": "Yes. You can book a standalone $49 remote supplier check, $120/hour live video walkthrough, $449+ on-site factory verification, $399/man-day pre-shipment inspection, or $499/man-day factory audit with zero obligation to buy through us.",
+        "source": "https://sourciavera.com/engagement-models"
+      },
+      {
+        "question": "When does the 20% discount apply to on-site services?",
+        "answer": "The 20% discount applies to our three on-site services—factory verification (from $449), pre-shipment inspection ($399/man-day), and factory audit ($499/man-day)—after a detailed consultation. The $49 remote check and $120/hour live video verification do not participate in the 20% discount.",
+        "source": "https://sourciavera.com/engagement-models"
+      },
+      {
+        "question": "How does balance payment control protect a 30% / 70% Chinese machinery or auto parts order?",
+        "answer": "Before wiring the 30% deposit, we verify the supplier's 18-digit GSXT registration and real factory floor. Before wiring the remaining 70% balance, we perform an on-site PSI or Factory Acceptance Test on unedited video so defects or spec errors are fixed inside the factory before goods leave China.",
+        "source": "https://sourciavera.com/engagement-models"
+      },
+      {
+        "question": "Does SourciaVera take factory commissions when managing a 10% purchasing order?",
+        "answer": "No. We charge exclusively the buyer—10% of the closed order value, collected only when an order closes—and never accept kickbacks or hidden markups from Chinese factories.",
+        "source": "https://sourciavera.com/engagement-models"
       },
       {
         "question": "What are the main types of China verification and inspection providers?",
@@ -550,6 +615,36 @@
         "source": "https://sourciavera.com/es/casos-de-exito"
       },
       {
+        "question": "¿Una inspección preembarque realiza pruebas dinamométricas o de corte (shear test) SAE J2522?",
+        "answer": "No. La inspección preembarque en planta ($399 por día-hombre) revisa medidas con calibrador, integridad visual, adhesión visible, código estampado, herrajes y empaque bajo ISO 2859-1; si la fábrica cuenta con prensa de prueba de corte interna, podemos presenciar y filmar el ensayo, pero la certificación formal (ECE R90 / laboratorio) requiere laboratorio acreditado.",
+        "source": "https://sourciavera.com/es/categorias/autopartes/balatas-frenos-china"
+      },
+      {
+        "question": "¿Cómo controlan pedidos de balatas con más de 40 números de parte en un contenedor?",
+        "answer": "Aplicamos un plan de muestreo proporcional por SKU crítico y verificamos físicamente marcas de caja, código impreso en placa metálica y conteo de bultos contra la lista de empaque antes de cerrar el contenedor.",
+        "source": "https://sourciavera.com/es/categorias/autopartes/balatas-frenos-china"
+      },
+      {
+        "question": "¿Cuál es el riesgo de peso máximo en contenedores de balatas y discos de freno?",
+        "answer": "Un contenedor de 20 pies alcanza su límite legal de carga útil (alrededor de 21 a 26 toneladas según naviera y carretera en destino) mucho antes de llenarse al 100% de volumen. Confirmar el peso real en báscula durante la inspección evita multas por sobrepeso en puerto.",
+        "source": "https://sourciavera.com/es/categorias/autopartes/balatas-frenos-china"
+      },
+      {
+        "question": "¿Cuánto cuesta verificar una fábrica de faros LED en Guangzhou o Foshan?",
+        "answer": "Al tener nuestra base en Guangzhou, la verificación presencial en Guangzhou y alrededores parte de $449 (informe escrito en 48 h + video sin editar) y la videollamada en vivo cuesta $120 por hora sin costo extra de traslado. La inspección preembarque cuesta $399 por día-hombre, con 20% de descuento en servicios presenciales tras consulta detallada.",
+        "source": "https://sourciavera.com/es/categorias/autopartes/faros-led-automotrices-china"
+      },
+      {
+        "question": "¿Una inspección preembarque certifica IP67 o cumplimiento DOT/NOM?",
+        "answer": "No. La inspección en fábrica revisa estabilidad eléctrica en banco de 12 V/24 V, sellado visual, óptica básica, empaque y etiquetado físico. La certificación IP67 bajo IEC 60529, pruebas fotométricas DOT/SAE o dictámenes NOM requieren laboratorios o unidades de verificación acreditadas.",
+        "source": "https://sourciavera.com/es/categorias/autopartes/faros-led-automotrices-china"
+      },
+      {
+        "question": "¿Cuál es el pedido mínimo típico para faros LED con marca propia (ODM)?",
+        "answer": "En focos LED con caja personalizada y grabado láser de marca, las fábricas reales en Guangdong suelen solicitar entre 100 y 300 pares por modelo. Para conjuntos completos de faro automotriz de molde existente, el mínimo suele iniciar en 50 a 100 juegos.",
+        "source": "https://sourciavera.com/es/categorias/autopartes/faros-led-automotrices-china"
+      },
+      {
         "question": "¿Cuál es la diferencia entre OEM y ODM para autopartes?",
         "answer": "OEM significa que usted entrega el diseño y la fábrica construye una herramienta dedicada según su especificación, típicamente 500 a 5,000+ unidades con un depósito de herramienta de $2,000–$15,000. ODM significa que la fábrica ya es dueña del diseño y la herramienta y usted pone su marca, con MOQs más cercanos a 100–300 unidades y poco o ningún costo de herramienta.",
         "source": "https://sourciavera.com/es/categorias/autopartes"
@@ -588,6 +683,36 @@
         "question": "¿Cómo verifican si un proveedor de rines en Alibaba es fundición real o comercializadora?",
         "answer": "Cruzamos su código unificado chino de 18 dígitos (GSXT) en la revisión remota de $49 y confirmamos en videollamada ($120/h) o visita presencial ($449+) la presencia real de hornos de fusión, inyectoras de baja presión, tornos CNC y cabina de pintura en la dirección declarada.",
         "source": "https://sourciavera.com/es/categorias/autopartes/rines-de-aluminio-china"
+      },
+      {
+        "question": "¿Cuántas casas prefabricadas plegables de 20 pies caben en un contenedor marítimo 40'HQ?",
+        "answer": "Con un diseño plegado estándar (aproximadamente 2.20 m de ancho × 5.85 m de largo × 2.50 m de alto), caben exactamente 2 unidades de 20 pies dentro de un solo contenedor 40'HQ, optimizando el costo de flete por vivienda.",
+        "source": "https://sourciavera.com/es/categorias/construccion/casas-prefabricadas-plegables-china"
+      },
+      {
+        "question": "¿Cuánto cuesta verificar una fábrica de casas expandibles en China antes de comprar?",
+        "answer": "Puede comenzar con una revisión remota de proveedor por $49 (informe en 48 h). La visita presencial con informe escrito y video sin editar parte de $449 y la inspección preembarque / supervisión de carga cuesta $399 por día-hombre (20% de descuento tras consulta detallada; fuera de Guangzhou se cotiza traslado aparte).",
+        "source": "https://sourciavera.com/es/categorias/construccion/casas-prefabricadas-plegables-china"
+      },
+      {
+        "question": "¿Se pueden fabricar con instalación eléctrica a 110 V / 60 Hz para México y Centroamérica?",
+        "answer": "Sí, siempre que se especifique por escrito en el contrato antes de fabricar: tablero eléctrico, cableado con código de colores local, contactos tipo A/B y salidas sanitarias compatibles con las normas de instalación de su país.",
+        "source": "https://sourciavera.com/es/categorias/construccion/casas-prefabricadas-plegables-china"
+      },
+      {
+        "question": "¿SourciaVera emite registros sanitarios COFEPRIS/INVIMA o estampado ASME U-Stamp?",
+        "answer": "No. Los registros sanitarios corresponden a las autoridades de salud en su país y el estampado ASME únicamente lo otorgan inspectores autorizados sobre plantas certificadas ASME. SourciaVera verifica la fábrica real en China, revisa documentación técnica y presencia pruebas FAT e hidrostáticas en video antes de que usted pague el saldo.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales/autoclaves-hospitalarios-china"
+      },
+      {
+        "question": "¿Se puede inspeccionar una estación de varios autoclaves antes de liberar pagos por hito?",
+        "answer": "Sí. En compras industriales escalonadas estructuramos inspecciones por etapa: auditoría inicial de fábrica ($499/día-hombre), verificación de materia prima/acero y prueba FAT/preembarque ($399/día-hombre), con 20% de descuento tras consulta detallada.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales/autoclaves-hospitalarios-china"
+      },
+      {
+        "question": "¿Qué pasa si un autoclave grande no cabe en un contenedor estándar de 40 pies?",
+        "answer": "Las unidades con diámetro exterior superior a 2.35 m requieren envío en contenedor Flat Rack o carga suelta (breakbulk). Confirmamos medidas exactas con planos y cinta métrica en fábrica antes de reservar espacio con su naviera.",
+        "source": "https://sourciavera.com/es/categorias/equipos-industriales/autoclaves-hospitalarios-china"
       },
       {
         "question": "¿Una inspección de SourciaVera otorga estampa ASME U-Stamp o certificación local de calderas?",
@@ -648,6 +773,21 @@
         "question": "¿Podemos ver la máquina funcionando antes de pagar el saldo?",
         "answer": "Sí, es parte esencial de nuestro protocolo de verificación. Antes de liberar el 70 % restante del pago, exigimos o grabamos una prueba en video continuo y sin cortes donde se prueba el motor, el sistema de inversión automática del PLC y la trituración de material de prueba, enfocando la placa técnica con los números de serie y las especificaciones de voltaje.",
         "source": "https://sourciavera.com/es/categorias/equipos-industriales"
+      },
+      {
+        "question": "¿Qué diferencia a estos conejos góticos de un peluche común?",
+        "answer": "En lugar de felpa plana genérica, combinan capas de terciopelo negro y rojo vino, peluche despeinado de pelo largo, cuellos plisados, encaje negro, bordados finos de ojos y colmillos, y cruces metálicas reales. Son piezas pensadas para la estética oscura, el gusto personal y regalos memorables.",
+        "source": "https://sourciavera.com/es/categorias/squishies"
+      },
+      {
+        "question": "¿Para quién resultan ideales estos muñecos de estética oscura como regalo?",
+        "answer": "Están hechos para chicas de estilo gótico, amantes del visual kei o la moda alternativa y coleccionistas que evitan los peluches convencionales. Funcionan muy bien para regalar a amigos en Navidad, cumpleaños o intercambios cuando usted quiere demostrar que conoce su estilo propio.",
+        "source": "https://sourciavera.com/es/categorias/squishies"
+      },
+      {
+        "question": "¿Pueden ayudar a conseguir diseños propios o lotes curados en talleres de China?",
+        "answer": "Sí. Nuestro equipo en Guangzhou trabaja con talleres especializados en peluche para diseños originales o modelos propios de fábrica, revisa texturas, bordados y herrajes en video sin editar antes de enviar y coordina el envío puerta a puerta, mientras un agente aduanal autorizado realiza el despacho en su país.",
+        "source": "https://sourciavera.com/es/categorias/squishies"
       },
       {
         "question": "¿Cuáles son los tipos principales de proveedores de verificación e inspección en China?",
@@ -783,6 +923,26 @@
         "question": "¿Cómo funciona el envío puerta a puerta hacia México y otros países de Latinoamérica?",
         "answer": "En México cotizamos el total puerta a puerta antes de producir, con despacho por agente aduanal con patente y declaración al valor real de factura; si usted cuenta con padrón de importadores, importa a su nombre para acreditar IVA. Si usted aún no tiene padrón, el despacho puede hacerse mediante una comercializadora autorizada (empresa mexicana con padrón vigente que actúa como importador de registro y le emite factura local CFDI). En otros países coordinamos la entrega con agente aduanal autorizado.",
         "source": "https://sourciavera.com/es/lotes-pequenos"
+      },
+      {
+        "question": "¿Puedo contratar solo verificación de fábrica o inspección sin usar el servicio de agente de compras?",
+        "answer": "Sí. Puede contratar de forma independiente la revisión remota de $49, la videollamada en vivo de $120/hora, la verificación presencial desde $449, la inspección preembarque de $399 por día-hombre o la auditoría de $499 por día-hombre sin obligación de comprar a través nuestro.",
+        "source": "https://sourciavera.com/es/modelos-de-colaboracion"
+      },
+      {
+        "question": "¿En qué servicios aplica el 20% de descuento tras consulta detallada?",
+        "answer": "El 20% de descuento aplica a los tres servicios presenciales: verificación de fábrica (desde $449), inspección preembarque ($399 por día-hombre) y auditoría de fábrica ($499 por día-hombre). La revisión remota de $49 y la videollamada en vivo de $120/hora no participan en el descuento.",
+        "source": "https://sourciavera.com/es/modelos-de-colaboracion"
+      },
+      {
+        "question": "¿Cómo protege el control de saldo un pedido 30% / 70% de maquinaria o autopartes en China?",
+        "answer": "Antes de enviar el 30% de anticipo validamos el código GSXT de 18 dígitos y la planta real. Antes de transferir el 70% restante ejecutamos inspección PSI o prueba FAT en video sin editar para que cualquier falla se corrija en fábrica antes del zarpe.",
+        "source": "https://sourciavera.com/es/modelos-de-colaboracion"
+      },
+      {
+        "question": "¿SourciaVera cobra comisiones a las fábricas chinas cuando gestiona compras al 10%?",
+        "answer": "No. Cobramos exclusivamente al comprador —10% del valor del pedido solo al cerrarse la compra— y nunca aceptamos comisiones, sobornos ni márgenes ocultos de las fábricas chinas.",
+        "source": "https://sourciavera.com/es/modelos-de-colaboracion"
       },
       {
         "question": "¿Qué es el AQL en palabras simples?",
