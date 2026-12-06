@@ -68,3 +68,5 @@ e1237768d8cabee17e3119e5ce82d44d9ff67ef2  # Nov 28 SE Ranking medium-priority au
 b9ee41cb91f69c1c5375a8c529820d7fdc2f6ca0  # Nov 28 medium-priority self-audit follow-up: qima.es nofollow (2 pages) + llms.txt/ai/summary.json FB URL sync (no fact changes)
 
 b5570dd10004f1abe396abf1ce2ecd4b628bf670  # 2026-12-05 site-wide nav/footer chrome: add Case Studies, Engagement Models, and Partners (no content change)
+
+cfb7cc494ac03b8c1b164e2c5a197073277cfa81  # link-only: Dec 5 QA inbound links from 14 sibling blogs/case-studies to new vertical product pages
