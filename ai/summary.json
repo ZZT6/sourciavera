@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "name": "SourciaVera",
   "url": "https://sourciavera.com",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "type": "Independent third-party factory verification, inspection and sourcing service for importers buying from China",
   "tagline": {
     "en": "Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door.",
@@ -113,9 +113,21 @@
       "en": "https://sourciavera.com/china-sourcing-process",
       "es": "https://sourciavera.com/es/proceso-de-compra-china"
     },
+    "inspection_standards": {
+      "en": "https://sourciavera.com/inspection-standards",
+      "es": "https://sourciavera.com/es/normas-de-inspeccion"
+    },
     "sample_report": {
       "en": "https://sourciavera.com/sample-report",
       "es": "https://sourciavera.com/es/informe-de-ejemplo"
+    },
+    "case_studies": {
+      "en": "https://sourciavera.com/case-studies",
+      "es": "https://sourciavera.com/es/casos-de-exito"
+    },
+    "engagement_models": {
+      "en": "https://sourciavera.com/engagement-models",
+      "es": "https://sourciavera.com/es/modelos-de-colaboracion"
     },
     "about": {
       "en": "https://sourciavera.com/about",
@@ -124,6 +136,10 @@
     "impartiality": {
       "en": "https://sourciavera.com/impartiality",
       "es": "https://sourciavera.com/es/imparcialidad"
+    },
+    "partners": {
+      "en": "https://sourciavera.com/partners",
+      "es": "https://sourciavera.com/es/aliados"
     },
     "blog": {
       "en": "https://sourciavera.com/blog",
