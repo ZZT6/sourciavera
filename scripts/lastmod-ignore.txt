@@ -71,3 +71,4 @@ b5570dd10004f1abe396abf1ce2ecd4b628bf670  # 2026-12-05 site-wide nav/footer chro
 
 cfb7cc494ac03b8c1b164e2c5a197073277cfa81  # link-only: Dec 5 QA inbound links from 14 sibling blogs/case-studies to new vertical product pages
 799bf9a888406fae96afb183aaf8d68c5dd18ab6  # 2026-12-07: CTR/TDK refresh (Alibaba China trust keywords), cannibalization decoupling & core service inlinks on 16 pages (no fact changes)
+ec5225f292e8e4d75c7ab935df031c4cbfa60da0  # 2026-12-07: 3-round self-audit polish (pricing wording fix, og:title suffix, sub-article H1/SA split, ES /blog/es backlinks, RSS sync; no fact changes)
