@@ -78,3 +78,5 @@ fbc5a6c3175192aab9dda1acc717697357a6ff8e  # 2026-12-07: self-audit round 1 foote
 542760cce34111c37780de1c5481ce54c13196f9  # 2026-12-08: low-ticket CTA decision box, live-video contextual links & tail CTA refresh on 20 Alibaba/AliExpress pages (no fact/date changes)
 8bc5a21b94ae45c72af15cddb72e0323def59420  # 2026-12-08: self-audit polish (isolate sv-inline-cta GA4 link_location, ul padding-left:20px, dedup H2 live-video link on 2 pages; no fact/date changes)
 2563c1d9  # 2026-12-08 task C: 12 EN internal links + org-schema sync only
+d63a152c  # step2 contextual body links to money pages (no fact changes)
+b1a06c55  # step4 backlinks to new ES sourcing costs article (no fact changes)
