@@ -81,12 +81,12 @@
     },
     {
       "id": "sourcing-agent-en",
-      "name": "China Sourcing Agent (10% commission on closed orders)",
+      "name": "Direct Factory Sourcing & End-to-End Quality Control (EN)",
       "url": "https://sourciavera.com/china-sourcing-agent"
     },
     {
       "id": "sourcing-agent-es",
-      "name": "Agente de Compras en China (10% solo al cerrar la compra)",
+      "name": "Abastecimiento directo de fábrica y control de calidad de principio a fin (ES)",
       "url": "https://sourciavera.com/es/agente-de-compras-china"
     },
     {
@@ -178,15 +178,15 @@
     },
     {
       "id": "sourcing-agent",
-      "name": "China Sourcing Agent",
-      "price": "10% commission on order value, charged only when the purchase closes (zero factory commissions)",
-      "deliverable": "Factory search, negotiation, purchasing, unedited video inspection and door-to-door delivery coordination.",
+      "name": "Direct Factory Sourcing & End-to-End Quality Control",
+      "price": "Project-based quote confirmed in writing before your order closes (zero factory commissions)",
+      "deliverable": "Direct factory search, negotiation, purchasing, unedited video inspection and door-to-door delivery coordination.",
       "turnaround": "Replies within 24 hours; full-cycle order management.",
       "languages": [
         "English",
         "Spanish"
       ],
-      "fact_line": "10% commission on closed orders only (paid only by the buyer) — factory search, purchase, unedited video inspection and door-to-door coordination in English and Spanish.",
+      "fact_line": "Direct Factory Sourcing & End-to-End Quality Control (project-based quote paid only by the buyer) — factory search, purchase, unedited video inspection and door-to-door coordination in English and Spanish.",
       "url": {
         "en": "https://sourciavera.com/china-sourcing-agent",
         "es": "https://sourciavera.com/es/agente-de-compras-china"
