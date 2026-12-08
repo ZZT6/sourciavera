@@ -95,15 +95,11 @@
     },
     {
       "id": "sourcing-agent",
-      "name": "China Sourcing Agent",
-      "price": {
-        "amount": 10,
-        "currency": "%",
-        "unit": "of order value"
-      },
-      "price_type": "commission",
-      "description": "Factory search, negotiation, purchase, inspection on video and delivery coordination.",
-      "notes": "Charged only when the purchase closes.",
+      "name": "Direct Factory Sourcing & End-to-End Quality Control",
+      "price": null,
+      "price_type": "project-quote",
+      "description": "Direct factory sourcing, negotiation, purchase, end-to-end quality control on unedited video and delivery coordination.",
+      "notes": "Project-based quote confirmed in writing upfront; charged only when the purchase closes; zero factory commissions.",
       "url": {
         "en": "https://sourciavera.com/china-sourcing-agent",
         "es": "https://sourciavera.com/es/agente-de-compras-china"
@@ -126,7 +122,7 @@
     "Factory Verification (on-site visit)",
     "Pre-Shipment Inspection",
     "Factory Audit",
-    "China Sourcing Agent",
+    "Direct Factory Sourcing & End-to-End Quality Control",
     "Small-batch orders"
   ],
   "areas_served": [
