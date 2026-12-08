@@ -1,6 +1,6 @@
 # SourciaVera
 
-> Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta. SourciaVera es un tercero con equipo en Guangzhou que representa al comprador y supervisa fábricas en China en español e inglés: visita la planta, graba video sin editar y entrega informe escrito en español. Inspección previa al embarque $399/día, auditoría de fábrica $499/día. No cobramos comisión a la fábrica.
+> Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta. SourciaVera es un tercero con equipo en Guangzhou que representa al comprador y supervisa fábricas en China en español e inglés: visita la planta, graba video sin editar y entrega informe escrito en español. Revisión remota $49, videollamada en vivo $120/hora, verificación en sitio desde $449, inspección previa al embarque $399/día-hombre, auditoría de fábrica $499/día-hombre. No cobramos comisión a la fábrica.
 
 Problemas que atendemos: supervisión de fábricas en China en español; verificación de proveedores de Alibaba y 1688; agente de compras en China para México y Latinoamérica.
 
@@ -49,7 +49,7 @@ Puerta a puerta: precio total antes de producir, despacho por agente aduanal con
 - [Proceso de Compra en China, de la Fábrica a su Puerta](https://sourciavera.com/es/proceso-de-compra-china): the process page in Spanish
 - [China Sourcing Agent](https://sourciavera.com/china-sourcing-agent): factory search, negotiation, inspection on video and shipping; 10% of the order, only when the purchase closes
 - [Agente de Compras en China](https://sourciavera.com/es/agente-de-compras-china): the sourcing agent page in Spanish
-- [Factory Supervision in China](https://sourciavera.com/supply-chain-supervision-china): third-party supervision during production, pre-shipment inspection $399/day, audit $499/day
+- [Factory Supervision in China](https://sourciavera.com/supply-chain-supervision-china): third-party supervision during production, pre-shipment inspection $399/man-day, audit $499/man-day
 - [Supervisión de Fábricas en China en Español](https://sourciavera.com/es/supervision-fabricas-china): the supervision page in Spanish
 - [Small Batch Manufacturing](https://sourciavera.com/small-batch): custom small orders from 50 units
 - [About SourciaVera](https://sourciavera.com/about): company details, team and methodology
