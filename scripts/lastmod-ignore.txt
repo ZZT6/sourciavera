@@ -81,3 +81,4 @@ fbc5a6c3175192aab9dda1acc717697357a6ff8e  # 2026-12-07: self-audit round 1 foote
 d63a152c  # step2 contextual body links to money pages (no fact changes)
 b1a06c55  # step4 backlinks to new ES sourcing costs article (no fact changes)
 5feeeb17  # 2026-12-08 Plan A: site-wide footer template update (no page fact changes)
+28429f58  # 2026-12-08 legacy footer links & .cat-hero contrast fix (no fact changes)
