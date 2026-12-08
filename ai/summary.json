@@ -2,15 +2,15 @@
   "schema_version": "1.0",
   "name": "SourciaVera",
   "url": "https://sourciavera.com",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "type": "Independent third-party factory verification, inspection and sourcing service for importers buying from China",
   "tagline": {
     "en": "Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door.",
     "es": "Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta."
   },
   "description": {
-    "en": "Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door. Independent third-party verification agency for Alibaba suppliers, based in Guangzhou, China. We visit factories in person, film on-site video, and negotiate directly in Chinese on behalf of international buyers. Start with a $49 remote supplier check, or an on-site factory verification from $449.",
-    "es": "Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta. Agencia de verificación de fábricas y abastecimiento desde China con base en Guangzhou. Visitamos proveedores de Alibaba en persona, filmamos en video y negociamos directamente en chino en nombre de compradores internacionales. Empiece con una revisión remota de proveedor por $49, o una verificación de fábrica en sitio desde $449. Atención completa en español."
+    "en": "Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door. Independent third-party verification agency for Alibaba suppliers, based in Guangzhou, China. We visit factories in person, film on-site video, and negotiate directly in Chinese on behalf of international buyers. Start with a $49 remote supplier check, a $120/hour live video factory walkthrough, or an on-site factory verification from $449.",
+    "es": "Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta. Agencia de verificación de fábricas y abastecimiento desde China con base en Guangzhou. Visitamos proveedores de Alibaba en persona, filmamos en video y negociamos directamente en chino en nombre de compradores internacionales. Empiece con una revisión remota de proveedor por $49, una videollamada en vivo desde la fábrica por $120/hora, o una verificación de fábrica en sitio desde $449. Atención completa en español."
   },
   "founded": "2025",
   "headquarters": {
@@ -58,10 +58,55 @@
     "Delivery is coordinated to the client's door; customs clearance is done by an authorized customs broker in the client's country.",
     "Public prices are listed in /ai/service.json and on the home page."
   ],
+  "revenue_pages": [
+    {
+      "id": "home-en",
+      "name": "Home & Public Pricing (EN)",
+      "url": "https://sourciavera.com/"
+    },
+    {
+      "id": "home-es",
+      "name": "Inicio y Precios Públicos (ES)",
+      "url": "https://sourciavera.com/es/"
+    },
+    {
+      "id": "live-video-en",
+      "name": "Live Video Factory Verification ($120/hour)",
+      "url": "https://sourciavera.com/live-video-factory-verification"
+    },
+    {
+      "id": "live-video-es",
+      "name": "Verificación de Fábrica por Videollamada en Vivo ($120/hora)",
+      "url": "https://sourciavera.com/es/verificacion-fabrica-videollamada-en-vivo"
+    },
+    {
+      "id": "sourcing-agent-en",
+      "name": "China Sourcing Agent (10% commission on closed orders)",
+      "url": "https://sourciavera.com/china-sourcing-agent"
+    },
+    {
+      "id": "sourcing-agent-es",
+      "name": "Agente de Compras en China (10% solo al cerrar la compra)",
+      "url": "https://sourciavera.com/es/agente-de-compras-china"
+    },
+    {
+      "id": "mexico-verification-es",
+      "name": "Verificación de Fábricas en China para México",
+      "url": "https://sourciavera.com/es/verificacion-fabricas/mexico"
+    }
+  ],
   "services": [
     {
       "id": "remote-supplier-check",
       "name": "Remote Supplier Check",
+      "price": "$49 flat fee",
+      "deliverable": "Written report covering company registration, manufacturer-vs-trader status, address and payment-account match (credited toward an on-site verification if you continue).",
+      "turnaround": "Within 48 hours of receiving payment and supplier details.",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "fact_line": "$49 flat fee — written supplier verification report delivered within 48 hours in English or Spanish.",
       "url": {
         "en": "https://sourciavera.com/#remote-check",
         "es": "https://sourciavera.com/es#remote-check"
@@ -70,6 +115,14 @@
     {
       "id": "live-video-factory-verification",
       "name": "Live Video Factory Verification",
+      "price": "$120/hour (1-hour minimum; booked in advance; Guangzhou and surroundings included, other regions quoted separately for travel; not part of the 20% consultation discount)",
+      "deliverable": "Live HD video walkthrough on WhatsApp video by default (Zoom, Google Meet or Teams on request) plus call recording; no written report (upgrade to on-site verification for a written report).",
+      "turnaround": "Call recording sent within 24 hours after the call ends.",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "fact_line": "$120/hour (min. 1 hour, booked in advance; Guangzhou included; excludes 20% discount) — live HD factory video call on WhatsApp/Zoom/Meet/Teams with recording sent within 24 hours, no written report, in English and Spanish.",
       "url": {
         "en": "https://sourciavera.com/live-video-factory-verification",
         "es": "https://sourciavera.com/es/verificacion-fabrica-videollamada-en-vivo"
@@ -78,6 +131,14 @@
     {
       "id": "factory-verification",
       "name": "Factory Verification (on-site visit)",
+      "price": "From $449/visit (20% discount after detailed consultation)",
+      "deliverable": "In-person factory visit with unedited video and written report.",
+      "turnaround": "Report within 48 hours of the visit.",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "fact_line": "From $449/visit (20% off after detailed consultation) — on-site visit with unedited video and written report within 48 hours in English or Spanish.",
       "url": {
         "en": "https://sourciavera.com/verification-services",
         "es": "https://sourciavera.com/es/verificacion-fabricas"
@@ -86,6 +147,14 @@
     {
       "id": "pre-shipment-inspection",
       "name": "Pre-Shipment Inspection",
+      "price": "$399/man-day (20% discount after detailed consultation)",
+      "deliverable": "On-site pre-shipment quality inspection with unedited video and written report.",
+      "turnaround": "Scheduled before shipment; report delivered after inspection.",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "fact_line": "$399/man-day (20% off after detailed consultation) — on-site pre-shipment inspection with unedited video in English or Spanish.",
       "url": {
         "en": "https://sourciavera.com/supply-chain-supervision-china",
         "es": "https://sourciavera.com/es/supervision-fabricas-china"
@@ -94,6 +163,14 @@
     {
       "id": "factory-audit",
       "name": "Factory Audit",
+      "price": "$499/man-day (20% discount after detailed consultation)",
+      "deliverable": "Full on-site factory audit with unedited video and written report.",
+      "turnaround": "Scheduled on site; report delivered after audit.",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "fact_line": "$499/man-day (20% off after detailed consultation) — full on-site factory audit with unedited video in English or Spanish.",
       "url": {
         "en": "https://sourciavera.com/supply-chain-supervision-china",
         "es": "https://sourciavera.com/es/supervision-fabricas-china"
@@ -102,6 +179,14 @@
     {
       "id": "sourcing-agent",
       "name": "China Sourcing Agent",
+      "price": "10% commission on order value, charged only when the purchase closes (zero factory commissions)",
+      "deliverable": "Factory search, negotiation, purchasing, unedited video inspection and door-to-door delivery coordination.",
+      "turnaround": "Replies within 24 hours; full-cycle order management.",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "fact_line": "10% commission on closed orders only (paid only by the buyer) — factory search, purchase, unedited video inspection and door-to-door coordination in English and Spanish.",
       "url": {
         "en": "https://sourciavera.com/china-sourcing-agent",
         "es": "https://sourciavera.com/es/agente-de-compras-china"
