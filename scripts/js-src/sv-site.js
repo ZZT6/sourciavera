@@ -66,7 +66,7 @@
     return 'other';
   }
 
-  var SERVICE_PATHS = /^\/(es\/)?(verification-services|verificacion-fabricas|china-sourcing-agent|agente-de-compras-china|live-video-factory-verification|verificacion-fabrica-videollamada-en-vivo|supply-chain-supervision-china|supervision-fabricas-china|small-batch|lotes-pequenos)(\/|$)/;
+  var SERVICE_PATHS = /^\/(es\/)?(verification-services|verificacion-fabricas|china-sourcing-agent|agente-de-compras-china|live-video-factory-verification|verificacion-fabrica-videollamada-en-vivo|supply-chain-supervision-china|supervision-fabricas-china|small-batch|lotes-pequenos|engagement-models|modelos-de-colaboracion|case-studies|casos-de-exito|partners|aliados)(\/|$)/;
   var IS_ARTICLE = /^\/blog(\/|$)/.test(location.pathname);
 
   function onLinkClick(e) {
@@ -78,8 +78,12 @@
       send('email_click', { link_url: 'mailto:' + href.replace(/^mailto:/i, '').split('?')[0], link_location: linkLocation(a) });
     } else if (a.hostname === 'wa.me' || a.hostname === 'api.whatsapp.com') {
       send('whatsapp_click', { link_url: 'https://' + a.hostname + a.pathname, button_location: waLocation(a), link_location: linkLocation(a) });
-    } else if (IS_ARTICLE && !a.closest('header, nav, footer, .sv-header, .sv-footer') && (a.hostname === location.hostname || !a.hostname) && SERVICE_PATHS.test(a.pathname)) {
-      send('service_cta_click', { target_path: a.pathname, link_location: linkLocation(a) });
+    } else if (IS_ARTICLE && !a.closest('header, nav, footer, .sv-header, .sv-footer') && (a.hostname === location.hostname || !a.hostname)) {
+      if (SERVICE_PATHS.test(a.pathname)) {
+        send('service_cta_click', { target_path: a.pathname, link_location: linkLocation(a) });
+      } else if (a.hash === '#remote-check') {
+        send('service_cta_click', { target_path: '/#remote-check', link_location: linkLocation(a) });
+      }
     }
   }
 
