@@ -73,3 +73,4 @@ cfb7cc494ac03b8c1b164e2c5a197073277cfa81  # link-only: Dec 5 QA inbound links fr
 799bf9a888406fae96afb183aaf8d68c5dd18ab6  # 2026-12-07: CTR/TDK refresh (Alibaba China trust keywords), cannibalization decoupling & core service inlinks on 16 pages (no fact changes)
 ec5225f292e8e4d75c7ab935df031c4cbfa60da0  # 2026-12-07: 3-round self-audit polish (pricing wording fix, og:title suffix, sub-article H1/SA split, ES /blog/es backlinks, RSS sync; no fact changes)
 c4687c5d049af74a4c106751f56a278462385c26  # 2026-12-07: audit polish (18 ES blog footers + /es/prensa, 3 ES vertical PSI PDF links, 2 ES visible date-meta sync, 10 og:title brand suffixes, ai/summary.json key_pages & RSS sync; no fact changes)
+fbc5a6c3175192aab9dda1acc717697357a6ff8e  # 2026-12-07: self-audit round 1 footer link completion (/es/prensa on 12 ES pages + /press on 1 EN page; no fact changes)
