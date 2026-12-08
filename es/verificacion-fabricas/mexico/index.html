@@ -56,32 +56,101 @@
 <link rel="alternate" type="application/rss+xml" title="SourciaVera Blog (Español)" href="https://sourciavera.com/es/rss.xml">
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@type":"BreadcrumbList",
-      "itemListElement":[
-        {"@type":"ListItem","position":1,"name":"Inicio","item":"https://sourciavera.com/es"},
-        {"@type":"ListItem","position":2,"name":"Servicios de Verificación","item":"https://sourciavera.com/es/verificacion-fabricas"},
-        {"@type":"ListItem","position":3,"name":"México","item":"https://sourciavera.com/es/verificacion-fabricas/mexico"}
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://sourciavera.com/es"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Servicios de Verificación",
+          "item": "https://sourciavera.com/es/verificacion-fabricas"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "México",
+          "item": "https://sourciavera.com/es/verificacion-fabricas/mexico"
+        }
       ]
     },
     {
-      "@type":"Service",
-      "name":"Verificación de Fábricas en China para Importadores Mexicanos",
-      "description":"Servicio de verificación independiente de proveedores de Alibaba en China, especializado para compradores mexicanos. Visitamos fábricas en persona, filmamos en video y entregamos informe completo en español.",
-      "image":"https://sourciavera.com/images/mexico-china-alloy-wheel-factory-verification.webp",
-      "areaServed":{"@type":"Country","name":"Mexico"},
-      "provider":{"@type":"Organization","@id":"https://sourciavera.com/#organization","name":"SourciaVera","url":"https://sourciavera.com"},
-      "hasOfferCatalog":{
-        "@type":"OfferCatalog",
-        "name":"Servicios de Verificación",
-        "itemListElement":[
-          {"@type":"Offer","itemOffered":{"@type":"Service","name":"Revisión Remota de Proveedor"},"price":"49","priceCurrency":"USD"},
-          {"@type":"Offer","itemOffered":{"@type":"Service","name":"Verificación de Fábrica por Videollamada en Vivo"},"price":"120","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"120","priceCurrency":"USD","unitText":"hour"}},
-          {"@type":"Offer","itemOffered":{"@type":"Service","name":"Verificación de Fábrica"},"price":"449","priceCurrency":"USD"},
-          {"@type":"Offer","itemOffered":{"@type":"Service","name":"Inspección Previa al Envío"},"price":"399","priceCurrency":"USD"},
-          {"@type":"Offer","itemOffered":{"@type":"Service","name":"Auditoría de Fábrica"},"price":"499","priceCurrency":"USD"}
+      "@type": "Service",
+      "name": "Verificación de Fábricas en China para Importadores Mexicanos",
+      "description": "Verificación de fábricas en China para importadores de México: visita presencial en Guangzhou, video sin editar e informe en español en 48h desde $449.",
+      "image": "https://sourciavera.com/images/mexico-china-alloy-wheel-factory-verification.webp",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Mexico"
+      },
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://sourciavera.com/#organization",
+        "name": "SourciaVera",
+        "url": "https://sourciavera.com"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de Verificación",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Revisión Remota de Proveedor"
+            },
+            "price": "49",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Verificación de Fábrica por Videollamada en Vivo"
+            },
+            "price": "120",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "120",
+              "priceCurrency": "USD",
+              "unitText": "hour"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Verificación de Fábrica"
+            },
+            "price": "449",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Inspección Previa al Envío"
+            },
+            "price": "399",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Auditoría de Fábrica"
+            },
+            "price": "499",
+            "priceCurrency": "USD"
+          }
         ]
       }
     }
@@ -255,7 +324,7 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
       "name": "¿SourciaVera realiza el despacho aduanal en México?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. El despacho aduanal en México lo realiza un agente aduanal con patente autorizado. En nuestros pedidos de gestión completa coordinamos la entrega hasta su puerta declarando el valor real de factura (sin subvaluación); si usted cuenta con padrón de importadores, puede importar a su nombre y acreditar el IVA. Si usted aún no tiene padrón, el despacho puede hacerse mediante una comercializadora autorizada (empresa mexicana con padrón vigente que actúa como importador de registro y le emite factura local CFDI)."
+        "text": "No. El despacho aduanal en México lo realiza un agente aduanal con patente. En pedidos de gestión completa coordinamos la entrega hasta su puerta declarando el valor real de factura (sin subvaluación); si cuenta con padrón de importadores, importa a su nombre y acredita el IVA. Si aún no tiene padrón, puede despachar mediante una comercializadora autorizada (empresa mexicana con padrón vigente que actúa como importador de registro y le emite factura local CFDI)."
       }
     },
     {
@@ -575,7 +644,7 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
   <div class="faq-list">
     <div class="faq-card"><h3>¿Cómo verificar una fábrica en China desde México antes de pagar el anticipo?</h3><p>Comience con una revisión remota de $49 (informe en 48 horas sobre licencia en GSXT y coincidencia bancaria) o una verificación presencial desde $449 con visita en sitio y video sin editar en español. Así confirma que el proveedor es fabricante antes de transferir dinero desde México.</p></div>
     <div class="faq-card"><h3>¿Qué revisan durante una inspección preembarque para pedidos que van a México?</h3><p>Aplicamos muestreo AQL bajo ISO 2859-1 ($399 por día-hombre, 20% menos tras consulta detallada) para revisar cantidades, medidas contra plano o muestra, acabado, etiquetado comercial y empaque de exportación antes de que usted libere el saldo final.</p></div>
-    <div class="faq-card"><h3>¿SourciaVera realiza el despacho aduanal en México?</h3><p>No. El despacho aduanal en México lo realiza un agente aduanal con patente autorizado. En nuestros pedidos de gestión completa coordinamos la entrega hasta su puerta declarando el valor real de factura (sin subvaluación); si usted cuenta con padrón de importadores, puede importar a su nombre y acreditar el IVA. Si usted aún no tiene padrón, el despacho puede hacerse mediante una comercializadora autorizada (empresa mexicana con padrón vigente que actúa como importador de registro y le emite factura local CFDI).</p></div>
+    <div class="faq-card"><h3>¿SourciaVera realiza el despacho aduanal en México?</h3><p>No. El despacho aduanal en México lo realiza un agente aduanal con patente. En pedidos de gestión completa coordinamos la entrega hasta su puerta declarando el valor real de factura (sin subvaluación); si cuenta con padrón de importadores, importa a su nombre y acredita el IVA. Si aún no tiene padrón, puede despachar mediante una comercializadora autorizada (empresa mexicana con padrón vigente que actúa como importador de registro y le emite factura local CFDI).</p></div>
     <div class="faq-card"><h3>¿Cuánto cuesta una videollamada en vivo desde la fábrica en China?</h3><p>La verificación por videollamada en vivo cuesta $120 por hora (mínimo 1 hora, con cita previa en WhatsApp, Zoom, Google Meet o Teams). Incluye atención bilingüe en español y envío de la grabación en 24 horas; Guangzhou y alrededores están incluidos y otras regiones se cotizan aparte.</p></div>
   </div>
 </section>
