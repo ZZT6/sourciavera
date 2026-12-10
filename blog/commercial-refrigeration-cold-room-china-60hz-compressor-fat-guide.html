@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<meta charset="UTF-8">
+<!-- Google tag (gtag.js): production hostname only, so previews, localhost and file:// are not counted -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  var svInternal = false;
+  try {
+    var svQ = /[?&]sv_internal=([01])(?:&|#|$)/.exec(location.search);
+    if (svQ) { if (svQ[1] === '1') localStorage.setItem('sv_internal', '1'); else localStorage.removeItem('sv_internal'); svInternal = svQ[1] === '1'; }
+    else svInternal = localStorage.getItem('sv_internal') === '1';
+  } catch (e) { if (svQ && svQ[1] === '1') svInternal = true; }
+  if (location.hostname === 'sourciavera.com' || location.hostname === 'www.sourciavera.com') {
+    var svEU = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH','BR'], svAd = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' }, svChoice = null;
+    try { var svM = document.cookie.match(/(?:^|; )cc_cookie=([^;]*)/); if (svM) svChoice = (JSON.parse(decodeURIComponent(svM[1])).categories || []).indexOf('analytics') > -1; } catch (e) {}
+    if (svChoice === null) {
+      gtag('consent', 'default', Object.assign({ analytics_storage: 'denied', region: svEU, wait_for_update: 500 }, svAd));
+      gtag('consent', 'default', Object.assign({ analytics_storage: 'granted' }, svAd));
+    } else {
+      gtag('consent', 'default', Object.assign({ analytics_storage: svChoice ? 'granted' : 'denied', wait_for_update: 500 }, svAd));
+      if (!svChoice) window['ga-disable-G-TV9FH98VZK'] = true;
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-TV9FH98VZK', svInternal ? { traffic_type: 'internal' } : {});
+    document.head.appendChild(Object.assign(document.createElement('script'), { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=G-TV9FH98VZK' }));
+  }
+</script>
+<script src="/js/sv-site.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>China Cold Room &amp; 60 Hz Compressor FAT &amp; QC Guide</title>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="description" content="Verify Chinese cold-room panels and 60 Hz refrigeration compressors before balance payment: PU density, serial plates, vacuum/pressure hold FAT, and PSI.">
+<link rel="canonical" href="https://sourciavera.com/blog/commercial-refrigeration-cold-room-china-60hz-compressor-fat-guide">
+<link rel="alternate" type="application/rss+xml" title="SourciaVera Blog" href="https://sourciavera.com/rss.xml">
+<link rel="alternate" hreflang="en" href="https://sourciavera.com/blog/commercial-refrigeration-cold-room-china-60hz-compressor-fat-guide">
+<link rel="alternate" hreflang="x-default" href="https://sourciavera.com/blog/commercial-refrigeration-cold-room-china-60hz-compressor-fat-guide">
+<meta property="og:title" content="China Cold Room &amp; 60 Hz Compressor FAT &amp; QC Guide | SourciaVera">
+<meta property="og:site_name" content="SourciaVera">
+<meta property="og:description" content="Verify Chinese cold-room panels and 60 Hz refrigeration compressors before balance payment: PU density, serial plates, vacuum/pressure hold FAT, and PSI.">
+<meta property="og:url" content="https://sourciavera.com/blog/commercial-refrigeration-cold-room-china-60hz-compressor-fat-guide">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://sourciavera.com/images/commercial-refrigeration-cold-room-china-60hz-compressor-fat-guide-photo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sourciavera.com/images/commercial-refrigeration-cold-room-china-60hz-compressor-fat-guide-photo.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://sourciavera.com/blog/commercial-refrigeration-cold-room-china-60hz-compressor-fat-guide#article",
+  "headline": "Commercial Refrigeration & Cold Rooms From China: 60 Hz Compressor Audit & FAT Guide",
+  "description": "Verify Chinese cold-room panels and 60 Hz refrigeration compressors before balance payment: PU density, serial plates, vacuum/pressure hold FAT, and PSI.",
+  "inLanguage": "en",
+  "author": {"@type": "Person", "@id": "https://sourciavera.com/#founder", "image": "https://sourciavera.com/assets/blog/visita-fabrica-casas-contenedor/zhang-peng-avatar.webp", "name": "Zhang Peng", "alternateName": "Miguel Lopez", "jobTitle": "Founder", "url": "https://sourciavera.com/about", "worksFor": {"@id": "https://sourciavera.com/#organization"}, "sameAs": "https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303"},
+  "publisher": {"@type": "Organization", "@id": "https://sourciavera.com/#organization", "name": "SourciaVera", "url": "https://sourciavera.com", "logo": {"@type": "ImageObject", "url": "https://sourciavera.com/favicon-192x192.png"}},
+  "image": "https://sourciavera.com/images/commercial-refrigeration-cold-room-china-60hz-compressor-fat-guide-photo.webp",
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "mainEntityOfPage": "https://sourciavera.com/blog/commercial-refrigeration-cold-room-china-60hz-compressor-fat-guide",
+  "keywords": "China commercial refrigeration inspection, cold room PU panel QC China, 60 Hz refrigeration compressor FAT, condensing unit inspection China PSI"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sourciavera.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://sourciavera.com/blog"},
+    {"@type": "ListItem", "position": 3, "name": "China Cold Room & 60 Hz Compressor FAT & QC Guide", "item": "https://sourciavera.com/blog/commercial-refrigeration-cold-room-china-60hz-compressor-fat-guide"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why do Chinese 60 Hz commercial refrigeration units fail when wired on site in the Americas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chinese factories manufacture primarily for 380V 50 Hz domestic power. If a vendor supplies 50 Hz motors or standard coils on a 220V/440V/480V 60 Hz grid without custom winding and contactor re-rating, fan motors overheat and condensing pressure climbs. Check motor nameplates and run tests before balance release."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can buyers detect low-density polyurethane (PU) cold-room panels before container loading?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Require an on-site inspector to measure facing sheet thickness with a 0.01 mm digital caliper, cut or weigh a sample block to verify foaming density in kg/m3, check continuous cam-lock alignment on dry trial assembly, and inspect adhesive bond integrity before crate strapping."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a factory FAT in China verify UL, AHRI, or official cooling-capacity calorimetry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. UL/ETL electrical safety listing, AHRI certified performance ratings, and ISO 17025 psychometric chamber testing are carried out exclusively by accredited certification bodies and laboratories. Our Guangzhou team witnesses nitrogen pressure holds, deep vacuum checks, nameplate serial audits, and electrical draw during FAT."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does an inspection for cold rooms and condensing skids cost in China?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with a $49 remote supplier check (GSXT license and payee verification in 48 hours). Live video factory verification costs $120/hour (no 20% discount). On-site factory verification starts from $449, Pre-Shipment Inspection and FAT is $399/man-day, and factory audits are $499/man-day (20% off on-site tiers after detailed consultation)."
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.css"></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://sourciavera.com/#founder", "image": "https://sourciavera.com/assets/blog/visita-fabrica-casas-contenedor/zhang-peng-avatar.webp",
+  "name": "Zhang Peng",
+  "alternateName": "Miguel Lopez",
+  "jobTitle": "Founder",
+  "url": "https://sourciavera.com/about",
+  "worksFor": {
+    "@id": "https://sourciavera.com/#organization"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303"
+  ]
+}
+</script>
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/roboto-slab-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/css/site.css?v=20261030"><script src="/js/sv-ui.js" defer></script>
+</head>
+<body class="sv2 sv-art">
+<div class="sv-header" role="banner" id="sv-header"><div class="sv-top"><div class="sv-wrap sv-top-in"><a class="sv-logo" href="/">Sourcia<span>Vera</span></a><div class="sv-top-r"><div class="sv-lang"><a class="active" aria-current="true" lang="en">EN</a><a href="/es" lang="es">ES</a></div><a class="sv-wa-sm" href="https://wa.me/8613688057230?text=Hi%2C%20I%20want%20to%20inspect%20a%2060Hz%20cold%20room%20or%20refrigeration%20supplier%20in%20China." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class="sv-brand"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg><span>WhatsApp</span></a><button type="button" class="sv-burger" aria-expanded="false" aria-controls="sv-menu" aria-label="Menu"><svg class="sv-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></div></div><div class="sv-bar" role="navigation" aria-label="Main"><div class="sv-wrap"><ul class="sv-menu" id="sv-menu"><li><a href="/">Home</a></li><li><a href="/categories">Categories</a></li><li class="has-dd"><a href="/verification-services">Services</a><ul class="sv-dd"><li><a href="/china-sourcing-process">China sourcing process</a></li><li><a href="/verification-services">Factory verification</a></li><li><a href="/live-video-factory-verification">Live video verification</a></li><li><a href="/china-sourcing-agent">China sourcing agent</a></li><li><a href="/supply-chain-supervision-china">Factory supervision</a></li><li><a href="/small-batch">Small batches</a></li><li><a href="/categories/auto-parts">Auto parts</a></li></ul></li><li class="has-dd"><a href="/how-to-choose">Resources</a><ul class="sv-dd"><li><a href="/inspection-standards">Inspection standards</a></li><li><a href="/sample-report">Sample report</a></li><li><a href="/impartiality">Impartiality</a></li><li><a href="/how-to-choose">How to choose a provider</a></li><li><a href="/case-studies">Case studies</a></li><li><a href="/engagement-models">Engagement models</a></li></ul></li><li><a href="/blog" aria-current="page">Blog</a></li><li><a href="/about">About</a></li><li><a href="/#faq-shows">FAQ</a></li><li><a href="/contact">Contact</a></li></ul></div></div></div>
+<main><div class="art-wrap"><div class="art-grid"><div class="share-rail" aria-label="Share"><a href="https://wa.me/?text=China%20Cold%20Room%20%26%2060%20Hz%20Compressor%20FAT%20%26%20QC%20Guide%20https%3A%2F%2Fsourciavera.com%2Fblog%2Fcommercial-refrigeration-cold-room-china-60hz-compressor-fat-guide" target="_blank" rel="noopener nofollow" aria-label="Share on WhatsApp" title="Share on WhatsApp"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg><span class="sr-only">Share on WhatsApp</span></a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcommercial-refrigeration-cold-room-china-60hz-compressor-fat-guide" target="_blank" rel="noopener nofollow" aria-label="Share on Facebook" title="Share on Facebook"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false" class=""><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"/></svg><span class="sr-only">Share on Facebook</span></a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcommercial-refrigeration-cold-room-china-60hz-compressor-fat-guide" target="_blank" rel="noopener nofollow" aria-label="Share on LinkedIn" title="Share on LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg><span class="sr-only">Share on LinkedIn</span></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcommercial-refrigeration-cold-room-china-60hz-compressor-fat-guide&text=China%20Cold%20Room%20%26%2060%20Hz%20Compressor%20FAT%20%26%20QC%20Guide" target="_blank" rel="noopener nofollow" aria-label="Share on X" title="Share on X"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="sr-only">Share on X</span></a><a href="mailto:?subject=China%20Cold%20Room%20%26%2060%20Hz%20Compressor%20FAT%20%26%20QC%20Guide&body=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcommercial-refrigeration-cold-room-china-60hz-compressor-fat-guide" aria-label="Share by email" title="Share by email"><svg class="st" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a></div><article class="art-main"><div class="art-head"><div class="art-langs"><a class="back" href="/blog">Back to Blog</a></div><h1>Commercial Refrigeration &amp; Cold Rooms From China: 60 Hz Compressor Audit &amp; FAT Guide</h1><div class="meta-row"><div class="meta-cat">Industrial Equipment</div><div class="article-meta"><strong>SourciaVera Team</strong><svg class="sv-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><time>Dec 10, 2026</time><span class="meta-sub"> · 8 min read</span></div></div></div><figure class="art-hero"><div class="ill"><span class="ill-tag">Illustrative image</span><img fetchpriority="high" src="/images/commercial-refrigeration-cold-room-china-60hz-compressor-fat-guide-photo.webp" alt="Semi-hermetic refrigeration compressor skid wired with pressure manifold gauges and clamp meter alongside insulated polyurethane cold-room panels during a workshop test" width="1200" height="630" loading="eager"></div><figcaption class="figure-caption">Compressor skid wired with manifold pressure gauges and clamp meter beside cam-lock insulated cold-room panels ahead of export inspection. Illustrative image.</figcaption></figure><div class="article-body">
+
+  <p><strong>Short answer:</strong> Verify Chinese cold rooms and 60 Hz compressors before balance release by auditing PU panel density, motor plates, and nitrogen pressure holds. Screen GSXT business scope ($49) before deposits, witness vacuum and amp-draw FAT on video ($399/man-day), and verify factory checks against UL or AHRI limits.</p>
+
+  <p><em>Verified as of December 10, 2026.</em></p>
+
+  <h2>Why Walk-In Coolers &amp; Condensing Units Fail After Leaving Chinese Ports</h2>
+
+  <p>Buyers sourcing <a href="/categories/industrial-equipment">industrial machinery and refrigeration equipment from China</a> frequently run into two hidden cost spikes only after the container clears customs: <strong>motor frequency mismatches</strong> (Chinese domestic workshops default to 380V / 50 Hz rather than 220V / 440V / 480V three-phase 60 Hz grids across the United States, Mexico, and Central America) and <strong>quiet foam or copper downgrades</strong> inside insulated panels and condensing racks.</p>
+
+  <p>Under-density polyurethane (PU) panels sweat at cam-lock joints in coastal climates, while a reconditioned compressor or thin-wall brazed coil fails pressure integrity after installation. A structured <a href="/blog/factory-acceptance-test-fat-industrial-equipment-china">Factory Acceptance Test (FAT) in China</a> catches those substitutions while 70% of the balance still sits in your account.</p>
+
+  <h2>Critical Cold-Room &amp; Compressor Verification Parameters</h2>
+
+  <p>Write exact mechanical, foam-density, electrical, and holding-pressure thresholds into your proforma invoice (<a href="/import-glossary">review key trade &amp; QC glossary terms</a>) before production begins:</p>
+
+  <div class="table-wrap" style="overflow-x:auto">
+  <table>
+    <caption>On-site China QC checklist parameters for commercial walk-in freezers, cold-room PU/PIR panels, and 60 Hz condensing skids (SourciaVera operational reference as of December 10, 2026).</caption>
+    <thead><tr><th scope="col">Component / Gate</th><th scope="col">Common Substitution Risk</th><th scope="col">On-Site Measurement &amp; FAT Requirement</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Compressor Motor &amp; Power</th><td>Supplying stock 380V/50Hz windings or counterfeit serial plates on branded compressors</td><td>Photograph original riveted metal serial nameplate, verify 60 Hz motor winding &amp; contactor ratings, measure running amp draw per phase with clamp meter</td></tr>
+      <tr><th scope="row">PU / PIR Cam-Lock Panels</th><td>Foaming below contracted density (&lt;38–42 kg/m3) or thinning 0.4–0.5 mm steel cladding</td><td>Verify PPGI / SS304 facing thickness using a <strong>0.01 mm</strong> digital caliper, weigh measured offcut volume for foaming density, dry-fit cam-lock seam alignment</td></tr>
+      <tr><th scope="row">Pressure &amp; Deep Vacuum FAT</th><td>Skipping dry nitrogen leak test or shipping copper manifolds with pin-hole brazes</td><td>Witness timed dry nitrogen pressure decay test per buyer spec and deep vacuum pump hold on calibrated manifold gauges prior to valve isolation (<a href="/blog/factory-acceptance-test-fat-checklist-industrial-equipment-china">6-stage FAT schedule</a>)</td></tr>
+      <tr><th scope="row">Wiring &amp; Export Packaging</th><td>Undersized AWG cables, unmarked phase terminals, or cracked pallet crates</td><td>Check grounding continuity, defrost-heater protection, copper tube wall gauge, and ISPM-15 bolted plywood crating per <a href="/blog/top-10-defects-chinese-industrial-equipment-pre-shipment-check">machinery defect checks</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>4-Step Factory Screening &amp; Pre-Shipment Inspection Workflow</h2>
+
+  <ol>
+    <li><strong>Verify real manufacturing capability first ($49 remote check):</strong> Screen the supplier’s 18-digit GSXT business license and registered address within 48 hours to confirm you are contracting a real sheet-metal / refrigeration assembler rather than a trading company outsourcing panels and skids separately.</li>
+    <li><strong>Walk the foaming line &amp; compressor stock on live video ($120/hour):</strong> Before releasing custom tooling deposits, book a <a href="/live-video-factory-verification">live video factory verification</a> (Guangzhou included, HD recording delivered within 24 hours; live video does not include the 20% discount) to see active PU injection presses, copper-bending jigs, and incoming compressor cartons matching Beijing time and your PO.</li>
+    <li><strong>Witness timed pressure holds &amp; amp-draw trials ($449 / $399/man-day FAT &amp; PSI):</strong> Dispatch an inspector on site (on-site tiers of $449 factory verification, $399/man-day PSI/FAT, and $499/man-day Factory Audit include <strong>20% off</strong> after detailed consultation) to film calibrated manifold pressure gauges, defrost relay cycling, and panel fit-up in unedited continuous video.</li>
+    <li><strong>Coordinate full procurement when multi-factory consolidation is required:</strong> If panels, condensing units, evaporators, and dock seals come from different factories across Guangdong, Zhejiang, or Jiangsu, our <a href="/china-sourcing-agent">Direct Factory Sourcing &amp; End-to-End Quality Control</a> service (quoted per project in writing under our <a href="/impartiality">buyer-only impartiality policy</a> with zero factory kickbacks) consolidates FAT trials and <a href="/supply-chain-supervision-china">factory production supervision</a> into a single load-checked container.</li>
+  </ol>
+
+  <h2>Regulatory &amp; Laboratory Testing Boundaries</h2>
+
+  <p>Clearly separate factory floor witnessing in China from destination compliance certification before booking freight: SourciaVera’s engineers verify 60 Hz motor plates, gauge readings, material thicknesses, panel assembly fit, and ISPM-15 packaging in unedited video, but <strong>we do not issue UL/ETL electrical safety listings, AHRI performance certificates, SNAP refrigerant approvals, or accredited CNAS / ISO 17025 psychometric chamber calorimetry reports</strong> (compare service scopes on <a href="/engagement-models">engagement models</a>).</p>
+
+  <h2>Free Pre-Shipment Tools Before Releasing Balance Funds</h2>
+
+  <p>Lock acceptance criteria into your contract early: compute AQL batch sizes for hardware, hinges, and electrical parts with our <a href="/inspection-standards#aql-calculator">free ISO 2859-1 AQL calculator</a>, attach the <a href="/downloads/sourciavera-psi-inspection-checklist-en.pdf">downloadable PSI inspection checklist PDF</a>, inspect a real <a href="/sample-report">10-section sample verification report</a>, and review our <a href="/case-studies">verified equipment delivery case studies</a>.</p>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <h3>Why do Chinese 60 Hz commercial refrigeration units fail when wired on site in the Americas?</h3>
+  <p>Chinese factories manufacture primarily for 380V 50 Hz domestic power. If a vendor supplies 50 Hz motors or standard coils on a 220V/440V/480V 60 Hz grid without custom winding and contactor re-rating, fan motors overheat and condensing pressure climbs. Check motor nameplates and run tests before balance release.</p>
+
+  <h3>How can buyers detect low-density polyurethane (PU) cold-room panels before container loading?</h3>
+  <p>Require an on-site inspector to measure facing sheet thickness with a 0.01 mm digital caliper, cut or weigh a sample block to verify foaming density in kg/m3, check continuous cam-lock alignment on dry trial assembly, and inspect adhesive bond integrity before crate strapping.</p>
+
+  <h3>Does a factory FAT in China verify UL, AHRI, or official cooling-capacity calorimetry?</h3>
+  <p>No. UL/ETL electrical safety listing, AHRI certified performance ratings, and ISO 17025 psychometric chamber testing are carried out exclusively by accredited certification bodies and laboratories. Our Guangzhou team witnesses nitrogen pressure holds, deep vacuum checks, nameplate serial audits, and electrical draw during FAT.</p>
+
+  <h3>How much does an inspection for cold rooms and condensing skids cost in China?</h3>
+  <p>Start with a $49 remote supplier check (GSXT license and payee verification in 48 hours). Live video factory verification costs $120/hour (no 20% discount). On-site factory verification starts from $449, Pre-Shipment Inspection and FAT is $399/man-day, and factory audits are $499/man-day (20% off on-site tiers after detailed consultation).</p>
+
+  <p class="fine-print">We provide independent supplier verification, live video walkthroughs, factory audits, witnessed FAT/pre-shipment inspection, and Direct Factory Sourcing &amp; End-to-End Quality Control from Guangzhou, China; use this guide strictly in that operational context. SourciaVera is not a UL/ETL/AHRI certification agency, CNAS/ISO 17025 testing laboratory, licensed HVAC engineering firm, or customs broker.</p>
+
+  <aside class="author-box" aria-label="About the author">
+    <div class="author-box-head"><img class="author-avatar" src="/assets/blog/visita-fabrica-casas-contenedor/zhang-peng-avatar.webp" alt="Zhang Peng (Miguel Lopez), founder of SourciaVera" width="50" height="50" loading="lazy"><div><div class="author-box-name">Zhang Peng (Miguel Lopez)</div><div class="author-box-role">Founder, SourciaVera</div></div></div>
+    <ul class="author-box-list"><li>Based in Guangzhou, overseeing factory verification and industrial equipment FAT/PSI across Guangdong, Zhejiang, Jiangsu, and Shandong</li><li>Experienced in 60 Hz motor/panel verification, insulated panel dimensional checks, and export packaging QC</li><li>Works strictly on the buyer's side with zero factory commissions or supplier rebates</li><li>Delivers unedited inspector-on-camera test video before any balance payment leaves your account</li></ul>
+    <p class="author-box-links"><a href="/about">About the author</a> &middot; <a href="https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303" target="_blank" rel="noopener">LinkedIn</a></p>
+  </aside>
+
+  <div class="cta-box">
+    <div class="cta-btns" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+      <a href="/#remote-check" class="cta-btn">Start with a $49 Remote Check</a>
+      <a href="/categories/industrial-equipment" class="cta-btn">Industrial Equipment QC</a>
+      <a href="https://wa.me/8613688057230" class="cta-btn cta-btn-wa-secondary" style="background:transparent;color:#0B7A6E;border:2px solid #25D366;padding:calc(0.85rem - 2px) calc(2rem - 2px)">Chat on WhatsApp</a>
+    </div>
+  </div>
+</div><div class="share-row"><span>Share</span><a href="https://wa.me/?text=China%20Cold%20Room%20%26%2060%20Hz%20Compressor%20FAT%20%26%20QC%20Guide%20https%3A%2F%2Fsourciavera.com%2Fblog%2Fcommercial-refrigeration-cold-room-china-60hz-compressor-fat-guide" target="_blank" rel="noopener nofollow" aria-label="Share on WhatsApp" title="Share on WhatsApp"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg><span class="sr-only">Share on WhatsApp</span></a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcommercial-refrigeration-cold-room-china-60hz-compressor-fat-guide" target="_blank" rel="noopener nofollow" aria-label="Share on Facebook" title="Share on Facebook"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false" class=""><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"/></svg><span class="sr-only">Share on Facebook</span></a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcommercial-refrigeration-cold-room-china-60hz-compressor-fat-guide" target="_blank" rel="noopener nofollow" aria-label="Share on LinkedIn" title="Share on LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg><span class="sr-only">Share on LinkedIn</span></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcommercial-refrigeration-cold-room-china-60hz-compressor-fat-guide&text=China%20Cold%20Room%20%26%2060%20Hz%20Compressor%20FAT%20%26%20QC%20Guide" target="_blank" rel="noopener nofollow" aria-label="Share on X" title="Share on X"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="sr-only">Share on X</span></a><a href="mailto:?subject=China%20Cold%20Room%20%26%2060%20Hz%20Compressor%20FAT%20%26%20QC%20Guide&body=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcommercial-refrigeration-cold-room-china-60hz-compressor-fat-guide" aria-label="Share by email" title="Share by email"><svg class="st" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a></div><div class="rel-topics"><div class="side-h rel-h">Related topics</div><a class="tag" href="/categories/industrial-equipment">Industrial Machinery</a><span class="tag">Cold Room &amp; 60 Hz FAT</span></div></article><aside class="art-side"><div class="side-card"><div class="sc-tag">Remote check</div><p class="sc-price">$49</p><div class="sc-h">Remote supplier check</div><p>Written report in 48 hours: company registration, manufacturer vs. trader, and payment-account match.</p><a class="btn btn-accent" href="/#remote-check">Request the $49 check</a></div><a class="side-wa" href="https://wa.me/8613688057230" target="_blank" rel="noopener" data-wa-location="sidebar"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class="sv-brand"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> Chat on WhatsApp</a><div class="side-pop"><div class="side-h">Popular articles</div><ol><li><a href="/blog/factory-acceptance-test-fat-industrial-equipment-china">Factory Acceptance Test (FAT) for China Equipment</a></li><li><a href="/blog/factory-acceptance-test-fat-checklist-industrial-equipment-china">6-Stage Industrial Equipment FAT Checklist</a></li><li><a href="/blog/ss304-vs-ss316l-pmi-xrf-hydrostatic-test-china-pressure-vessels">SS304 vs. SS316L China Boilers: PMI XRF &amp; Hydro Test</a></li><li><a href="/blog/top-10-defects-chinese-industrial-equipment-pre-shipment-check">Top 10 Chinese Industrial Equipment Defects</a></li></ol></div></aside></div><section class="you-may-like"><div class="sv-wrap"><div class="section-title"><span>You may also like</span></div><div class="grid-4"><a class="rel-card" href="/blog/ss304-vs-ss316l-pmi-xrf-hydrostatic-test-china-pressure-vessels"><img src="/images/ss304-vs-ss316l-pmi-xrf-hydrostatic-test-china-pressure-vessels-photo.webp" alt="SS304 vs. SS316L in Chinese Pressure Vessels" width="1200" height="630" loading="lazy" decoding="async"><small>Industrial QC</small><span>SS304 vs. SS316L China Boilers &amp; Hydro Test</span></a><a class="rel-card" href="/blog/factory-acceptance-test-fat-industrial-equipment-china"><img src="/images/factory-acceptance-test-fat-industrial-equipment-china-photo.webp" alt="Factory Acceptance Test (FAT) in China" width="1200" height="630" loading="lazy" decoding="async"><small>Industrial FAT</small><span>Factory Acceptance Test (FAT) in China</span></a><a class="rel-card" href="/blog/factory-acceptance-test-fat-checklist-industrial-equipment-china"><img src="/images/factory-acceptance-test-fat-checklist-industrial-equipment-china-photo.webp" alt="6-Stage Industrial FAT Checklist" width="1200" height="630" loading="lazy" decoding="async"><small>FAT Checklist</small><span>6-Stage Industrial Equipment FAT Checklist</span></a><a class="rel-card" href="/blog/top-10-defects-chinese-industrial-equipment-pre-shipment-check"><img src="/images/top-10-defects-chinese-industrial-equipment-pre-shipment-check-photo.webp" alt="Top 10 Chinese Industrial Equipment Defects" width="1200" height="630" loading="lazy" decoding="async"><small>Quality Control</small><span>Top 10 Chinese Industrial Equipment Defects</span></a></div></div></section></div></main>
+<div class="sv-footer" role="contentinfo"><div class="sv-wrap sv-foot-grid"><div><a class="sv-logo" href="/">Sourcia<span>Vera</span></a><p>Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door.</p><p>Based in Guangzhou. English and Spanish service. We charge the client only — no commission from factories.</p></div><div><div class="sv-foot-h">Services</div><ul class="sv-foot-list"><li><a href="/china-sourcing-process">China sourcing process</a></li><li><a href="/verification-services">Factory verification</a></li><li><a href="/live-video-factory-verification">Live video verification</a></li><li><a href="/china-sourcing-agent">China sourcing agent</a></li><li><a href="/supply-chain-supervision-china">Factory supervision</a></li><li><a href="/small-batch">Small batches</a></li><li><a href="/categories/auto-parts">Auto parts</a></li><li><a href="/verification-services/mexico">Factory verification for Mexico</a></li><li><a href="/inspection-standards">Inspection standards &amp; AQL</a></li></ul></div><div><div class="sv-foot-h">Site</div><ul class="sv-foot-list"><li><a href="/blog">Blog</a></li><li><a href="/categories">Categories</a></li><li><a href="/about">About</a></li><li><a href="/#faq-shows">FAQ</a></li><li><a href="/contact">Contact</a></li><li><a href="/press">Press</a></li><li><a href="/impartiality">Impartiality</a></li><li><a href="/case-studies">Case studies</a></li><li><a href="/engagement-models">Engagement models</a></li><li><a href="/partners">Partners</a></li></ul></div><div><div class="sv-foot-h">Follow &amp; chat</div><a class="sv-foot-wa" href="https://wa.me/8613688057230" target="_blank" rel="noopener" data-wa-location="footer"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class="sv-brand"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> WhatsApp</a><div class="sv-social"><a href="https://www.youtube.com/@sourciavera" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 576 512" aria-hidden="true" focusable="false" class=""><path d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/></svg><span class="sr-only">YouTube</span></a><a href="https://www.instagram.com/sourciavera/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg><span class="sr-only">Instagram</span></a><a href="https://www.facebook.com/people/Sourciavera/61573330655140/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false" class=""><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"/></svg><span class="sr-only">Facebook</span></a><a href="https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg><span class="sr-only">LinkedIn</span></a><a href="https://www.pinterest.com/sourciavera/" target="_blank" rel="noopener" aria-label="Pinterest" title="Pinterest"><svg viewBox="0 0 496 512" aria-hidden="true" focusable="false" class=""><path d="M496 256c0 137-111 248-248 248-25.6 0-50.2-3.9-73.4-11.1 10.1-16.5 25.2-43.5 30.8-65 3-11.6 15.4-59 15.4-59 8.1 15.4 31.7 28.5 56.8 28.5 74.8 0 128.7-68.8 128.7-154.3 0-81.9-66.9-143.2-152.9-143.2-107 0-163.9 71.8-163.9 150.1 0 36.4 19.4 81.7 50.3 96.1 4.7 2.2 7.2 1.2 8.3-3.3.8-3.4 5-20.3 6.9-28.1.6-2.5.3-4.7-1.7-7.1-10.1-12.5-18.3-35.3-18.3-56.6 0-54.7 41.4-107.6 112-107.6 60.9 0 103.6 41.5 103.6 100.9 0 67.1-33.9 113.6-78 113.6-24.3 0-42.6-20.1-36.7-44.8 7-29.5 20.5-61.3 20.5-82.6 0-19-10.2-34.9-31.4-34.9-24.9 0-44.9 25.7-44.9 60.2 0 22 7.4 36.8 7.4 36.8s-24.5 103.8-29 123.2c-5 21.4-3 51.6-.9 71.2C65.4 450.9 0 361.1 0 256 0 119 111 8 248 8s248 111 248 248z"/></svg><span class="sr-only">Pinterest</span></a><a href="https://www.quora.com/profile/Miguel-Lopez-2706" target="_blank" rel="noopener" aria-label="Quora" title="Quora"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M440.5 386.7h-29.3c-1.5 13.5-10.5 30.8-33 30.8-20.5 0-35.3-14.2-49.5-35.8 44.2-34.2 74.7-87.5 74.7-153C403.5 111.2 306.8 32 205 32 105.3 32 7.3 111.7 7.3 228.7c0 134.1 131.3 221.6 249 189C276 451.3 302 480 351.5 480c81.8 0 90.8-75.3 89-93.3zM297 329.2C277.5 300 253.3 277 205.5 277c-30.5 0-54.3 10-69 22.8l12.2 24.3c6.2-3 13-4 19.8-4 35.5 0 53.7 30.8 69.2 61.3-10 3-20.7 4.2-32.7 4.2-75 0-107.5-53-107.5-156.7C97.5 124.5 130 71 205 71c76.2 0 108.7 53.5 108.7 157.7.1 41.8-5.4 75.6-16.7 100.5z"/></svg><span class="sr-only">Quora</span></a></div></div></div><div class="sv-foot-bar"><div class="sv-wrap"><div>© 2026 SourciaVera · Guangzhou, China · All rights reserved</div><div class="sv-foot-links"><a href="/privacy" rel="nofollow">Privacy Policy</a><a href="/terms" rel="nofollow">Terms of Service</a><a href="#" role="button" data-cc="show-preferencesModal">Cookie Settings</a></div><div><span>Verified on</span> <a href="https://www.trustpilot.com/review/sourciavera.com" target="_blank" rel="noopener">Trustpilot</a> / <a href="https://clutch.co/profile/sourciavera" target="_blank" rel="noopener">Clutch</a></div><button type="button" class="sv-top-btn" data-sv-top><svg class="sv-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7M12 19V5"/></svg><span>Back to top</span></button></div></div></div>
+
+<script type="module">
+import * as CookieConsent from 'https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.esm.js';
+CookieConsent.run({
+  guiOptions: { consentModal: { layout: 'bar', position: 'bottom' } },
+  onConsent: () => {
+    if (typeof gtag !== 'undefined') {
+      const analytics = CookieConsent.acceptedCategory('analytics') ? 'granted' : 'denied';
+      gtag('consent', 'update', {analytics_storage:analytics,ad_storage:analytics,ad_user_data:analytics,ad_personalization:analytics});
+    }
+  },
+  onChange: () => {
+    if (typeof gtag !== 'undefined') {
+      const analytics = CookieConsent.acceptedCategory('analytics') ? 'granted' : 'denied';
+      gtag('consent', 'update', {analytics_storage:analytics,ad_storage:analytics,ad_user_data:analytics,ad_personalization:analytics});
+    }
+  },
+  categories: {
+    necessary: { enabled: true, readOnly: true },
+    analytics: { autoClear: { cookies: [{ name: /^(_ga|_gid)/ }] } }
+  },
+  language: {
+    default: 'en',
+    translations: {
+      en: {
+        consentModal: {
+          title: 'We use cookies',
+          description: 'We use cookies to analyze site traffic and improve your experience.',
+          acceptAllBtn: 'Accept All',
+          acceptNecessaryBtn: 'Reject All',
+          showPreferencesBtn: 'Manage Preferences'
+        },
+        preferencesModal: {
+          title: 'Cookie Preferences',
+          acceptAllBtn: 'Accept All',
+          acceptNecessaryBtn: 'Reject All',
+          savePreferencesBtn: 'Save Preferences',
+          sections: [
+            { title: 'Strictly Necessary Cookies', description: 'Essential for the site to work.', linkedCategory: 'necessary' },
+            { title: 'Analytics Cookies', description: 'Helps us understand how visitors use the site.', linkedCategory: 'analytics' }
+          ]
+        }
+      }
+    }
+  }
+});
+</script>
+</body>
+</html>
