@@ -88,3 +88,4 @@ ed50af88  # 2026-12-13 sync FOB/EXW/CIF/DDP thumbnail on 12 related-article card
 7ac98665  # 2026-12-13 SE Ranking Dec-05 TDK alignment, cannibalization decoupling, cluster inlinks & mobile table overflow fix on 18 pages (no fact/date changes)
 53e5715e  # 2026-12-13 round-2 audit fixes: ES supervision CTA target, AQL/US-Alibaba/FAT TDK, 3 estafa anchors, 9 blogs $49 CTA dedup, PA/CL meta, live-video JPG OG & footer contrast (no fact/date changes)
 fb0e9c0d  # 2026-12-13 round-3 self-audit polish: Panama/Chile 320px table scroll wrapper & FAT breadcrumb name sync (no fact/date changes)
+bbd535b0  # 2026-12-13 3-round self-audit: JPG OGs, CTA dedup, 320px table scroll, table captions/thead, card thumbs, meta desc, bare &
