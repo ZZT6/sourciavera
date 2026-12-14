@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<meta charset="UTF-8">
+<!-- Google tag (gtag.js): production hostname only, so previews, localhost and file:// are not counted -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  var svInternal = false;
+  try {
+    var svQ = /[?&]sv_internal=([01])(?:&|#|$)/.exec(location.search);
+    if (svQ) { if (svQ[1] === '1') localStorage.setItem('sv_internal', '1'); else localStorage.removeItem('sv_internal'); svInternal = svQ[1] === '1'; }
+    else svInternal = localStorage.getItem('sv_internal') === '1';
+  } catch (e) { if (svQ && svQ[1] === '1') svInternal = true; }
+  if (location.hostname === 'sourciavera.com' || location.hostname === 'www.sourciavera.com') {
+    var svEU = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH','BR'], svAd = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' }, svChoice = null;
+    try { var svM = document.cookie.match(/(?:^|; )cc_cookie=([^;]*)/); if (svM) svChoice = (JSON.parse(decodeURIComponent(svM[1])).categories || []).indexOf('analytics') > -1; } catch (e) {}
+    if (svChoice === null) {
+      gtag('consent', 'default', Object.assign({ analytics_storage: 'denied', region: svEU, wait_for_update: 500 }, svAd));
+      gtag('consent', 'default', Object.assign({ analytics_storage: 'granted' }, svAd));
+    } else {
+      gtag('consent', 'default', Object.assign({ analytics_storage: svChoice ? 'granted' : 'denied', wait_for_update: 500 }, svAd));
+      if (!svChoice) window['ga-disable-G-TV9FH98VZK'] = true;
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-TV9FH98VZK', svInternal ? { traffic_type: 'internal' } : {});
+    document.head.appendChild(Object.assign(document.createElement('script'), { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=G-TV9FH98VZK' }));
+  }
+</script>
+<script src="/js/sv-site.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CNC Machining &amp; Die-Casting China QC: ISO 2768 Tolerances</title>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="description" content="China CNC machining and die-casting QC guide: ISO 2768 tolerances, Go/No-Go thread gauges, 0.01 mm caliper checks, coating adhesion, and AQL sampling.">
+<link rel="canonical" href="https://sourciavera.com/blog/cnc-machining-die-casting-china-qc-dimensional-tolerances">
+<link rel="alternate" type="application/rss+xml" title="SourciaVera Blog" href="https://sourciavera.com/rss.xml">
+<link rel="alternate" hreflang="en" href="https://sourciavera.com/blog/cnc-machining-die-casting-china-qc-dimensional-tolerances">
+<link rel="alternate" hreflang="x-default" href="https://sourciavera.com/blog/cnc-machining-die-casting-china-qc-dimensional-tolerances">
+<meta property="og:title" content="CNC Machining &amp; Die-Casting China QC: ISO 2768 Tolerances | SourciaVera">
+<meta property="og:site_name" content="SourciaVera">
+<meta property="og:description" content="China CNC machining and die-casting QC guide: ISO 2768 tolerances, Go/No-Go thread gauges, 0.01 mm caliper checks, coating adhesion, and AQL sampling.">
+<meta property="og:url" content="https://sourciavera.com/blog/cnc-machining-die-casting-china-qc-dimensional-tolerances">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://sourciavera.com/images/cnc-machining-die-casting-china-qc-dimensional-tolerances-photo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sourciavera.com/images/cnc-machining-die-casting-china-qc-dimensional-tolerances-photo.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://sourciavera.com/blog/cnc-machining-die-casting-china-qc-dimensional-tolerances#article",
+  "headline": "CNC Machining & Die-Casting From China: ISO 2768, Thread Fit & Dimensional QC",
+  "description": "China CNC machining and die-casting QC guide: ISO 2768 tolerances, Go/No-Go thread gauges, 0.01 mm caliper checks, coating adhesion, and AQL sampling.",
+  "inLanguage": "en",
+  "author": {"@type": "Person", "@id": "https://sourciavera.com/#founder", "image": "https://sourciavera.com/assets/blog/visita-fabrica-casas-contenedor/zhang-peng-avatar.webp", "name": "Zhang Peng", "alternateName": "Miguel Lopez", "jobTitle": "Founder", "url": "https://sourciavera.com/about", "worksFor": {"@id": "https://sourciavera.com/#organization"}, "sameAs": "https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303"},
+  "publisher": {"@type": "Organization", "@id": "https://sourciavera.com/#organization", "name": "SourciaVera", "url": "https://sourciavera.com", "logo": {"@type": "ImageObject", "url": "https://sourciavera.com/favicon-192x192.png"}},
+  "image": "https://sourciavera.com/images/cnc-machining-die-casting-china-qc-dimensional-tolerances-photo.webp",
+  "datePublished": "2026-12-14",
+  "dateModified": "2026-12-14",
+  "mainEntityOfPage": "https://sourciavera.com/blog/cnc-machining-die-casting-china-qc-dimensional-tolerances",
+  "keywords": "CNC machining China QC, aluminum die casting China tolerances, ISO 2768-m inspection China, Go No-Go thread gauge China"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sourciavera.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://sourciavera.com/blog"},
+    {"@type": "ListItem", "position": 3, "name": "CNC Machining & Die-Casting China QC: ISO 2768 Tolerances", "item": "https://sourciavera.com/blog/cnc-machining-die-casting-china-qc-dimensional-tolerances"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What general tolerance standard should buyers put on Chinese CNC drawings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Specify ISO 2768-m for standard machined features and ISO 2768-f or explicit bilateral tolerances on bearing bores, dowel holes, and mating flanges, rather than vague notes like per drawing. For aluminum die-casting, state ISO 8062 casting grades separately from post-machined CNC surfaces."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do tapped holes in Chinese die-castings or CNC parts fail assembly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Factories often check threads with one shop bolt instead of calibrated Go/No-Go plug and ring gauges, or allow thick anodizing and powder coating inside unmasked threads. Require Go/No-Go gauge verification after surface finishing plus chip-clearance depth checks on blind holes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does an on-site CNC or die-casting PSI replace a CNAS ISO 17025 lab test?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Bridge CMM geometric tolerances, industrial X-ray internal porosity scans, OES alloy chemistry certificates, tensile strength bars, and neutral salt-spray hours require accredited ISO/IEC 17025 laboratories. Field inspectors measure calipers, gauges, coatings, and AQL counts on unedited video."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does it cost to verify and inspect a CNC or die-casting supplier in China?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start with a $49 remote supplier check (48-hour GSXT license and bank match report). Live video factory verification is $120/hour (no 20% discount). On-site factory verification starts from $449, Pre-Shipment Inspection is $399/man-day, and full factory audits are $499/man-day with 20% off after consultation."
+      }
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.css"></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://sourciavera.com/#founder", "image": "https://sourciavera.com/assets/blog/visita-fabrica-casas-contenedor/zhang-peng-avatar.webp",
+  "name": "Zhang Peng",
+  "alternateName": "Miguel Lopez",
+  "jobTitle": "Founder",
+  "url": "https://sourciavera.com/about",
+  "worksFor": {
+    "@id": "https://sourciavera.com/#organization"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303"
+  ]
+}
+</script>
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/roboto-slab-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/css/site.css?v=20261030"><script src="/js/sv-ui.js" defer></script>
+</head>
+<body class="sv2 sv-art">
+<div class="sv-header" role="banner" id="sv-header"><div class="sv-top"><div class="sv-wrap sv-top-in"><a class="sv-logo" href="/">Sourcia<span>Vera</span></a><div class="sv-top-r"><div class="sv-lang"><a class="active" aria-current="true" lang="en">EN</a><a href="/es" lang="es">ES</a></div><a class="sv-wa-sm" href="https://wa.me/8613688057230?text=Hi%2C%20I%20want%20to%20inspect%20CNC%20machined%20or%20die-cast%20parts%20in%20China." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class="sv-brand"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg><span>WhatsApp</span></a><button type="button" class="sv-burger" aria-expanded="false" aria-controls="sv-menu" aria-label="Menu"><svg class="sv-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></div></div><div class="sv-bar" role="navigation" aria-label="Main"><div class="sv-wrap"><ul class="sv-menu" id="sv-menu"><li><a href="/">Home</a></li><li><a href="/categories">Categories</a></li><li class="has-dd"><a href="/verification-services">Services</a><ul class="sv-dd"><li><a href="/china-sourcing-process">China sourcing process</a></li><li><a href="/verification-services">Factory verification</a></li><li><a href="/live-video-factory-verification">Live video verification</a></li><li><a href="/china-sourcing-agent">China sourcing agent</a></li><li><a href="/supply-chain-supervision-china">Factory supervision</a></li><li><a href="/small-batch">Small batches</a></li><li><a href="/categories/auto-parts">Auto parts</a></li></ul></li><li class="has-dd"><a href="/how-to-choose">Resources</a><ul class="sv-dd"><li><a href="/inspection-standards">Inspection standards</a></li><li><a href="/sample-report">Sample report</a></li><li><a href="/impartiality">Impartiality</a></li><li><a href="/how-to-choose">How to choose a provider</a></li><li><a href="/case-studies">Case studies</a></li><li><a href="/engagement-models">Engagement models</a></li></ul></li><li><a href="/blog" aria-current="page">Blog</a></li><li><a href="/about">About</a></li><li><a href="/#faq-shows">FAQ</a></li><li><a href="/contact">Contact</a></li></ul></div></div></div>
+<main><div class="art-wrap"><div class="art-grid"><div class="share-rail" aria-label="Share"><a href="https://wa.me/?text=CNC%20Machining%20%26%20Die-Casting%20China%20QC%3A%20ISO%202768%20Tolerances%20https%3A%2F%2Fsourciavera.com%2Fblog%2Fcnc-machining-die-casting-china-qc-dimensional-tolerances" target="_blank" rel="noopener nofollow" aria-label="Share on WhatsApp" title="Share on WhatsApp"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg><span class="sr-only">Share on WhatsApp</span></a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcnc-machining-die-casting-china-qc-dimensional-tolerances" target="_blank" rel="noopener nofollow" aria-label="Share on Facebook" title="Share on Facebook"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false" class=""><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"/></svg><span class="sr-only">Share on Facebook</span></a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcnc-machining-die-casting-china-qc-dimensional-tolerances" target="_blank" rel="noopener nofollow" aria-label="Share on LinkedIn" title="Share on LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg><span class="sr-only">Share on LinkedIn</span></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcnc-machining-die-casting-china-qc-dimensional-tolerances&text=CNC%20Machining%20%26%20Die-Casting%20China%20QC%3A%20ISO%202768%20Tolerances" target="_blank" rel="noopener nofollow" aria-label="Share on X" title="Share on X"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="sr-only">Share on X</span></a><a href="mailto:?subject=CNC%20Machining%20%26%20Die-Casting%20China%20QC%3A%20ISO%202768%20Tolerances&body=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcnc-machining-die-casting-china-qc-dimensional-tolerances" aria-label="Share by email" title="Share by email"><svg class="st" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a></div><article class="art-main"><div class="art-head"><div class="art-langs"><a class="back" href="/blog">Back to Blog</a></div><h1>CNC Machining &amp; Die-Casting From China: ISO 2768, Thread Fit &amp; Dimensional QC</h1><div class="meta-row"><div class="meta-cat">Industrial QC</div><div class="article-meta"><strong>SourciaVera Team</strong><svg class="sv-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><time>Dec 14, 2026</time><span class="meta-sub"> · 8 min read</span></div></div></div><figure class="art-hero"><img fetchpriority="high" src="/images/cnc-machining-die-casting-china-qc-dimensional-tolerances-photo.webp" alt="CNC machined aluminum components sorted in factory production bins along active machining aisles in China" width="1200" height="630" loading="eager"><figcaption class="figure-caption">CNC-turned and milled aluminum components staged in plastic production bins inside a Chinese machining workshop prior to pre-shipment dimensional checks.</figcaption></figure><div class="article-body">
+
+  <p><strong>Short answer:</strong> Prevent out-of-spec CNC and die-cast hardware from China by locking ISO 2768 tolerances and thread gauges before paying deposits. On-site inspections check 0.01 mm caliper dimensions, Go/No-Go threads, coating microns, and ISO 2859-1 sampling on unedited video without replacing accredited CMM or metallurgy labs.</p>
+
+  <p><em>Verified as of December 14, 2026.</em></p>
+
+  <h2>Why Chinese CNC &amp; Die-Cast Parts Fail After Leaving Guangdong or Zhejiang</h2>
+
+  <p>Hardware startups and OEM buyers ordering machined housings, brackets, hydraulic manifolds, or ADC12 aluminum die-castings from <a href="/categories/industrial-equipment">Chinese precision metalworking shops</a> rarely fail on headline quotes. Rejects happen because drawings say <em>&ldquo;CNC machined per 3D STEP file&rdquo;</em> with no default tolerance class, allowing machinists to run rough feeds across critical mating bores while holding nice external chamfers.</p>
+
+  <p>Die-cast parts add two more shop-floor shortcuts: <strong>gas porosity exposed after post-machining</strong> (pinholes breaking into O-ring grooves or sealing faces) and <strong>thread binding caused by anodizing or powder coating build-up inside unmasked tapped holes</strong>. Locking quantitative specs in a <a href="/blog/how-to-write-product-specification-sheet-boq-china-factory">written specification sheet and BOQ</a> alongside clear <a href="/blog/custom-mold-tooling-ownership-chinese-factory-risks">custom die-casting mold ownership clauses</a> prevents disputes before cutting metal.</p>
+
+  <h2>Critical QC Matrix: Tolerances, Thread Fit &amp; Surface Finishing</h2>
+
+  <p>Put these five inspection gates directly onto your purchase order and critical-to-quality (CTQ) ballooned drawing (<a href="/import-glossary">review key QC terminology</a>) so neither your buyer nor the CNC shop argues over &ldquo;acceptable&rdquo; fits:</p>
+
+  <div class="table-wrap" style="overflow-x:auto">
+  <table>
+    <caption>Pre-shipment &amp; in-process inspection gates for CNC machining and aluminum/zinc die-casting in China (SourciaVera operational reference as of December 14, 2026).</caption>
+    <thead><tr><th scope="col">Inspection Gate</th><th scope="col">Common Shop Shortcut</th><th scope="col">On-Site Verification &amp; Instrument Check</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">General &amp; CTQ Dimensions</th><td>Omitting tolerance block or averaging oversized bores during T1 setup</td><td>Specify ISO 2768-m (or -f) plus bilateral CTQ limits; verify batch samples with calibrated <strong>0.01 mm</strong> digital calipers, depth gauges, and outside micrometers</td></tr>
+      <tr><th scope="row">Tapped Threads &amp; Blind Holes</th><td>Testing with a loose shop screw instead of calibrated gauges, or leaving blind-hole chips</td><td>Verify post-finish threads using calibrated Go/No-Go thread plug and ring gauges; check counterbore depth and blow-out cleanliness</td></tr>
+      <tr><th scope="row">Die-Cast Surface &amp; Machining Stock</th><td>Cold shuts, flash ridges along parting lines, or porosity on sealed CNC faces</td><td>Inspect bare-casting AQL samples prior to finishing and check machined sealing faces under directional light for open blowholes</td></tr>
+      <tr><th scope="row">Anodizing &amp; Powder Coating</th><td>Thin oxide layers (&lt; 5 &mu;m) that chalk outdoors or brittle coat peeling at edges</td><td>Measure coating thickness with eddy-current / magnetic micron gauge and witness ASTM D3359 cross-hatch tape adhesion on flat sample areas</td></tr>
+      <tr><th scope="row">Packaging &amp; Thread Protection</th><td>Bulk-dumping finished aluminum parts in sacks causing transit dings and bruised threads</td><td>Check partitioned corrugated trays, VCI oil wrap on steel, plastic thread caps, and export-grade carton drop integrity before container loading</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>4-Step Sourcing &amp; QC Sequence Before Paying Balance</h2>
+
+  <ol>
+    <li><strong>Verify the actual machining or die-casting plant ($49 remote check):</strong> In 48 hours we audit the supplier&rsquo;s 18-digit GSXT registration, licensed manufacturing scope, and mainland bank account beneficiary so you do not send tooling or CNC deposits to a desk broker subcontracting your prints.</li>
+    <li><strong>Walk the machining centers and QC room on live video ($120/hour):</strong> Book a <a href="/live-video-factory-verification">live video factory inspection</a> (Guangzhou included, unedited HD recording delivered within 24 hours; live video does not include the 20% discount) to inspect active 3-/5-axis CNC centers, die-casting presses, thread gauges, and stone inspection tables with Beijing time on screen.</li>
+    <li><strong>Deploy an inspector for First-Article (FAI) &amp; Pre-Shipment Inspection ($449 / $399/man-day / $499):</strong> Our three on-site tiers — factory verification from $449, <strong>$399/man-day Pre-Shipment Inspection &amp; First-Article check</strong>, and $499/man-day full factory audit — include <strong>20% off after detailed consultation</strong>, delivering continuous unedited inspector-on-camera measurement video before you wire the final 70% (<a href="/blog/deposit-protection-balance-payment-control-china-equipment">balance-control payment guide</a>).</li>
+    <li><strong>Coordinate die-casting, CNC post-machining, and anodizing under one lead:</strong> Many hardware orders span three workshops (a die-caster, a CNC secondary shop, and a plating house). Under <a href="/china-sourcing-agent">Direct Factory Sourcing &amp; End-to-End Quality Control</a> (quoted per project in writing under our <a href="/impartiality">buyer-only impartiality policy</a> with zero supplier kickbacks), we manage tooling, <a href="/china-sourcing-process">milestone production</a>, and <a href="/supply-chain-supervision-china">supply chain supervision in China</a>.</li>
+  </ol>
+
+  <h2>Shop-Floor Inspection Boundaries vs. Accredited Metrology Labs</h2>
+
+  <p>Match your part criticality to the right verification tier before production starts: our field engineers execute GSXT legal checks, live machining walkthroughs, <strong>0.01 mm</strong> caliper/micrometer checks, Go/No-Go thread gauging, micron coating checks, ASTM D3359 tape pulls, and ISO 2859-1 AQL lot inspection in unedited video, but <strong>we are not an accredited CNAS or ISO/IEC 17025 metrology or materials laboratory</strong> — multi-axis bridge CMM GD&amp;T reports (true position, cylindricity), industrial X-ray internal porosity imaging, OES alloy composition verification (such as 6061-T6 vs. 6063 or ADC12 vs. A380), tensile pull tests, and ASTM B117 neutral salt-spray certificates must come from accredited laboratories (compare scopes on <a href="/engagement-models">engagement models</a> and <a href="/blog/factory-acceptance-test-fat-checklist-industrial-equipment-china">our 6-stage FAT guide</a>).</p>
+
+  <h2>Free Tools to Lock Sampling &amp; Spec Clauses Today</h2>
+
+  <p>Put hard pass/fail criteria on your next RFQ without guesswork: set defect limits (Critical 0, Major 2.5, Minor 4.0) with our <a href="/inspection-standards#aql-calculator">free ISO 2859-1 AQL calculator</a>, download the <a href="/downloads/sourciavera-psi-inspection-checklist-en.pdf">PSI inspection checklist PDF</a>, review a complete <a href="/sample-report">10-section sample inspection report</a>, and inspect real field work across our <a href="/case-studies">verified China factory case studies</a>.</p>
+
+  <h2>Frequently Asked Questions</h2>
+
+  <h3>What general tolerance standard should buyers put on Chinese CNC drawings?</h3>
+  <p>Specify ISO 2768-m for standard machined features and ISO 2768-f or explicit bilateral tolerances on bearing bores, dowel holes, and mating flanges, rather than vague notes like per drawing. For aluminum die-casting, state ISO 8062 casting grades separately from post-machined CNC surfaces.</p>
+
+  <h3>Why do tapped holes in Chinese die-castings or CNC parts fail assembly?</h3>
+  <p>Factories often check threads with one shop bolt instead of calibrated Go/No-Go plug and ring gauges, or allow thick anodizing and powder coating inside unmasked threads. Require Go/No-Go gauge verification after surface finishing plus chip-clearance depth checks on blind holes.</p>
+
+  <h3>Does an on-site CNC or die-casting PSI replace a CNAS ISO 17025 lab test?</h3>
+  <p>No. Bridge CMM geometric tolerances, industrial X-ray internal porosity scans, OES alloy chemistry certificates, tensile strength bars, and neutral salt-spray hours require accredited ISO/IEC 17025 laboratories. Field inspectors measure calipers, gauges, coatings, and AQL counts on unedited video.</p>
+
+  <h3>How much does it cost to verify and inspect a CNC or die-casting supplier in China?</h3>
+  <p>Start with a $49 remote supplier check (48-hour GSXT license and bank match report). Live video factory verification is $120/hour (no 20% discount). On-site factory verification starts from $449, Pre-Shipment Inspection is $399/man-day, and full factory audits are $499/man-day with 20% off after consultation.</p>
+
+  <p class="fine-print">We provide independent supplier verification, live video walkthroughs, factory audits, witnessed FAI/pre-shipment inspection, and Direct Factory Sourcing &amp; End-to-End Quality Control from Guangzhou, China; use this guide strictly in that operational context. SourciaVera is not a CNAS/ISO 17025 metrology or metallurgical testing laboratory, X-ray NDT lab, or licensed customs broker.</p>
+
+  <aside class="author-box" aria-label="About the author">
+    <div class="author-box-head"><img class="author-avatar" src="/assets/blog/visita-fabrica-casas-contenedor/zhang-peng-avatar.webp" alt="Zhang Peng (Miguel Lopez), founder of SourciaVera" width="50" height="50" loading="lazy"><div><div class="author-box-name">Zhang Peng (Miguel Lopez)</div><div class="author-box-role">Founder, SourciaVera</div></div></div>
+    <ul class="author-box-list"><li>Based in Guangzhou, overseeing CNC machining, aluminum die-casting, and sheet-metal QC across Dongguan, Shenzhen, Foshan, Ningbo, and Suzhou</li><li>Experienced checking ISO 2768 dimensional CTQs with 0.01 mm calipers, Go/No-Go thread gauges, and anodized/powdered coating thickness before balance payment</li><li>Works strictly on the buyer&rsquo;s side with transparent pricing and zero factory commissions or workshop kickbacks</li><li>Delivers 48-hour written audit findings and continuous unedited inspector-on-camera video on every on-site verification or PSI</li></ul>
+    <p class="author-box-links"><a href="/about">About the author</a> &middot; <a href="https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303" target="_blank" rel="noopener">LinkedIn</a></p>
+  </aside>
+
+  <div class="cta-box">
+    <div class="cta-btns" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+      <a href="/supply-chain-supervision-china" class="cta-btn">Book CNC / Casting PSI ($399/man-day)</a>
+      <a href="/#remote-check" class="cta-btn">Start with $49 Remote Check</a>
+      <a href="https://wa.me/8613688057230" class="cta-btn cta-btn-wa-secondary" style="background:transparent;color:#0B7A6E;border:2px solid #25D366;padding:calc(0.85rem - 2px) calc(2rem - 2px)">Chat on WhatsApp</a>
+    </div>
+  </div>
+</div><div class="share-row"><span>Share</span><a href="https://wa.me/?text=CNC%20Machining%20%26%20Die-Casting%20China%20QC%3A%20ISO%202768%20Tolerances%20https%3A%2F%2Fsourciavera.com%2Fblog%2Fcnc-machining-die-casting-china-qc-dimensional-tolerances" target="_blank" rel="noopener nofollow" aria-label="Share on WhatsApp" title="Share on WhatsApp"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg><span class="sr-only">Share on WhatsApp</span></a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcnc-machining-die-casting-china-qc-dimensional-tolerances" target="_blank" rel="noopener nofollow" aria-label="Share on Facebook" title="Share on Facebook"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false" class=""><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"/></svg><span class="sr-only">Share on Facebook</span></a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcnc-machining-die-casting-china-qc-dimensional-tolerances" target="_blank" rel="noopener nofollow" aria-label="Share on LinkedIn" title="Share on LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg><span class="sr-only">Share on LinkedIn</span></a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcnc-machining-die-casting-china-qc-dimensional-tolerances&text=CNC%20Machining%20%26%20Die-Casting%20China%20QC%3A%20ISO%202768%20Tolerances" target="_blank" rel="noopener nofollow" aria-label="Share on X" title="Share on X"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="sr-only">Share on X</span></a><a href="mailto:?subject=CNC%20Machining%20%26%20Die-Casting%20China%20QC%3A%20ISO%202768%20Tolerances&body=https%3A%2F%2Fsourciavera.com%2Fblog%2Fcnc-machining-die-casting-china-qc-dimensional-tolerances" aria-label="Share by email" title="Share by email"><svg class="st" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a></div><div class="rel-topics"><div class="side-h rel-h">Related topics</div><a class="tag" href="/categories/industrial-equipment">Industrial Equipment</a><span class="tag">CNC &amp; Die-Casting QC</span></div></article><aside class="art-side"><div class="side-card"><div class="sc-tag">On-Site PSI / FAI</div><p class="sc-price">$399</p><div class="sc-h">CNC &amp; casting inspection</div><p>0.01 mm caliper checks, Go/No-Go thread gauging, micron coating tests, and AQL counts on unedited video (-20% after call).</p><a class="btn btn-accent" href="/supply-chain-supervision-china">Book PSI / FAI check</a></div><a class="side-wa" href="https://wa.me/8613688057230" target="_blank" rel="noopener" data-wa-location="sidebar"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class="sv-brand"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> Chat on WhatsApp</a><div class="side-pop"><div class="side-h">Popular articles</div><ol><li><a href="/blog/how-to-write-product-specification-sheet-boq-china-factory">Product Spec Sheet &amp; BOQ for China</a></li><li><a href="/blog/custom-mold-tooling-ownership-chinese-factory-risks">Custom Mold &amp; Tooling Ownership in China</a></li><li><a href="/blog/before-building-hardware-product-in-china">Before Building a Hardware Product in China</a></li><li><a href="/blog/aluminum-extrusion-6063-t5-steel-structure-china-qc-inspection">6063-T5 Aluminum &amp; Steel Structures QC</a></li></ol></div></aside></div><section class="you-may-like"><div class="sv-wrap"><div class="section-title"><span>You may also like</span></div><div class="grid-4"><a class="rel-card" href="/blog/how-to-write-product-specification-sheet-boq-china-factory"><img src="/images/how-to-write-product-specification-sheet-boq-china-factory-photo.webp" alt="Product Specification Sheet &amp; BOQ for China" width="1200" height="630" loading="lazy" decoding="async"><small>Quality Specs</small><span>Product Specification Sheet &amp; BOQ for China</span></a><a class="rel-card" href="/blog/custom-mold-tooling-ownership-chinese-factory-risks"><img src="/images/custom-mold-tooling-ownership-chinese-factory-risks-photo.webp" alt="Custom Mold &amp; Tooling Ownership in China" width="1200" height="630" loading="lazy" decoding="async"><small>Hardware Sourcing</small><span>Custom Mold &amp; Tooling Ownership in China</span></a><a class="rel-card" href="/blog/before-building-hardware-product-in-china"><img src="/images/before-building-hardware-product-in-china-photo.webp" alt="Before Building a Hardware Product in China" width="1200" height="630" loading="lazy" decoding="async"><small>Hardware Sourcing</small><span>Before Building a Hardware Product in China</span></a><a class="rel-card" href="/blog/aluminum-extrusion-6063-t5-steel-structure-china-qc-inspection"><img src="/images/aluminum-extrusion-6063-t5-steel-structure-china-qc-inspection-photo.webp" alt="6063-T5 Aluminum &amp; Steel Structures QC" width="1200" height="630" loading="lazy" decoding="async"><small>Metal QC</small><span>6063-T5 Aluminum &amp; Steel Structures QC</span></a></div></div></section></div></main>
+<div class="sv-footer" role="contentinfo"><div class="sv-wrap sv-foot-grid"><div><a class="sv-logo" href="/">Sourcia<span>Vera</span></a><p>Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door.</p><p>Based in Guangzhou. English and Spanish service. We charge the client only — no commission from factories.</p></div><div><div class="sv-foot-h">Services</div><ul class="sv-foot-list"><li><a href="/china-sourcing-process">China sourcing process</a></li><li><a href="/verification-services">Factory verification</a></li><li><a href="/live-video-factory-verification">Live video verification</a></li><li><a href="/china-sourcing-agent">China sourcing agent</a></li><li><a href="/supply-chain-supervision-china">Factory supervision</a></li><li><a href="/small-batch">Small batches</a></li><li><a href="/categories/auto-parts">Auto parts</a></li><li><a href="/verification-services/mexico">Factory verification for Mexico</a></li><li><a href="/inspection-standards">Inspection standards &amp; AQL</a></li></ul></div><div><div class="sv-foot-h">Site</div><ul class="sv-foot-list"><li><a href="/blog">Blog</a></li><li><a href="/categories">Categories</a></li><li><a href="/about">About</a></li><li><a href="/#faq-shows">FAQ</a></li><li><a href="/contact">Contact</a></li><li><a href="/press">Press</a></li><li><a href="/impartiality">Impartiality</a></li><li><a href="/case-studies">Case studies</a></li><li><a href="/engagement-models">Engagement models</a></li><li><a href="/partners">Partners</a></li></ul></div><div><div class="sv-foot-h">Follow &amp; chat</div><a class="sv-foot-wa" href="https://wa.me/8613688057230" target="_blank" rel="noopener" data-wa-location="footer"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class="sv-brand"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> WhatsApp</a><div class="sv-social"><a href="https://www.youtube.com/@sourciavera" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 576 512" aria-hidden="true" focusable="false" class=""><path d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/></svg><span class="sr-only">YouTube</span></a><a href="https://www.instagram.com/sourciavera/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg><span class="sr-only">Instagram</span></a><a href="https://www.facebook.com/people/Sourciavera/61573330655140/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false" class=""><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"/></svg><span class="sr-only">Facebook</span></a><a href="https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg><span class="sr-only">LinkedIn</span></a><a href="https://www.pinterest.com/sourciavera/" target="_blank" rel="noopener" aria-label="Pinterest" title="Pinterest"><svg viewBox="0 0 496 512" aria-hidden="true" focusable="false" class=""><path d="M496 256c0 137-111 248-248 248-25.6 0-50.2-3.9-73.4-11.1 10.1-16.5 25.2-43.5 30.8-65 3-11.6 15.4-59 15.4-59 8.1 15.4 31.7 28.5 56.8 28.5 74.8 0 128.7-68.8 128.7-154.3 0-81.9-66.9-143.2-152.9-143.2-107 0-163.9 71.8-163.9 150.1 0 36.4 19.4 81.7 50.3 96.1 4.7 2.2 7.2 1.2 8.3-3.3.8-3.4 5-20.3 6.9-28.1.6-2.5.3-4.7-1.7-7.1-10.1-12.5-18.3-35.3-18.3-56.6 0-54.7 41.4-107.6 112-107.6 60.9 0 103.6 41.5 103.6 100.9 0 67.1-33.9 113.6-78 113.6-24.3 0-42.6-20.1-36.7-44.8 7-29.5 20.5-61.3 20.5-82.6 0-19-10.2-34.9-31.4-34.9-24.9 0-44.9 25.7-44.9 60.2 0 22 7.4 36.8 7.4 36.8s-24.5 103.8-29 123.2c-5 21.4-3 51.6-.9 71.2C65.4 450.9 0 361.1 0 256 0 119 111 8 248 8s248 111 248 248z"/></svg><span class="sr-only">Pinterest</span></a><a href="https://www.quora.com/profile/Miguel-Lopez-2706" target="_blank" rel="noopener" aria-label="Quora" title="Quora"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M440.5 386.7h-29.3c-1.5 13.5-10.5 30.8-33 30.8-20.5 0-35.3-14.2-49.5-35.8 44.2-34.2 74.7-87.5 74.7-153C403.5 111.2 306.8 32 205 32 105.3 32 7.3 111.7 7.3 228.7c0 134.1 131.3 221.6 249 189C276 451.3 302 480 351.5 480c81.8 0 90.8-75.3 89-93.3zM297 329.2C277.5 300 253.3 277 205.5 277c-30.5 0-54.3 10-69 22.8l12.2 24.3c6.2-3 13-4 19.8-4 35.5 0 53.7 30.8 69.2 61.3-10 3-20.7 4.2-32.7 4.2-75 0-107.5-53-107.5-156.7C97.5 124.5 130 71 205 71c76.2 0 108.7 53.5 108.7 157.7.1 41.8-5.4 75.6-16.7 100.5z"/></svg><span class="sr-only">Quora</span></a></div></div></div><div class="sv-foot-bar"><div class="sv-wrap"><div>© 2026 SourciaVera · Guangzhou, China · All rights reserved</div><div class="sv-foot-links"><a href="/privacy" rel="nofollow">Privacy Policy</a><a href="/terms" rel="nofollow">Terms of Service</a><a href="#" role="button" data-cc="show-preferencesModal">Cookie Settings</a></div><div><span>Verified on</span> <a href="https://www.trustpilot.com/review/sourciavera.com" target="_blank" rel="noopener">Trustpilot</a> / <a href="https://clutch.co/profile/sourciavera" target="_blank" rel="noopener">Clutch</a></div><button type="button" class="sv-top-btn" data-sv-top><svg class="sv-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7M12 19V5"/></svg><span>Back to top</span></button></div></div></div>
+
+<script type="module">
+import * as CookieConsent from 'https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.esm.js';
+CookieConsent.run({
+  guiOptions: { consentModal: { layout: 'bar', position: 'bottom' } },
+  onConsent: () => {
+    if (typeof gtag !== 'undefined') {
+      const analytics = CookieConsent.acceptedCategory('analytics') ? 'granted' : 'denied';
+      gtag('consent', 'update', {analytics_storage:analytics,ad_storage:analytics,ad_user_data:analytics,ad_personalization:analytics});
+    }
+  },
+  onChange: () => {
+    if (typeof gtag !== 'undefined') {
+      const analytics = CookieConsent.acceptedCategory('analytics') ? 'granted' : 'denied';
+      gtag('consent', 'update', {analytics_storage:analytics,ad_storage:analytics,ad_user_data:analytics,ad_personalization:analytics});
+    }
+  },
+  categories: {
+    necessary: { enabled: true, readOnly: true },
+    analytics: { autoClear: { cookies: [{ name: /^(_ga|_gid)/ }] } }
+  },
+  language: {
+    default: 'en',
+    translations: {
+      en: {
+        consentModal: {
+          title: 'We use cookies',
+          description: 'We use cookies to analyze site traffic and improve your experience.',
+          acceptAllBtn: 'Accept All',
+          acceptNecessaryBtn: 'Reject All',
+          showPreferencesBtn: 'Manage Preferences'
+        },
+        preferencesModal: {
+          title: 'Cookie Preferences',
+          acceptAllBtn: 'Accept All',
+          acceptNecessaryBtn: 'Reject All',
+          savePreferencesBtn: 'Save Preferences',
+          sections: [
+            { title: 'Strictly Necessary Cookies', description: 'Essential for the site to work.', linkedCategory: 'necessary' },
+            { title: 'Analytics Cookies', description: 'Helps us understand how visitors use the site.', linkedCategory: 'analytics' }
+          ]
+        }
+      }
+    }
+  }
+});
+</script>
+</body>
+</html>
