@@ -4,7 +4,7 @@
     "name": "SourciaVera",
     "url": "https://sourciavera.com"
   },
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "note": "Questions and answers copied from the FAQPage markup of the site's non-blog pages. Blog articles carry their own FAQ sections.",
   "counts": {
     "en": 108,
@@ -204,7 +204,7 @@
       },
       {
         "question": "How much does a sourcing agent in China charge?",
-        "answer": "Direct Factory Sourcing & End-to-End Quality Control is quoted per project in writing before your order closes, with zero factory commissions. On-site verification, inspection and audit are priced separately at published rates: from $449 per visit, $399 and $499 per man-day, with tiered multi-factory/repeat rates after a detailed consultation. Always ask in writing what any sourcing quote includes.",
+        "answer": "Direct Factory Sourcing & End-to-End Quality Control is quoted per project in writing (or as an all-in turnkey quote) before your order closes, with zero factory commissions and no hidden markups. Standalone entry checks are published upfront: Remote Supplier Check ($49), Sample Consolidation & Video Check ($199, credited in full toward bulk orders with SourciaVera), Live Video ($120/hr), Factory Verification (from $449, $49 credited), PSI ($399/man-day), and Factory Audit ($499/man-day), with tiered multi-factory/repeat rates.",
         "source": "https://sourciavera.com/china-sourcing-agent"
       },
       {
@@ -214,7 +214,7 @@
       },
       {
         "question": "Can I buy from China with no minimum quantity through an agent?",
-        "answer": "It depends on the product. Custom and private-label orders start at 50 pieces, far below a typical factory minimum, and stock items are available from 1 piece. Custom orders get a sample approved before bulk production. The terms are on the small batch page.",
+        "answer": "It depends on the product. This service is built for B2B commercial trial orders and wholesale batches, not 1-piece retail. Custom and private-label runs start at 50 pieces, far below a typical factory minimum, with an approved sample before bulk production. The terms are on the small batch page.",
         "source": "https://sourciavera.com/china-sourcing-agent"
       },
       {
@@ -228,8 +228,8 @@
         "source": "https://sourciavera.com/china-sourcing-agent"
       },
       {
-        "question": "Where is the warehouse and who runs it?",
-        "answer": "The warehouse is in Guangzhou and we run it ourselves, not an outside partner. There we handle storage, consolidation, packing and quality checks. We coordinate shipping to your door; customs clearance in Mexico is handled by a licensed customs broker (agente aduanal).",
+        "question": "Where is your Guangzhou hub and who runs it?",
+        "answer": "Our Guangzhou consolidation & QC hub is operated directly by our local team for sample bench comparisons, packing verification, pre-shipment quality checks, and multi-supplier consolidation. We coordinate shipping to your door; customs clearance in Mexico is handled by a licensed customs broker (agente aduanal).",
         "source": "https://sourciavera.com/china-sourcing-agent"
       },
       {
@@ -249,7 +249,7 @@
       },
       {
         "question": "Does anyone from your team appear in the inspection video?",
-        "answer": "Yes. We inspect on unedited video and appear on camera: the people you see in our inspection videos are on our team, about 30 people across purchasing, transport and logistics, and foreign trade.",
+        "answer": "Yes. We inspect on unedited video and appear on camera: our founder-led, on-the-ground team in Guangzhou handles visits and inspections directly without agency handoffs, across purchasing, transport logistics, and foreign trade.",
         "source": "https://sourciavera.com/china-sourcing-process"
       },
       {
@@ -274,7 +274,7 @@
       },
       {
         "question": "Can I hire SourciaVera only for a factory verification or inspection without using your purchasing service?",
-        "answer": "Yes. You can book a standalone $49 remote supplier check, $120/hour live video walkthrough, $449+ on-site factory verification, $399/man-day pre-shipment inspection, or $499/man-day factory audit with zero obligation to buy through us.",
+        "answer": "Yes. You can book a standalone $49 remote supplier check, $199 sample consolidation and video comparison, $120/hour live video walkthrough, $449+ on-site factory verification, $399/man-day pre-shipment inspection, or $499/man-day factory audit with zero obligation to buy through us.",
         "source": "https://sourciavera.com/engagement-models"
       },
       {
@@ -556,7 +556,7 @@
     "es": [
       {
         "question": "¿Cuánto cobra un agente de compras en China?",
-        "answer": "El servicio de abastecimiento directo de fábrica y control de calidad de principio a fin se cotiza por proyecto por escrito antes de cerrar la compra, sin comisiones de fábricas. La verificación, inspección y auditoría en fábrica se cotizan aparte con tarifas publicadas: desde $449 por visita, $399 y $499 por día-hombre, con $49 remotos 100% acreditables; tarifa escalonada para varias plantas o recompra. Pida siempre por escrito qué incluye cada cotización.",
+        "answer": "El servicio de abastecimiento directo de fábrica y control de calidad de principio a fin se cotiza por proyecto por escrito (o llave en mano todo incluido) antes de cerrar el pedido, con 0% de comisiones de fábrica y sin márgenes ocultos. Las entradas de verificación tienen tarifa publicada: Revisión Remota ($49), Consolidación y Comparativa de Muestras en Video ($199, 100% acreditables a su pedido mayorista con SourciaVera), Videollamada ($120/h), Verificación en Fábrica (desde $449, abono $49), PSI ($399/día-hombre) y Auditoría ($499/día-hombre), con tarifa escalonada para varias plantas o recompra.",
         "source": "https://sourciavera.com/es/agente-de-compras-china"
       },
       {
@@ -566,7 +566,7 @@
       },
       {
         "question": "¿Puedo comprar en China sin cantidad mínima con un agente?",
-        "answer": "Depende del producto. En pedidos personalizados y de marca propia partimos de 50 piezas, muy por debajo del mínimo habitual de una fábrica, y hay artículos de stock desde 1 pieza. Los pedidos personalizados llevan una muestra aprobada antes de producir en serie. Las condiciones están en la página de lotes pequeños.",
+        "answer": "Depende del producto. Este servicio está orientado a pedidos comerciales de prueba y compras al por mayor B2B, no a venta minorista de 1 pieza. Las tiradas personalizadas y de marca propia parten de 50 piezas, muy por debajo del mínimo habitual de fábrica, con muestra aprobada antes de producir en serie. Las condiciones están en la página de lotes pequeños.",
         "source": "https://sourciavera.com/es/agente-de-compras-china"
       },
       {
@@ -580,8 +580,8 @@
         "source": "https://sourciavera.com/es/agente-de-compras-china"
       },
       {
-        "question": "¿Dónde está el almacén y quién lo opera?",
-        "answer": "El almacén está en Guangzhou y lo operamos nosotros, no un socio externo. Ahí hacemos almacenaje, consolidación, empaque y control de calidad. Coordinamos el envío hasta su puerta; el despacho aduanal en México lo realiza un agente aduanal con patente.",
+        "question": "¿Dónde está su centro en Guangzhou y quién lo opera?",
+        "answer": "Nuestro centro de consolidación y control de calidad en Guangzhou lo opera directamente nuestro equipo local para comparativa de muestras, verificación de empaque, control pre-embarque y consolidación de varios proveedores antes de exportar. Coordinamos el envío hasta su puerta; el despacho aduanal en México lo realiza un agente aduanal con patente.",
         "source": "https://sourciavera.com/es/agente-de-compras-china"
       },
       {
@@ -926,12 +926,12 @@
       },
       {
         "question": "¿Puedo contratar solo verificación de fábrica o inspección sin usar el servicio de agente de compras?",
-        "answer": "Sí. Puede contratar de forma independiente la revisión remota de $49, la videollamada en vivo de $120/hora, la verificación presencial desde $449, la inspección preembarque de $399 por día-hombre o la auditoría de $499 por día-hombre sin obligación de comprar a través nuestro.",
+        "answer": "Sí. Puede contratar de forma independiente la revisión remota de $49, la consolidación y comparativa de muestras en video de $199, la videollamada en vivo de $120/hora, la verificación presencial desde $449, la inspección preembarque de $399 por día-hombre o la auditoría de $499 por día-hombre sin obligación de comprar a través nuestro.",
         "source": "https://sourciavera.com/es/modelos-de-colaboracion"
       },
       {
         "question": "¿Cómo funcionan el abono de $49 y las tarifas escalonadas?",
-        "answer": "Los $49 de la Revisión Remota se descuentan al 100% si continúa con una Verificación de Fábrica en sitio (desde $449). Las visitas a varias plantas y las inspecciones ($399/día-hombre) o auditorías ($499/día-hombre) recurrentes cuentan con tarifa escalonada confirmada por escrito.",
+        "answer": "Los $49 de la Revisión Remota se descuentan al 100% si continúa con una Verificación de Fábrica en sitio (desde $449), y los $199 de Consolidación de Muestras se acreditan al 100% si delega la producción con SourciaVera. Las visitas a varias plantas y las inspecciones ($399/día-hombre) o auditorías ($499/día-hombre) recurrentes cuentan con tarifa escalonada confirmada por escrito.",
         "source": "https://sourciavera.com/es/modelos-de-colaboracion"
       },
       {
@@ -991,7 +991,7 @@
       },
       {
         "question": "¿En el video de inspección aparece alguien de su equipo?",
-        "answer": "Sí. Inspeccionamos en video sin editar y aparecemos en cámara: las personas que ve en nuestros videos de inspección son de nuestro equipo, de unas 30 personas entre compras, transporte y logística, y comercio exterior.",
+        "answer": "Sí. Inspeccionamos en video sin editar y aparecemos en cámara: nuestro equipo local en Guangzhou dirigido directamente por el fundador realiza las visitas e inspecciones sin traspasos ni intermediarios, cubriendo compras, logística y comercio exterior.",
         "source": "https://sourciavera.com/es/proceso-de-compra-china"
       },
       {
