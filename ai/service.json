@@ -5,7 +5,7 @@
     "name": "SourciaVera",
     "url": "https://sourciavera.com"
   },
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "currency": "USD",
   "price_source": "https://sourciavera.com/#services",
   "services": [
@@ -21,6 +21,23 @@
       "description": "Company registration, manufacturer-vs-trader status, address and payment-account consistency.",
       "delivery": "Written report within 48 hours of receiving payment and the supplier details; in English or Spanish as the client prefers.",
       "notes": "Credited toward an on-site verification if the client continues.",
+      "url": {
+        "en": "https://sourciavera.com/#remote-check",
+        "es": "https://sourciavera.com/es#remote-check"
+      }
+    },
+    {
+      "id": "sample-consolidation-video-check",
+      "name": "Sample Consolidation & Video Check",
+      "price": {
+        "amount": 199,
+        "currency": "USD",
+        "unit": "flat fee"
+      },
+      "price_type": "fixed",
+      "description": "Collect samples from 2 to 3 Chinese factories to Guangzhou, film an unedited HD side-by-side bench comparison video testing materials, workmanship, dimensions, and corner-cutting risks, plus objective recommendation and free overseas consolidation.",
+      "delivery": "Delivered in Guangzhou after sample arrival; excludes sample purchase cost and international courier shipping.",
+      "notes": "100% credited toward your bulk order with SourciaVera.",
       "url": {
         "en": "https://sourciavera.com/#remote-check",
         "es": "https://sourciavera.com/es#remote-check"
@@ -109,7 +126,7 @@
       "id": "small-batch",
       "name": "Small-batch orders",
       "price": null,
-      "description": "Stock items from 1 piece; custom and private-label orders from 50 pieces. Quote on request via WhatsApp.",
+      "description": "Commercial B2B trial and custom private-label orders from 50 pieces (no 1-piece retail). Written quote on request.",
       "url": {
         "en": "https://sourciavera.com/small-batch",
         "es": "https://sourciavera.com/es/lotes-pequenos"
@@ -118,6 +135,7 @@
   ],
   "capabilities": [
     "Remote Supplier Check",
+    "Sample Consolidation & Video Check",
     "Live Video Factory Verification",
     "Factory Verification (on-site visit)",
     "Pre-Shipment Inspection",

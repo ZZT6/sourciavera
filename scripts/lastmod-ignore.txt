@@ -92,3 +92,4 @@ bbd535b0  # 2026-12-13 3-round self-audit: JPG OGs, CTA dedup, 320px table scrol
 82d2d66f  # 2026-12-16 extend Australia windows review_by to 2026-12-30 & fix 17 legacy meta/og/ld description & bare & (no fact/date changes)
 15d9587942c38fae4c611b91f13c699cf30bfe48  # 2026-12-16 link-only: contextual inbound links to new packaging guides on 6 existing pages (no fact/date changes)
 34947aba  # 2026-12-16 site-wide header nav dropdown sync & blog CTA discount wording alignment (no article fact/date changes)
+764f188889e3b10d844bc0fb559f0a1bb6a26186  # 2026-12-16 strip Trustpilot/Clutch footer claim site-wide and align blog CTA/pricing wording (no article date changes)

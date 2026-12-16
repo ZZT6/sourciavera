@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "name": "SourciaVera",
   "url": "https://sourciavera.com",
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "type": "Independent third-party factory verification, inspection and sourcing service for importers buying from China",
   "tagline": {
     "en": "Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door.",
@@ -107,6 +107,22 @@
         "Spanish"
       ],
       "fact_line": "$49 flat fee — written supplier verification report delivered within 48 hours in English or Spanish.",
+      "url": {
+        "en": "https://sourciavera.com/#remote-check",
+        "es": "https://sourciavera.com/es#remote-check"
+      }
+    },
+    {
+      "id": "sample-consolidation-video-check",
+      "name": "Sample Consolidation & Video Check",
+      "price": "$199 flat fee (excludes sample cost and international courier; 100% credited toward bulk orders with SourciaVera)",
+      "deliverable": "2–3 Chinese factory samples collected in Guangzhou, unedited HD side-by-side bench comparison video, objective factory recommendation, and free overseas consolidation.",
+      "turnaround": "Delivered upon sample arrival in Guangzhou.",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "fact_line": "$199 flat fee (credited 100% on bulk order) — 2–3 factory samples bench-tested on unedited HD video in Guangzhou before committing MOQ.",
       "url": {
         "en": "https://sourciavera.com/#remote-check",
         "es": "https://sourciavera.com/es#remote-check"

@@ -129,7 +129,14 @@ nav{background:var(--navy);display:flex;justify-content:space-between;align-item
 .pricing-section{background:var(--navy);padding:5rem 3rem;text-align:center}
 .pricing-section h2{color:white;font-size:1.8rem;font-weight:700;margin-bottom:0.75rem}
 .pricing-section .sub{color:rgba(255,255,255,0.55);margin-bottom:3rem;font-size:0.95rem}
-.pricing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;max-width:56.25rem;margin:0 auto 3rem}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:60rem;margin:0 auto 3rem}
+.compliance-highlight{background:#f8fafc;border:2px solid var(--teal);border-left:6px solid var(--teal);padding:1.75rem 2rem;margin-top:2rem}
+.compliance-highlight h3{color:var(--navy);font-size:1.15rem;margin-bottom:0.65rem}
+.compliance-highlight ul{margin:0.5rem 0 0 1.25rem;color:var(--navy);font-size:0.93rem;line-height:1.8}
+.safe-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2rem}
+.safe-card{background:white;border:1.5px solid var(--border);border-top:4px solid var(--teal);padding:1.5rem}
+.safe-card h3{font-size:1rem;color:var(--navy);margin-bottom:0.5rem}
+.safe-card p{font-size:0.9rem;color:var(--muted);line-height:1.7;margin:0}
 .price-card{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);padding:1.75rem 1.25rem}
 .price-card .service-name{font-size:0.78rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.6);margin-bottom:0.75rem}
 .price-card .amount{font-size:1.6rem;font-weight:700;color:var(--yellow);margin-bottom:0.25rem}
@@ -155,8 +162,10 @@ footer{background:var(--navy);padding:2rem 3rem;display:flex;justify-content:spa
   .steps-grid{grid-template-columns:1fr 1fr}
   .step{border-right:none;border-bottom:1px solid var(--border)}
   .pricing-grid{grid-template-columns:1fr 1fr}
+  .safe-grid{grid-template-columns:1fr}
   footer{flex-direction:column;gap:0.75rem;text-align:center;padding:1.5rem}
 }
+@media(max-width:500px){.pricing-grid{grid-template-columns:1fr}}
 @media(max-width:768px){html,body{overflow-x:clip;max-width:100%}.nav-hamburger{display:flex}.nav-links{display:none}nav.nav-open .nav-links{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--navy);padding:0.75rem 1.5rem;gap:0;z-index:200;border-top:1px solid rgba(255,255,255,0.1)}nav.nav-open .nav-links a{padding:0.65rem 0;border-bottom:1px solid rgba(255,255,255,0.07);font-size:0.88rem;text-transform:uppercase;letter-spacing:0.06em}nav.nav-open .nav-links a:last-child{border-bottom:none}}
 span.sv-off{display:inline-flex;align-items:center;gap:0.4rem;background:#D62828;color:#fff;font-size:0.68rem;font-weight:600;line-height:1.2;padding:0.2rem 0.55rem;margin:0 0.45rem 0.4rem 0;border-radius:0.1875rem;letter-spacing:0.02em;vertical-align:middle;white-space:normal;text-transform:none;text-align:left}
 span.sv-off b{color:#fff;font-size:0.85rem;font-weight:800;letter-spacing:0}
@@ -308,7 +317,7 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
           "name": "How much does a sourcing agent in China charge?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Direct Factory Sourcing & End-to-End Quality Control is quoted per project in writing before your order closes, with zero factory commissions. On-site verification, inspection and audit are priced separately at published rates: from $449 per visit, $399 and $499 per man-day, with tiered multi-factory/repeat rates after a detailed consultation. Always ask in writing what any sourcing quote includes."
+            "text": "Direct Factory Sourcing & End-to-End Quality Control is quoted per project in writing (or as an all-in turnkey quote) before your order closes, with zero factory commissions and no hidden markups. Standalone entry checks are published upfront: Remote Supplier Check ($49), Sample Consolidation & Video Check ($199, credited in full toward bulk orders with SourciaVera), Live Video ($120/hr), Factory Verification (from $449, $49 credited), PSI ($399/man-day), and Factory Audit ($499/man-day), with tiered multi-factory/repeat rates."
           }
         },
         {
@@ -324,7 +333,7 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
           "name": "Can I buy from China with no minimum quantity through an agent?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends on the product. Custom and private-label orders start at 50 pieces, far below a typical factory minimum, and stock items are available from 1 piece. Custom orders get a sample approved before bulk production. The terms are on the small batch page."
+            "text": "It depends on the product. This service is built for B2B commercial trial orders and wholesale batches, not 1-piece retail. Custom and private-label runs start at 50 pieces, far below a typical factory minimum, with an approved sample before bulk production. The terms are on the small batch page."
           }
         },
         {
@@ -345,10 +354,10 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
         },
         {
           "@type": "Question",
-          "name": "Where is the warehouse and who runs it?",
+          "name": "Where is your Guangzhou hub and who runs it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The warehouse is in Guangzhou and we run it ourselves, not an outside partner. There we handle storage, consolidation, packing and quality checks. We coordinate shipping to your door; customs clearance in Mexico is handled by a licensed customs broker (agente aduanal)."
+            "text": "Our Guangzhou consolidation & QC hub is operated directly by our local team for sample bench comparisons, packing verification, pre-shipment quality checks, and multi-supplier consolidation. We coordinate shipping to your door; customs clearance in Mexico is handled by a licensed customs broker (agente aduanal)."
           }
         }
       ]
@@ -368,7 +377,7 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
   <div class="hero-tag">Sourcing agent · China</div>
   <h1>China Sourcing Agent for Importers in Mexico and Latin America</h1>
   <p>SourciaVera is a dedicated <strong>Mexico sourcing agent</strong> and China sourcing agent in Guangzhou providing <strong>Direct Factory Sourcing &amp; End-to-End Quality Control</strong> for importers in Mexico and Latin America. We choose verified factories, negotiate directly in Chinese, inspect every order on unedited video, and confirm every project quote in writing with zero factory commissions.</p>
-  <p style="font-size:0.82rem;opacity:0.85;margin-top:0.5rem">Verified as of 2026-12-08</p>
+  <p style="font-size:0.82rem;opacity:0.85;margin-top:0.5rem">Verified as of 2026-12-16</p>
   <div class="hero-btns">
     <a href="/#contact" data-service="Procurement Partner (long-term)" class="btn-coral">Request a Quote</a>
     <a href="https://wa.me/8613688057230" class="btn-wa">Chat on WhatsApp</a>
@@ -377,45 +386,102 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
 
 <section class="section">
   <div class="section-inner">
-    <div class="section-label">Process</div>
-    <h2>How we work: from search to shipping</h2>
-    <p>You can start with the $49 remote supplier check, which returns a written report within 48 hours, before committing more money. After that, the work follows six steps.</p><div class="cards-grid"><div class="card"><h3>1. Find and verify the factory</h3><p>We look for factories for your product and confirm they are real. If you already have one, we start with the $49 remote check or an on-site <a href="/verification-services">factory verification</a>.</p></div><div class="card"><h3>2. Negotiate</h3><p>We negotiate in Chinese, directly with the factory and on your behalf.</p></div><div class="card"><h3>3. Sample</h3><p>We order and review the sample before moving to bulk production.</p></div><div class="card"><h3>4. Production follow-up</h3><p>Our team in Guangzhou follows <a href="/supply-chain-supervision-china">production at the factory</a>.</p></div><div class="card"><h3>5. Inspection before export</h3><p>We inspect the order at the factory and record video before it leaves China.</p></div><div class="card"><h3>6. Loading and shipping</h3><p>We coordinate shipping from the factory to your door and give you an all-in price before production (DDP available, duties and delivery included). Customs clearance in Mexico is handled by a licensed customs broker (agente aduanal). If you have a Mexican importer registration (padr&oacute;n de importadores), the goods are imported under your name so you can credit the VAT. We declare the real invoice value &mdash; <a href="/blog/mexico-customs-law-reform-undervalued-goods-seizure-importers">no undervaluation</a>.</p></div></div><p>See the <a href="/china-sourcing-process">China sourcing process, from factory to your door</a>, with what you receive at each step.</p>
+    <div class="section-label">Start Small</div>
+    <h2>Low-threshold entry: already found a factory, or still shortlisting?</h2>
+    <p>Not ready to hand over a full bulk order yet? Verify suppliers or compare physical samples upfront with clear, written deliverables.</p>
+    <div class="cards-grid">
+      <div class="card">
+        <h3>Already Found a Supplier → $49 Remote Supplier Check</h3>
+        <p>Send us an Alibaba/1688 link or Chinese company name. Within 48 hours you receive a written GSXT registry check confirming real business scope, manufacturer vs. trading status, and payee bank account alignment. <strong>100% credited</strong> if you continue with an on-site Factory Verification (from $449).</p>
+        <p style="margin-top:0.85rem"><a href="/#remote-check" style="color:var(--coral);font-weight:700;text-decoration:none">Start with a $49 Remote Check &rarr;</a></p>
+      </div>
+      <div class="card">
+        <h3>Still Choosing a Factory → $199 Sample Consolidation &amp; Video Check</h3>
+        <p>We collect samples from <strong>2&ndash;3 source factories</strong> to our Guangzhou hub, shoot an <strong>unedited HD bench comparison video</strong> measuring materials, build quality, tolerances, and common corner-cutting risks, and give an objective recommendation. Free consolidation if you want samples shipped overseas. <em>Note: $199 excludes sample product cost and international courier; <strong>100% credited</strong> toward your bulk order with SourciaVera.</em></p>
+        <p style="margin-top:0.85rem"><a href="/#contact" data-service="Sample Consolidation & Video Check ($199)" style="color:var(--coral);font-weight:700;text-decoration:none">Request Sample Consolidation ($199) &rarr;</a></p>
+      </div>
+    </div>
   </div>
 </section>
+
+<section class="section" style="background:var(--light)">
+  <div class="section-inner">
+    <div class="section-label">Process</div>
+    <h2>How we work: from search to shipping</h2>
+    <p>Once your supplier or sample winner is validated, our end-to-end sourcing and QC workflow follows six structured steps:</p><div class="cards-grid"><div class="card"><h3>1. Find and verify the factory</h3><p>We shortlist direct manufacturers and confirm GSXT records and physical production. If you already have one, we start with the $49 remote check or an on-site <a href="/verification-services">factory verification</a>.</p></div><div class="card"><h3>2. Negotiate</h3><p>We negotiate in Chinese, directly with the factory and on your behalf.</p></div><div class="card"><h3>3. Sample bench check</h3><p>We consolidate and test physical samples against specs on unedited video before moving to bulk production.</p></div><div class="card"><h3>4. Production follow-up</h3><p>Our team in Guangzhou follows <a href="/supply-chain-supervision-china">production at the factory</a>.</p></div><div class="card"><h3>5. Inspection before export</h3><p>We inspect the finished order on site and deliver unedited video before you authorize balance payment.</p></div><div class="card"><h3>6. Loading &amp; broker-cleared delivery</h3><p>We coordinate export loading and freight from China to your door, handing off customs clearance to a licensed broker in your destination country.</p></div></div>
+    <div class="compliance-highlight">
+      <h3>Mexico &amp; Latin America Customs Compliance Built In Before Production</h3>
+      <p style="margin:0 0 0.5rem;color:var(--navy);font-size:0.93rem">For importers shipping from China to Mexico and Latin America, we align factory paperwork and landed terms upfront so cargo clears cleanly:</p>
+      <ul>
+        <li><strong>Licensed customs broker (<em>agente aduanal con patente</em>):</strong> all Mexican customs entries are handled by an authorized customs broker alongside an upfront all-in quote before production.</li>
+        <li><strong>Import under your <em>padr&oacute;n de importadores</em> (VAT credit) or qualified <em>comercializadora</em>:</strong> import directly under your company name to credit VAT (IVA), or clear through an authorized <em>comercializadora</em> issuing a local Mexican CFDI invoice.</li>
+        <li><strong>100% real-value invoice declaration (no undervaluation):</strong> commercial invoices, packing lists, wire transfers, and MVE filings match real transaction values (<a href="/blog/mexico-customs-law-reform-undervalued-goods-seizure-importers">zero undervaluation risk</a>).</li>
+      </ul>
+    </div>
+    <p style="margin-top:1.25rem">See the <a href="/china-sourcing-process">China sourcing process, from factory to your door</a>, with what you receive at each step.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-label">Financial Safeguards</div>
+    <h2>How Your Money Stays Safe</h2>
+    <p>Buying directly from China should not mean wiring money blind. Every step keeps payment control in your hands:</p>
+    <div class="safe-grid">
+      <div class="safe-card">
+        <h3>1. Transparent Per-Request Entry Fees</h3>
+        <p>Start with published standalone fees ($49 remote check, $199 sample consolidation &amp; video, $120/hr live walkthrough, or $399&ndash;$499 on-site QC) with zero obligation to lock into a bulk contract.</p>
+      </div>
+      <div class="safe-card">
+        <h3>2. Milestone-Gated Production Payments</h3>
+        <p>We verify GSXT entity records and plant capability before your deposit is placed, and track raw materials and mid-production progress before anything moves toward packing.</p>
+      </div>
+      <div class="safe-card">
+        <h3>3. 100% Unedited Video Before Balance Release</h3>
+        <p>No bulk balance payment is cleared until you inspect continuous, unedited factory inspection footage and defect counts confirming goods match the approved sample.</p>
+      </div>
+      <div class="safe-card">
+        <h3>4. Written Upfront Quotes &amp; Zero Kickbacks</h3>
+        <p>Bulk sourcing is governed by a written project-based quote agreed upfront, billed only when an order proceeds, under a strict policy of 0% factory commissions or undisclosed markups.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section" style="background:var(--light)">
   <div class="section-inner">
     <div class="section-label">Pricing</div>
-    <h2>How pricing works: transparent project-based quotes</h2>
-    <p>Direct Factory Sourcing &amp; End-to-End Quality Control is quoted per project in writing based on product scope and order complexity, and is charged only when your purchase closes.</p><p>On-site verification, inspection and audit are priced separately at our published rates: factory verification from $449 per visit, pre-shipment inspection $399 per man-day and factory audit $499 per man-day. The $49 remote check is credited in full toward on-site verification, and multi-factory or repeat orders qualify for tiered rates. If you first want to see a factory live, a <a href="/live-video-factory-verification">live video factory verification</a> costs $120 per hour.</p>
+    <h2>How pricing works: project-based written quotes</h2>
+    <p>Direct Factory Sourcing &amp; End-to-End Quality Control uses a clear <strong>project-based written quote</strong> (or all-in turnkey quote) confirmed upfront in writing based on product complexity and volume &mdash; with zero factory commissions, no hidden unit-price markups, and billing only when an order goes ahead.</p><p>Entry checks and standalone QC follow published flat rates: Remote Supplier Check $49 (100% credited toward on-site visit), Sample Consolidation &amp; Video Check $199 (100% credited toward bulk orders with SourciaVera; sample cost and international courier paid separately), Live Video Verification $120/hr, Factory Verification from $449/visit, Pre-Shipment Inspection $399/man-day, and Factory Audit $499/man-day, with tiered rates for multi-factory or repeat orders.</p>
   </div>
 </section>
 <section class="section">
   <div class="section-inner">
     <div class="section-label">Quality</div>
     <h2>Inspection at the factory before export: every order</h2>
-    <p>Every order is inspected at the factory before it is exported, large or small. On small batches (custom orders start at 50 pieces) every piece is checked; on large orders we apply the sampling agreed in advance. Everything is recorded on video and sent to you.</p><p>The sampling rules are in our <a href="/inspection-standards">inspection standards</a>, and the kind of evidence you receive is in the <a href="/sample-report">sample report</a>.</p>
+    <p>Every order is inspected at the factory before it is exported, large or small. On small commercial trial batches (custom orders start at 50 pieces) every piece is checked; on large orders we apply the sampling agreed in advance. Everything is recorded on video and sent to you.</p><p>The sampling rules are in our <a href="/inspection-standards">inspection standards</a>, and the kind of evidence you receive is in the <a href="/sample-report">sample report</a>.</p>
   </div>
 </section>
 <section class="section" style="background:var(--light)">
   <div class="section-inner">
-    <div class="section-label">Warehouse</div>
-    <h2>Our own warehouse in Guangzhou</h2>
-    <p>We do the storage ourselves; it is not outsourced to a partner. In Guangzhou we handle four functions: storage, consolidation, packing and quality checks.</p>
+    <div class="section-label">Guangzhou Operations</div>
+    <h2>Guangzhou consolidation &amp; QC hub</h2>
+    <p>We operate a Guangzhou consolidation &amp; QC hub specifically built for sample bench comparisons, packing verification, and multi-supplier consolidation before export loading.</p>
   </div>
 </section>
 
 <section class="section">
   <div class="section-inner">
     <div class="section-label">Products</div>
-    <h2>Products: auto parts first, in three categories</h2>
-    <p>We work in three categories, with auto parts first:</p><ul style="margin:0 0 1rem 1.2rem;color:var(--muted);font-size:0.95rem;line-height:1.9"><li><a href="/categories/auto-parts">Auto parts</a>, including OEM/ODM private-label development (see <a href="/blog/oem-vs-odm-auto-parts-private-label-china">OEM vs ODM for auto parts</a>).</li><li><a href="/categories/construction">Construction</a>.</li><li><a href="/categories/badges-medals-keychains">Custom badges, medals and keychains</a>.</li><li><a href="/categories/industrial-equipment">Industrial equipment</a>, focused on industrial shredders for waste and treatment machinery.</li></ul>
+    <h2>Products: four core verticals from Guangzhou</h2>
+    <p>We specialize in four core product categories, led by auto parts and industrial machinery:</p><ul style="margin:0 0 1rem 1.2rem;color:var(--muted);font-size:0.95rem;line-height:1.9"><li><a href="/categories/auto-parts">Auto parts</a>, including OEM/ODM private-label development (see <a href="/blog/oem-vs-odm-auto-parts-private-label-china">OEM vs ODM for auto parts</a>).</li><li><a href="/categories/construction">Construction &amp; expandable container homes</a>.</li><li><a href="/categories/badges-medals-keychains">Custom badges, medals and keychains</a>.</li><li><a href="/categories/industrial-equipment">Industrial equipment</a>, including industrial shredders, autoclaves, and processing machinery.</li></ul>
   </div>
 </section>
 <section class="section" style="background:var(--light)">
   <div class="section-inner">
     <div class="section-label">Team</div>
-    <h2>A team of about 30 people</h2>
-    <p>We are a team of about 30 people in Guangzhou, across purchasing, transport and logistics, and foreign trade.</p>
+    <h2>Founder-led, on-the-ground team in Guangzhou</h2>
+    <p>Founder-led, on-the-ground team in Guangzhou — direct execution without agency handoffs across supplier purchasing, transport coordination, quality checks, and foreign trade.</p>
   </div>
 </section>
 <section class="section">
@@ -431,7 +497,7 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
     <h2>Sourcing agent vs third-party verification</h2>
     <p style="color:var(--muted);font-size:0.95rem;margin-bottom:2rem">We compare our own services so you can pick the one that fits your situation.</p>
     <div style="overflow-x:auto">
-      <table style="width:100%;border-collapse:collapse;font-size:0.9rem;min-width:44rem"><caption style="text-align:left;color:#334155;font-size:0.82rem;padding-bottom:0.5rem">Comparison between a full China sourcing agent and standalone third-party verification (SourciaVera, verified as of 2026-12-08).</caption>
+      <table style="width:100%;border-collapse:collapse;font-size:0.9rem;min-width:44rem"><caption style="text-align:left;color:#334155;font-size:0.82rem;padding-bottom:0.5rem">Comparison between a full China sourcing agent and standalone third-party verification (SourciaVera, verified as of 2026-12-16).</caption>
         <thead>
           <tr>
             <th style="text-align:left;padding:0.85rem 1.1rem;background:var(--navy);color:rgba(255,255,255,0.6);font-weight:500;font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;width:24%"></th>
@@ -479,8 +545,8 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
 
 <section class="section" id="ai-direct-answer">
   <div class="section-inner">
-    <h2>China sourcing agent with transparent commission</h2>
-    <p><strong>SourciaVera is a Guangzhou-based China sourcing agent serving importers in English and Spanish with Direct Factory Sourcing &amp; End-to-End Quality Control. We charge only the buyer — zero factory commissions — with transparent project-based quotes, every factory visit filmed on unedited video, plus optional $49 remote checks and $120/hour live video walkthroughs.</strong></p>
+    <h2>Direct Factory Sourcing &amp; End-to-End Quality Control with written project quotes</h2>
+    <p><strong>SourciaVera is a Guangzhou-based China sourcing agent serving importers in English and Spanish with Direct Factory Sourcing &amp; End-to-End Quality Control. We charge only the buyer — zero factory commissions — with upfront project-based written quotes, every factory visit filmed on unedited video, plus optional $49 remote checks, $199 sample consolidation comparisons, and $120/hour live video walkthroughs.</strong></p>
     <p style="color:var(--muted);font-size:0.95rem;margin-top:0.9rem">You can start with verification only or hire our team for end-to-end purchasing. On-site factory verification starts from $449 per visit (written report in 48 hours), pre-shipment inspection is $399 per man-day, and full factory audits are $499 per man-day ($49 remote check credited toward on-site verification; tiered rates for multi-factory or repeat orders). See our <a href="/engagement-models">engagement models</a> and <a href="/impartiality">impartiality statement</a> for full terms.</p>
   </div>
 
@@ -490,7 +556,7 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
   <p>Every stage of buying from China carries a different level of financial exposure. The table below summarizes SourciaVera&apos;s published rates (buyer-paid only, zero factory commissions) so you can match scope to order value before wiring funds.</p>
   <div style="overflow-x:auto;margin:1.25rem 0">
     <table style="width:100%;border-collapse:collapse;font-size:0.9rem;min-width:44rem">
-      <caption style="text-align:left;color:#334155;font-size:0.82rem;padding-bottom:0.5rem">SourciaVera service and pricing decision table by order value (published rates verified as of 2026-12-08).</caption>
+      <caption style="text-align:left;color:#334155;font-size:0.82rem;padding-bottom:0.5rem">SourciaVera service and pricing decision table by order value (published rates verified as of 2026-12-16).</caption>
       <thead>
         <tr>
           <th style="text-align:left;padding:0.65rem;border-bottom:2px solid var(--border)">Service</th>
@@ -505,6 +571,12 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
           <td style="padding:0.65rem;border-bottom:1px solid var(--border)">$49</td>
           <td style="padding:0.65rem;border-bottom:1px solid var(--border)">$300 – $5,000 (initial deposit screen)</td>
           <td style="padding:0.65rem;border-bottom:1px solid var(--border)">GSXT 18-digit USCC check, business scope, registered address satellite review, English or Spanish report in 48 hours.</td>
+        </tr>
+        <tr>
+          <td style="padding:0.65rem;border-bottom:1px solid var(--border)"><strong>Sample Consolidation &amp; Video Check</strong></td>
+          <td style="padding:0.65rem;border-bottom:1px solid var(--border)">$199 (100% credited on bulk order; sample/courier separate)</td>
+          <td style="padding:0.65rem;border-bottom:1px solid var(--border)">Comparing 2&ndash;3 candidate suppliers before MOQ</td>
+          <td style="padding:0.65rem;border-bottom:1px solid var(--border)">Samples collected to Guangzhou, unedited HD bench comparison video, objective pick, and free overseas sample consolidation.</td>
         </tr>
         <tr>
           <td style="padding:0.65rem;border-bottom:1px solid var(--border)"><strong>Live Video Factory Verification</strong></td>
@@ -557,7 +629,7 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
           <span class="faq-toggle">+</span>
         </button>
         <div class="faq-a">
-          <div class="faq-a-inner">Direct Factory Sourcing &amp; End-to-End Quality Control is quoted per project in writing before your order closes, with zero factory commissions. On-site verification, inspection and audit are priced separately at published rates: from $449 per visit, $399 and $499 per man-day, with tiered multi-factory/repeat rates after a detailed consultation. Always ask in writing what any sourcing quote includes.</div>
+          <div class="faq-a-inner">Direct Factory Sourcing &amp; End-to-End Quality Control is quoted per project in writing (or as an all-in turnkey quote) before your order closes, with zero factory commissions and no hidden markups. Standalone entry checks are published upfront: Remote Supplier Check ($49), Sample Consolidation &amp; Video Check ($199, credited in full toward bulk orders with SourciaVera), Live Video ($120/hr), Factory Verification (from $449, $49 credited), PSI ($399/man-day), and Factory Audit ($499/man-day), with tiered multi-factory/repeat rates.</div>
         </div>
       </div>
 
@@ -577,7 +649,7 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
           <span class="faq-toggle">+</span>
         </button>
         <div class="faq-a">
-          <div class="faq-a-inner">It depends on the product. Custom and private-label orders start at 50 pieces, far below a typical factory minimum, and stock items are available from 1 piece. Custom orders get a sample approved before bulk production. The terms are on the <a href="/small-batch">small batch</a> page.</div>
+          <div class="faq-a-inner">It depends on the product. This service is built for B2B commercial trial orders and wholesale batches, not 1-piece retail. Custom and private-label runs start at 50 pieces, far below a typical factory minimum, with an approved sample before bulk production. The terms are on the <a href="/small-batch">small batch</a> page.</div>
         </div>
       </div>
 
@@ -603,11 +675,11 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
 
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)">
-          <span class="faq-q-text">Where is the warehouse and who runs it?</span>
+          <span class="faq-q-text">Where is your Guangzhou hub and who runs it?</span>
           <span class="faq-toggle">+</span>
         </button>
         <div class="faq-a">
-          <div class="faq-a-inner">The warehouse is in Guangzhou and we run it ourselves, not an outside partner. There we handle storage, consolidation, packing and quality checks. We coordinate shipping to your door; customs clearance in Mexico is handled by a licensed customs broker (agente aduanal).</div>
+          <div class="faq-a-inner">Our Guangzhou consolidation &amp; QC hub is operated directly by our local team for sample bench comparisons, packing verification, pre-shipment quality checks, and multi-supplier consolidation. We coordinate shipping to your door; customs clearance in Mexico is handled by a licensed customs broker (agente aduanal).</div>
         </div>
       </div>
 
@@ -622,29 +694,34 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
   <p class="sub">We publish our prices &mdash; no need to call just to find out.</p>
   <div class="pricing-grid">
     <div class="price-card">
+      <div class="service-name">Remote Supplier Check</div>
+      <span class="sv-off"><b>100% credit</b><i>toward on-site visit</i></span><div class="amount">$49</div>
+      <div class="per">48h GSXT &amp; payee check</div>
+    </div>
+    <div class="price-card">
+      <div class="service-name">Sample Consolidation &amp; Video</div>
+      <span class="sv-off"><b>100% credit</b><i>toward bulk order</i></span><div class="amount">$199</div>
+      <div class="per">2&ndash;3 factories · sample/courier excl.</div>
+    </div>
+    <div class="price-card">
       <div class="service-name">Live Video Verification</div>
       <div class="amount">$120</div>
-      <div class="per">per hour</div>
+      <div class="per">per hour (1h min)</div>
     </div>
     <div class="price-card">
       <div class="service-name">Factory Verification</div>
       <span class="sv-off"><b>$49 credit</b><i>from remote check</i></span><div class="amount">$449</div>
-      <div class="per">per visit</div>
+      <div class="per">from / visit</div>
     </div>
     <div class="price-card">
-      <div class="service-name">Pre-Shipment Inspection</div>
-      <span class="sv-off"><b>Tiered</b><i>multi-factory / repeat</i></span><div class="amount">$399</div>
-      <div class="per">per day</div>
+      <div class="service-name">PSI Inspection &amp; Audit</div>
+      <span class="sv-off"><b>Tiered</b><i>multi-factory / repeat</i></span><div class="amount">$399–$499</div>
+      <div class="per">$399 PSI · $499 Audit / man-day</div>
     </div>
     <div class="price-card">
-      <div class="service-name">Full Factory Audit</div>
-      <span class="sv-off"><b>Tiered</b><i>multi-factory / repeat</i></span><div class="amount">$499</div>
-      <div class="per">per day</div>
-    </div>
-    <div class="price-card">
-      <div class="service-name">Direct Factory Sourcing &amp; End-to-End Quality Control</div>
-      <div class="amount">Custom</div>
-      <div class="per">project-based quote</div>
+      <div class="service-name">Direct Factory Sourcing &amp; QC</div>
+      <div class="amount">Written</div>
+      <div class="per">project-based quote · 0% kickback</div>
     </div>
   </div>
   <div class="pricing-btns">
@@ -664,7 +741,7 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
   </div>
 </div>
 
-<div class="sv-footer" role="contentinfo"><div class="sv-wrap sv-foot-grid"><div><a class="sv-logo" href="/">Sourcia<span>Vera</span></a><p>Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door.</p><p>Based in Guangzhou. English and Spanish service. We charge the client only — no commission from factories.</p></div><div><div class="sv-foot-h">Services</div><ul class="sv-foot-list"><li><a href="/china-sourcing-process">China sourcing process</a></li><li><a href="/verification-services">Factory verification</a></li><li><a href="/live-video-factory-verification">Live video verification</a></li><li><a href="/china-sourcing-agent">China sourcing agent</a></li><li><a href="/supply-chain-supervision-china">Factory supervision</a></li><li><a href="/small-batch">Small batches</a></li><li><a href="/categories/auto-parts">Auto parts</a></li><li><a href="/verification-services/mexico">Factory verification for Mexico</a></li><li><a href="/inspection-standards">Inspection standards &amp; AQL</a></li></ul></div><div><div class="sv-foot-h">Site</div><ul class="sv-foot-list"><li><a href="/blog">Blog</a></li><li><a href="/categories">Categories</a></li><li><a href="/about">About</a></li><li><a href="/#faq-shows">FAQ</a></li><li><a href="/contact">Contact</a></li><li><a href="/press">Press</a></li><li><a href="/impartiality">Impartiality</a></li><li><a href="/case-studies">Case studies</a></li><li><a href="/engagement-models">Engagement models</a></li><li><a href="/partners">Partners</a></li></ul></div><div><div class="sv-foot-h">Follow & chat</div><a class="sv-foot-wa" href="https://wa.me/8613688057230" target="_blank" rel="noopener" data-wa-location="footer"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class="sv-brand"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> WhatsApp</a><div class="sv-social"><a href="https://www.youtube.com/@sourciavera" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 576 512" aria-hidden="true" focusable="false" class=""><path d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/></svg><span class="sr-only">YouTube</span></a><a href="https://www.instagram.com/sourciavera/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg><span class="sr-only">Instagram</span></a><a href="https://www.facebook.com/people/Sourciavera/61573330655140/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false" class=""><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"/></svg><span class="sr-only">Facebook</span></a><a href="https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg><span class="sr-only">LinkedIn</span></a><a href="https://www.pinterest.com/sourciavera/" target="_blank" rel="noopener" aria-label="Pinterest" title="Pinterest"><svg viewBox="0 0 496 512" aria-hidden="true" focusable="false" class=""><path d="M496 256c0 137-111 248-248 248-25.6 0-50.2-3.9-73.4-11.1 10.1-16.5 25.2-43.5 30.8-65 3-11.6 15.4-59 15.4-59 8.1 15.4 31.7 28.5 56.8 28.5 74.8 0 128.7-68.8 128.7-154.3 0-81.9-66.9-143.2-152.9-143.2-107 0-163.9 71.8-163.9 150.1 0 36.4 19.4 81.7 50.3 96.1 4.7 2.2 7.2 1.2 8.3-3.3.8-3.4 5-20.3 6.9-28.1.6-2.5.3-4.7-1.7-7.1-10.1-12.5-18.3-35.3-18.3-56.6 0-54.7 41.4-107.6 112-107.6 60.9 0 103.6 41.5 103.6 100.9 0 67.1-33.9 113.6-78 113.6-24.3 0-42.6-20.1-36.7-44.8 7-29.5 20.5-61.3 20.5-82.6 0-19-10.2-34.9-31.4-34.9-24.9 0-44.9 25.7-44.9 60.2 0 22 7.4 36.8 7.4 36.8s-24.5 103.8-29 123.2c-5 21.4-3 51.6-.9 71.2C65.4 450.9 0 361.1 0 256 0 119 111 8 248 8s248 111 248 248z"/></svg><span class="sr-only">Pinterest</span></a><a href="https://www.quora.com/profile/Miguel-Lopez-2706" target="_blank" rel="noopener" aria-label="Quora" title="Quora"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M440.5 386.7h-29.3c-1.5 13.5-10.5 30.8-33 30.8-20.5 0-35.3-14.2-49.5-35.8 44.2-34.2 74.7-87.5 74.7-153C403.5 111.2 306.8 32 205 32 105.3 32 7.3 111.7 7.3 228.7c0 134.1 131.3 221.6 249 189C276 451.3 302 480 351.5 480c81.8 0 90.8-75.3 89-93.3zM297 329.2C277.5 300 253.3 277 205.5 277c-30.5 0-54.3 10-69 22.8l12.2 24.3c6.2-3 13-4 19.8-4 35.5 0 53.7 30.8 69.2 61.3-10 3-20.7 4.2-32.7 4.2-75 0-107.5-53-107.5-156.7C97.5 124.5 130 71 205 71c76.2 0 108.7 53.5 108.7 157.7.1 41.8-5.4 75.6-16.7 100.5z"/></svg><span class="sr-only">Quora</span></a></div></div></div><div class="sv-foot-bar"><div class="sv-wrap"><div>© 2026 SourciaVera · Guangzhou, China · All rights reserved</div><div class="sv-foot-links"><a href="/privacy" rel="nofollow">Privacy Policy</a><a href="/terms" rel="nofollow">Terms of Service</a><a href="#" role="button" data-cc="show-preferencesModal">Cookie Settings</a></div><div><span>Verified on</span> <a href="https://www.trustpilot.com/review/sourciavera.com" target="_blank" rel="noopener">Trustpilot</a> / <a href="https://clutch.co/profile/sourciavera" target="_blank" rel="noopener">Clutch</a></div><button type="button" class="sv-top-btn" data-sv-top><svg class="sv-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7M12 19V5"/></svg><span>Back to top</span></button></div></div></div>
+<div class="sv-footer" role="contentinfo"><div class="sv-wrap sv-foot-grid"><div><a class="sv-logo" href="/">Sourcia<span>Vera</span></a><p>Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door.</p><p>Based in Guangzhou. English and Spanish service. We charge the client only — no commission from factories.</p></div><div><div class="sv-foot-h">Services</div><ul class="sv-foot-list"><li><a href="/china-sourcing-process">China sourcing process</a></li><li><a href="/verification-services">Factory verification</a></li><li><a href="/live-video-factory-verification">Live video verification</a></li><li><a href="/china-sourcing-agent">China sourcing agent</a></li><li><a href="/supply-chain-supervision-china">Factory supervision</a></li><li><a href="/small-batch">Small batches</a></li><li><a href="/categories/auto-parts">Auto parts</a></li><li><a href="/verification-services/mexico">Factory verification for Mexico</a></li><li><a href="/inspection-standards">Inspection standards &amp; AQL</a></li></ul></div><div><div class="sv-foot-h">Site</div><ul class="sv-foot-list"><li><a href="/blog">Blog</a></li><li><a href="/categories">Categories</a></li><li><a href="/about">About</a></li><li><a href="/#faq-shows">FAQ</a></li><li><a href="/contact">Contact</a></li><li><a href="/press">Press</a></li><li><a href="/impartiality">Impartiality</a></li><li><a href="/case-studies">Case studies</a></li><li><a href="/engagement-models">Engagement models</a></li><li><a href="/partners">Partners</a></li></ul></div><div><div class="sv-foot-h">Follow & chat</div><a class="sv-foot-wa" href="https://wa.me/8613688057230" target="_blank" rel="noopener" data-wa-location="footer"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class="sv-brand"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> WhatsApp</a><div class="sv-social"><a href="https://www.youtube.com/@sourciavera" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 576 512" aria-hidden="true" focusable="false" class=""><path d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/></svg><span class="sr-only">YouTube</span></a><a href="https://www.instagram.com/sourciavera/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg><span class="sr-only">Instagram</span></a><a href="https://www.facebook.com/people/Sourciavera/61573330655140/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false" class=""><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"/></svg><span class="sr-only">Facebook</span></a><a href="https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg><span class="sr-only">LinkedIn</span></a><a href="https://www.pinterest.com/sourciavera/" target="_blank" rel="noopener" aria-label="Pinterest" title="Pinterest"><svg viewBox="0 0 496 512" aria-hidden="true" focusable="false" class=""><path d="M496 256c0 137-111 248-248 248-25.6 0-50.2-3.9-73.4-11.1 10.1-16.5 25.2-43.5 30.8-65 3-11.6 15.4-59 15.4-59 8.1 15.4 31.7 28.5 56.8 28.5 74.8 0 128.7-68.8 128.7-154.3 0-81.9-66.9-143.2-152.9-143.2-107 0-163.9 71.8-163.9 150.1 0 36.4 19.4 81.7 50.3 96.1 4.7 2.2 7.2 1.2 8.3-3.3.8-3.4 5-20.3 6.9-28.1.6-2.5.3-4.7-1.7-7.1-10.1-12.5-18.3-35.3-18.3-56.6 0-54.7 41.4-107.6 112-107.6 60.9 0 103.6 41.5 103.6 100.9 0 67.1-33.9 113.6-78 113.6-24.3 0-42.6-20.1-36.7-44.8 7-29.5 20.5-61.3 20.5-82.6 0-19-10.2-34.9-31.4-34.9-24.9 0-44.9 25.7-44.9 60.2 0 22 7.4 36.8 7.4 36.8s-24.5 103.8-29 123.2c-5 21.4-3 51.6-.9 71.2C65.4 450.9 0 361.1 0 256 0 119 111 8 248 8s248 111 248 248z"/></svg><span class="sr-only">Pinterest</span></a><a href="https://www.quora.com/profile/Miguel-Lopez-2706" target="_blank" rel="noopener" aria-label="Quora" title="Quora"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M440.5 386.7h-29.3c-1.5 13.5-10.5 30.8-33 30.8-20.5 0-35.3-14.2-49.5-35.8 44.2-34.2 74.7-87.5 74.7-153C403.5 111.2 306.8 32 205 32 105.3 32 7.3 111.7 7.3 228.7c0 134.1 131.3 221.6 249 189C276 451.3 302 480 351.5 480c81.8 0 90.8-75.3 89-93.3zM297 329.2C277.5 300 253.3 277 205.5 277c-30.5 0-54.3 10-69 22.8l12.2 24.3c6.2-3 13-4 19.8-4 35.5 0 53.7 30.8 69.2 61.3-10 3-20.7 4.2-32.7 4.2-75 0-107.5-53-107.5-156.7C97.5 124.5 130 71 205 71c76.2 0 108.7 53.5 108.7 157.7.1 41.8-5.4 75.6-16.7 100.5z"/></svg><span class="sr-only">Quora</span></a></div></div></div><div class="sv-foot-bar"><div class="sv-wrap"><div>© 2026 SourciaVera · Guangzhou, China · All rights reserved</div><div class="sv-foot-links"><a href="/privacy" rel="nofollow">Privacy Policy</a><a href="/terms" rel="nofollow">Terms of Service</a><a href="#" role="button" data-cc="show-preferencesModal">Cookie Settings</a></div><button type="button" class="sv-top-btn" data-sv-top><svg class="sv-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7M12 19V5"/></svg><span>Back to top</span></button></div></div></div>
 
 <script>
 function toggleFaq(btn) {
