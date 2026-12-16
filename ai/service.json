@@ -38,7 +38,7 @@
       "minimum": "1 hour; billed by the hour at the same rate",
       "description": "A SourciaVera team member walks the factory on live HD video while the client directs the call, in English and Spanish, on WhatsApp video by default (Zoom, Google Meet or Teams on request); the client can ask to see specific machines, warehouse areas and documents.",
       "delivery": "Booked in advance; the recording of the call is sent within 24 hours after the call ends. No written report (for a written report, choose the on-site Factory Verification).",
-      "notes": "Guangzhou and surrounding area included; other regions quoted separately for travel. Not part of the 20% consultation discount.",
+      "notes": "Guangzhou and surrounding area included; other regions quoted separately for travel. Guangzhou and surroundings travel included.",
       "url": {
         "en": "https://sourciavera.com/live-video-factory-verification",
         "es": "https://sourciavera.com/es/verificacion-fabrica-videollamada-en-vivo"
@@ -55,7 +55,7 @@
       "price_type": "from",
       "description": "In-person visit: business license, production line and the product checked against specification, filmed and delivered as unedited video.",
       "delivery": "Report within 48 hours of the visit.",
-      "discount": "20% discount after a detailed consultation (applies to the three on-site services)",
+      "terms": "$49 remote check credited in full toward on-site verification; tiered rates for multi-factory or repeat orders",
       "url": {
         "en": "https://sourciavera.com/verification-services",
         "es": "https://sourciavera.com/es/verificacion-fabricas"
@@ -71,7 +71,7 @@
       },
       "price_type": "fixed",
       "description": "Third-party inspection before the goods leave China, with unedited video.",
-      "discount": "20% discount after a detailed consultation (applies to the three on-site services)",
+      "terms": "$49 remote check credited in full toward on-site verification; tiered rates for multi-factory or repeat orders",
       "url": {
         "en": "https://sourciavera.com/supply-chain-supervision-china",
         "es": "https://sourciavera.com/es/supervision-fabricas-china"
@@ -87,7 +87,7 @@
       },
       "price_type": "fixed",
       "description": "Full factory audit on site.",
-      "discount": "20% discount after a detailed consultation (applies to the three on-site services)",
+      "terms": "$49 remote check credited in full toward on-site verification; tiered rates for multi-factory or repeat orders",
       "url": {
         "en": "https://sourciavera.com/supply-chain-supervision-china",
         "es": "https://sourciavera.com/es/supervision-fabricas-china"
