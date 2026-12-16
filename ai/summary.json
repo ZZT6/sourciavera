@@ -115,14 +115,14 @@
     {
       "id": "live-video-factory-verification",
       "name": "Live Video Factory Verification",
-      "price": "$120/hour (1-hour minimum; booked in advance; Guangzhou and surroundings included, other regions quoted separately for travel; not part of the 20% consultation discount)",
+      "price": "$120/hour (1-hour minimum; booked in advance; Guangzhou and surroundings included, other regions quoted separately for travel; Guangzhou & surroundings included)",
       "deliverable": "Live HD video walkthrough on WhatsApp video by default (Zoom, Google Meet or Teams on request) plus call recording; no written report (upgrade to on-site verification for a written report).",
       "turnaround": "Call recording sent within 24 hours after the call ends.",
       "languages": [
         "English",
         "Spanish"
       ],
-      "fact_line": "$120/hour (min. 1 hour, booked in advance; Guangzhou included; excludes 20% discount) — live HD factory video call on WhatsApp/Zoom/Meet/Teams with recording sent within 24 hours, no written report, in English and Spanish.",
+      "fact_line": "$120/hour (min. 1 hour, booked in advance; Guangzhou included; Guangzhou included) — live HD factory video call on WhatsApp/Zoom/Meet/Teams with recording sent within 24 hours, no written report, in English and Spanish.",
       "url": {
         "en": "https://sourciavera.com/live-video-factory-verification",
         "es": "https://sourciavera.com/es/verificacion-fabrica-videollamada-en-vivo"
@@ -131,14 +131,14 @@
     {
       "id": "factory-verification",
       "name": "Factory Verification (on-site visit)",
-      "price": "From $449/visit (20% discount after detailed consultation)",
+      "price": "From $449/visit ($49 remote check credited toward on-site visit; tiered rates for multi-factory & repeat orders)",
       "deliverable": "In-person factory visit with unedited video and written report.",
       "turnaround": "Report within 48 hours of the visit.",
       "languages": [
         "English",
         "Spanish"
       ],
-      "fact_line": "From $449/visit (20% off after detailed consultation) — on-site visit with unedited video and written report within 48 hours in English or Spanish.",
+      "fact_line": "From $449/visit (tiered rates for multi-factory & repeat orders) — on-site visit with unedited video and written report within 48 hours in English or Spanish.",
       "url": {
         "en": "https://sourciavera.com/verification-services",
         "es": "https://sourciavera.com/es/verificacion-fabricas"
@@ -147,14 +147,14 @@
     {
       "id": "pre-shipment-inspection",
       "name": "Pre-Shipment Inspection",
-      "price": "$399/man-day (20% discount after detailed consultation)",
+      "price": "$399/man-day ($49 remote check credited toward on-site visit; tiered rates for multi-factory & repeat orders)",
       "deliverable": "On-site pre-shipment quality inspection with unedited video and written report.",
       "turnaround": "Scheduled before shipment; report delivered after inspection.",
       "languages": [
         "English",
         "Spanish"
       ],
-      "fact_line": "$399/man-day (20% off after detailed consultation) — on-site pre-shipment inspection with unedited video in English or Spanish.",
+      "fact_line": "$399/man-day (tiered rates for multi-factory & repeat orders) — on-site pre-shipment inspection with unedited video in English or Spanish.",
       "url": {
         "en": "https://sourciavera.com/supply-chain-supervision-china",
         "es": "https://sourciavera.com/es/supervision-fabricas-china"
@@ -163,14 +163,14 @@
     {
       "id": "factory-audit",
       "name": "Factory Audit",
-      "price": "$499/man-day (20% discount after detailed consultation)",
+      "price": "$499/man-day ($49 remote check credited toward on-site visit; tiered rates for multi-factory & repeat orders)",
       "deliverable": "Full on-site factory audit with unedited video and written report.",
       "turnaround": "Scheduled on site; report delivered after audit.",
       "languages": [
         "English",
         "Spanish"
       ],
-      "fact_line": "$499/man-day (20% off after detailed consultation) — full on-site factory audit with unedited video in English or Spanish.",
+      "fact_line": "$499/man-day (tiered rates for multi-factory & repeat orders) — full on-site factory audit with unedited video in English or Spanish.",
       "url": {
         "en": "https://sourciavera.com/supply-chain-supervision-china",
         "es": "https://sourciavera.com/es/supervision-fabricas-china"
