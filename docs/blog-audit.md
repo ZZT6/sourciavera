@@ -2,14 +2,14 @@
 
 - **审计日期**：2026-12-16
 - **盘点范围**：仓库内全部博客正文页 **共 243 篇**（英文 `/blog/*` **121 篇** + 西语 `/blog/es/*` **122 篇**，不含列表首页 `blog/index.html` 与 `blog/es/index.html`）。
-- **严格声明**：本文件初版盘点完成于 2026-12-16。**经站长批准，已执行高置信度第一批清理：删除 12 篇纯 C 端零售文章（4 篇 Dropshipping + 6 篇 AliExpress/单件 + 2 篇 Amazon FBA）及其站内旧内链、RSS、`llms.txt` 与 `sitemap.xml` 条目**；其余 **67 篇建议 `noindex`**、**25 篇时政/关税文章** 及 **25 篇待合并西语老文** 当前**全部暂缓保留原样**，待 GSC 90 天数据与站长核对映射表后再逐批执行。
+- **严格声明（2026-12-16 第二轮 GSC 复核更新）**：① 第一批已删除 **12 篇**纯 C 端零售文章；② 结合 Google Search Console 过去 90 天点击/展示实测，对 25 篇候选西语老文完成精准分流——**保留并强化内链 5 篇**（含 `/blog/es/estafa-alibaba` 近 90 天 14 点击/排名 8.31，`/blog/es/factura-proforma-proveedor-chino-que-revisar` 8 点击/排名 5.23 等），**完成单跳 301 合并 20 篇**至对应 `/es/*` 恐惧型落地页并同步清除源 HTML 与站内重定向链；③ 其余 **67 篇建议 `noindex`** 与 **25 篇时政/关税文章** 暂缓保留，待进一步复核 GSC 数据后再定。
 
 ## 1. 四类处置统计汇总
 
 | 处置分类 | 总篇数 | 英文博客 (`/blog/*`) | 西语博客 (`/blog/es/*`) | 核心执行动作（待站长审批） |
 |---|---:|---:|---:|---|
-| **保留并优化** | 114 | 45 | 69 | 继续保留收录；补充指向新西语落地页与 `/es#remote-check-form` 的精准内链，删除不实或过时口径。 |
-| **合并到西语落地页** | 25 | 0 | 25 | 把原文独有干货并入对应 `/es/*` 高转化落地页后，再报批做 301 重定向（先查 GSC 是否有既有排名，有流量则优先 301）。 |
+| **保留并优化** | 119 | 45 | 74 | 继续保留收录；补充指向新西语落地页与 `/es#remote-check-form` 的精准内链，删除不实或过时口径。 |
+| **已完成单跳 301 合并** | 20 | 0 | 20 | 把原文独有干货并入对应 `/es/*` 高转化落地页后，再报批做 301 重定向（先查 GSC 是否有既有排名，有流量则优先 301）。 |
 | **建议 noindex** | 67 | 55 | 12 | 先加 `<meta name="robots" content="noindex,follow">` 并移出 `sitemap.xml`，减少预算浪费与主题稀释，保留内部可访问性。 |
 | **与验厂和拉美进口无关，建议删除** | 37 | 21 | 16 | Dropshipping、AliExpress 单件零售、Amazon FBA、澳/美单边时政与过期运价快讯；报批后清理并配 `410` 或相关目录页跳转。 |
 | **合计** | **243** | **121** | **122** | — |
@@ -182,13 +182,13 @@
 | 151 | ES | 2026-11-30 | `/blog/es/como-optimizar-tamano-cajas-maximizar-espacio-contenedor-china` | Optimizar Cajas y Evitar Flete de Aire en Contenedor China | **保留并优化** | 拉美 B2B 采购或质检有效常青内容，可补充内链指向 P1–P10 落地页及 $49 核查入口 | - |
 | 152 | ES | 2026-10-16 | `/blog/es/como-pagar-proveedor-chino-transferencia-trade-assurance-carta-de-credito` | Pagar a un Proveedor Chino: Transferencia o Trade Assurance | **保留并优化** | 付款方式对比（T/T vs Trade Assurance vs L/C），支撑 P1/P2/P5 | - |
 | 153 | ES | 2026-11-25 | `/blog/es/como-preparar-checklist-inspeccion-calidad-china-paso-a-paso` | Checklist de Inspección en China: Cómo Prepararlo | **保留并优化** | PSI 检验清单准备指南，导流 P10 与 AQL 工具 | - |
-| 154 | ES | 2026-09-13 | `/blog/es/como-reciben-fabricas-chinas-a-compradores` | Visita a Fábrica en China: Cómo Saber si es Comercializadora | **合并到西语落地页** | 验厂接待识破贸易商套路，可并入 P4 现场识别章节 | `/es/como-saber-proveedor-china-es-fabrica-o-trading-company` |
+| 154 | ES | 2026-09-13 | `/blog/es/como-reciben-fabricas-chinas-a-compradores` | Visita a Fábrica en China: Cómo Saber si es Comercializadora | **保留并优化** | 保留验厂接待实战洞察，文末补强指向 P4 与 P9 广州验厂落地页内链 | - |
 | 155 | ES | 2026-10-09 | `/blog/es/como-reducir-riesgo-comprar-en-china` | Reducir el Riesgo al Comprar en China: Revisiones por Pedido | **保留并优化** | 拉美 B2B 采购或质检有效常青内容，可补充内链指向 P1–P10 落地页及 $49 核查入口 | - |
 | 156 | ES | 2026-12-02 | `/blog/es/como-verificar-fabrica-equipos-medicos-consumibles-china` | Cómo Verificar Fábrica de Equipos Médicos en China | **保留并优化** | 医疗设备与耗材工厂核查，高客单垂直核心文 | - |
 | 157 | ES | 2026-12-10 | `/blog/es/como-verificar-proveedor-chino-antes-pagar-anticipo-paso-a-paso-mexico` | Verificar Proveedor Chino Antes del Anticipo en México | **合并到西语落地页** | 与 P1《付定金前完整核查流程》主题高度重合，应保留/吸收干货并将墨西哥及拉美流量并入 P1 | `/es/verificar-proveedor-alibaba-antes-pagar-anticipo` |
 | 158 | ES | 2026-08-26 | `/blog/es/comprar-un-solo-producto-alibaba-uso-personal` | Comprar por Unidad en Alibaba China (2026): Costos Reales | **与验厂和拉美进口无关，建议删除** | 个人买 1 件零售指南，无法转化为 $49/$449 B2B 验厂客户 | - |
 | 159 | ES | 2026-08-28 | `/blog/es/comprar-una-pieza-alibaba-como-minorista-que-pasa` | Proveedores en Alibaba China: Qué Responden por 1 Pieza | **与验厂和拉美进口无关，建议删除** | 1 件零售试探文，与高意向定金前核查客户群不符 | - |
-| 160 | ES | 2026-10-13 | `/blog/es/conocimiento-de-embarque-sea-waybill-proveedor-chino-antes-de-pagar-saldo` | Bill of Lading o Sea Waybill: Qué Revisar Antes del Saldo | **合并到西语落地页** | 付尾款前 B/L vs Sea Waybill 核对，直接并入 P10 尾款放行清单 | `/es/que-revisar-antes-pagar-saldo-proveedor-chino` |
+| 160 | ES | 2026-10-13 | `/blog/es/conocimiento-de-embarque-sea-waybill-proveedor-chino-antes-de-pagar-saldo` | Bill of Lading o Sea Waybill: Qué Revisar Antes del Saldo | **保留并优化** | 保留 B/L 放货风控高价值正文，文末补强指向 P10 尾款前清单内链 | - |
 | 161 | ES | 2026-08-19 | `/blog/es/contenedor-completo-multiples-fabricas-china` | ¿Puedo Llenar un Contenedor con Varias Fábricas Chinas? | **保留并优化** | 拉美 B2B 采购或质检有效常青内容，可补充内链指向 P1–P10 落地页及 $49 核查入口 | - |
 | 162 | ES | 2026-06-20 | `/blog/es/costo-inspeccion-fabrica-china` | ¿Cuánto Cuesta la Inspección de Fábrica en China? | **合并到西语落地页** | 广州/中国验厂费用拆解，与 P9 费用与范围重合 | `/es/inspeccion-fabrica-guangzhou-espanol-que-incluye-cuanto-cuesta` |
 | 163 | ES | 2026-07-24 | `/blog/es/costo-inspeccion-producto-antes-embarque` | Costo de Inspección Preembarque: De Qué Depende el Precio | **合并到西语落地页** | 出货前 PSI 检验与尾款风险，与 P10 高度重合 | `/es/que-revisar-antes-pagar-saldo-proveedor-chino` |
@@ -203,11 +203,11 @@
 | 172 | ES | 2026-12-16 | `/blog/es/empaques-sin-pfas-china-cumplimiento-pruebas-lista-verificacion` | Empaques Sin PFAS en China: Límites, Pruebas y Checklist | **保留并优化** | 无 PFAS 餐饮包装合规检测清单，具备外链与 B2B 采购价值 | - |
 | 173 | ES | 2026-06-23 | `/blog/es/empresas-inspeccion-china-comparativa-latinoamerica` | 10 Empresas de Inspección en China Comparadas (2026) | **保留并优化** | 拉美视角 10 家验货机构对比，重要商业对比资产 | - |
 | 174 | ES | 2026-06-25 | `/blog/es/empresas-supervision-fabricas-china-espanol` | 8 Empresas de Supervisión de Producción en China (2026) | **合并到西语落地页** | 西语工厂监管对比与费用逻辑，可并入 P9 强化“广州西语团队”卖点 | `/es/inspeccion-fabrica-guangzhou-espanol-que-incluye-cuanto-cuesta` |
-| 175 | ES | 2026-06-19 | `/blog/es/estafa-alibaba` | Estafa en Alibaba China: Plan Real de 72 Horas por Monto | **合并到西语落地页** | 已遇险/疑似被骗 72 小时止损指南，与 P3《已付定金供应商失联》合并成统一应急转化入口 | `/es/pague-anticipo-proveedor-alibaba-no-responde` |
+| 175 | ES | 2026-06-19 | `/blog/es/estafa-alibaba` | Estafa en Alibaba China: Plan Real de 72 Horas por Monto | **保留并优化** | GSC 90 天实测 14 点击/排名 8.31，保留正文并在首尾加设 P1/P3 分流卡片与 $49 入口 | - |
 | 176 | ES | 2026-07-05 | `/blog/es/evitar-estafas-alibaba-comprador-mexicano` | Evitar Estafas en Alibaba China: 5 Pruebas para México | **合并到西语落地页** | Alibaba 防骗通用文与 P1 意图重叠，建议收口合并至 P1 | `/es/verificar-proveedor-alibaba-antes-pagar-anticipo` |
 | 177 | ES | 2026-06-28 | `/blog/es/fabrica-real-o-comercializadora-china` | ¿Su Proveedor es Fábrica o Comercializadora? 6 Pistas | **合并到西语落地页** | 工厂与贸易商 6 线索，与 P4 完全重合，需合并消除内耗 | `/es/como-saber-proveedor-china-es-fabrica-o-trading-company` |
 | 178 | ES | 2026-12-06 | `/blog/es/fabricantes-trituradoras-industriales-china-verificacion-fat` | Fabricantes de Trituradoras Industriales en China: FAT | **保留并优化** | 工业粉碎机 FAT 实操，精准匹配医疗/工业设备采购方 | - |
-| 179 | ES | 2026-10-10 | `/blog/es/factura-proforma-proveedor-chino-que-revisar` | Factura Proforma de un Proveedor Chino: Qué Revisar | **合并到西语落地页** | PI 卖方抬头、营业执照与收款账户一致性核对，宜与 P5 协同或合并 | `/es/cuenta-bancaria-no-coincide-nombre-empresa-china` |
+| 179 | ES | 2026-10-10 | `/blog/es/factura-proforma-proveedor-chino-que-revisar` | Factura Proforma de un Proveedor Chino: Qué Revisar | **保留并优化** | GSC 90 天实测 8 点击/排名 5.23，保留正文并补强指向 P5 与 $49 表单内链 | - |
 | 180 | ES | 2026-10-26 | `/blog/es/ficha-tecnica-especificacion-cotizar-proveedor-chino-que-incluir` | Ficha Técnica para Cotizar con un Proveedor Chino: Guía | **保留并优化** | RFQ 技术规格书清单，补强 P7 防止生产跑偏 | - |
 | 181 | ES | 2026-10-23 | `/blog/es/flete-asia-mexico-sube-5-6-septiembre-2026-como-proteger-su-pedido` | Flete Asia–México Sube 5.6% en Septiembre: Cómo Protegerse | **与验厂和拉美进口无关，建议删除** | 单月运价涨跌快讯，已过期且无常青 SEO 价值 | - |
 | 182 | ES | 2026-10-14 | `/blog/es/fob-exw-cif-ddp-cotizacion-proveedor-chino` | FOB, EXW, CIF o DDP: Cómo Comparar Cotizaciones de China | **保留并优化** | 贸易术语 EXW/FOB/CIF/DDP 对比，墨西哥买家常搜刚需 | - |
@@ -235,7 +235,7 @@
 | 204 | ES | 2026-10-22 | `/blog/es/mexico-retira-proveedores-acero-asia-plantas-inexistentes-que-revisar` | México Retira 1,000+ Proveedores de Acero: ¿Y el Suyo? | **建议 noindex** | 时效政策窗口期短或边缘窄众品类/偏美线主题，建议先设 noindex 保留链接历史再评估 | - |
 | 205 | ES | 2026-10-24 | `/blog/es/mexico-revision-cuotas-antidumping-ceramica-china-que-hacer-importadores` | Cuotas a Cerámica China en México: Qué Hacer en la Revisión | **建议 noindex** | 时效政策窗口期短或边缘窄众品类/偏美线主题，建议先设 noindex 保留链接历史再评估 | - |
 | 206 | ES | 2026-10-28 | `/blog/es/mexico-subvaluacion-2027-como-probar-precio-real-factura-importadores` | Subvaluación en México 2027: Cómo Probar su Precio Real | **保留并优化** | 墨西哥反低报价格合规实操，契合正规高客单进口商 | - |
-| 207 | ES | 2026-11-24 | `/blog/es/muestra-dorada-referencia-produccion-china-como-sellarla` | Muestra Dorada en China: Cómo Sellarla Antes de Producir | **合并到西语落地页** | 封存黄金样实操可作为 P7《防止大货货不对板》核心环节或双向合并 | `/es/muestra-buena-produccion-en-masa-diferente-como-evitarlo` |
+| 207 | ES | 2026-11-24 | `/blog/es/muestra-dorada-referencia-produccion-china-como-sellarla` | Muestra Dorada en China: Cómo Sellarla Antes de Producir | **保留并优化** | 保留三份签封黄金样SOP，补强指向 P7《样本好但大货差》防错落地页内链 | - |
 | 208 | ES | 2026-06-18 | `/blog/es/muestra-perfecta-pedido-masivo-defectuoso` | Muestra Perfecta, Pedido Masivo Defectuoso: Cómo Evitarlo | **合并到西语落地页** | 样品好但大货翻车主题与 P7 完全重合，需合并 | `/es/muestra-buena-produccion-en-masa-diferente-como-evitarlo` |
 | 209 | ES | 2026-12-07 | `/blog/es/nom-001-nom-003-seguridad-electrica-importar-china-mexico` | NOM-001 y NOM-003 China a México: Qué Revisar en Fábrica | **保留并优化** | 墨西哥高搜索需求电气 NOM 法规常青文，可直接内链导流 $49/$449 验厂 | - |
 | 210 | ES | 2026-12-05 | `/blog/es/nom-024-nom-050-etiquetado-comercial-importar-china-mexico` | NOM-024 y NOM-050 en China Antes de Embarcar a México | **保留并优化** | 墨西哥高意向商检标签 NOM 常青文，出货前工厂端核查强转化入口 | - |
