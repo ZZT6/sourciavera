@@ -744,3 +744,4 @@ d611d44 blog/es/index.html
 771be0b blog/es/anticipo-30-alibaba-vendedor-desaparecio-incinerador-shandong-panama.html
 aa652a3 blog/es/mexico-permiso-previo-partes-ensamble-fraccion-9803-armadoras-lineamientos-snice.html
 1146bbb blog/es/mexico-revision-cuotas-antidumping-ceramica-china-que-hacer-importadores.html
+86d99c5 blog/es/fabricantes-trituradoras-industriales-china-verificacion-fat.html  # 2026-12-16 link-only update to /es/categorias/equipos-industriales/trituradoras-industriales-china
