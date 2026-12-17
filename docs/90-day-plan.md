@@ -164,3 +164,22 @@
 - `[ ]` 在首段 `<strong>La respuesta corta:</strong>` 后验证是否直白回答了搜索词对应的核心担忧，不绕弯子。
 - `[ ]` 在现有 FAQ 中增补 1 条对应 GSC 真实长尾问句，并同步更新 `FAQPage` JSON-LD（确保一字不差）。
 - `[ ]` 从 2–3 篇高权重 `/blog/es/*` 保留老文章中加设精准锚文本内链指向该落地页，打破第 2 页瓶颈。
+
+---
+
+## 长期滚动执行路线图（阶段 A → D · 与 `CLAUDE.md` §3 同步）
+
+> **自动承接规则：** 当站长发出指令 **“按 CLAUDE.md 推进下一步”** 时，直接依据当前时间节点与已完成状态，按以下阶段推进（仍遵守“严禁自动推送/外发”红线）：
+
+- **核心战略不变：** 英文博客保持冻结；所有新增长内容均为自然、克制的拉美中性西语高意向页面（面向墨西哥、哥伦比亚、委内瑞拉、巴拿马、智利、秘鲁等拉美民用基建、冷链与工业买家）；绝不贬低 Alibaba 或中国制造业整体，绝不编造案例、数据或虚假客户评价。
+- **阶段 A（已合并 `main` 上线 ✅）：** 10 个纯西语恐惧型落地页（P1–P10）+ 12 篇纯 C 端零售清理 + 20 篇高冲突西语老文单跳 301 + 5 篇保留导流文（已通过 `ping-indexnow` 提交 122 个 URL）。
+- **阶段 B（当前执行批次）：**
+  1. 4 篇 GSC 现成长尾词微调（`/blog/es/como-importar-autopartes-de-china-a-mexico` + `/es/categorias/autopartes`、PI、Sea Waybill、Trade Assurance，不新增文章页面）。
+  2. 新建 4 个高客单西语重工/建房验收页（`/es/categorias/equipos-industriales/excavadoras-china`、`/es/categorias/equipos-industriales/camiones-refrigerados-jac-china`、`/es/categorias/construccion/materiales-construccion-china`、`/es/categorias/equipos-industriales/trituradoras-industriales-china`）。
+  3. 深度升级 2 个已有重工页（`/es/categorias/equipos-industriales/incineradores-residuos-medicos-china` + `/es/categorias/equipos-industriales` 总枢纽）。
+- **阶段 C（阶段 B 上线满 21 天后执行）：**
+  - `[ ]` 结合上线 21 天后的 GSC 实测点击与展示数据，对确认 **0 点击且展示 `< 15`** 的死水英文/边缘老文执行分批 `noindex`（以 [`docs/blog-audit.md`](./blog-audit.md) 待审清单为准，报站长确认后生效）。
+  - `[ ]` 从 P1–P10 防坑页和重工/建房验收页中拆出领英纯西语短帖（无外链正文）与 30–60 秒静音字幕实拍脚本包，人工审校后排期分发。
+- **阶段 D（每月 1 号长期滚动复盘）：**
+  - `[ ]` 按 `docs/metrics-template.md` 复盘过去 28 天 GSC 表现，优先打磨排名第 5–20 位的西语高意向 B2B 长尾词（Title / Primer párrafo / FAQ / 内链灌权）。
+  - `[ ]` **每月封顶新增 1–2 个** 由真实大客户询盘或 GSC 明确需求信号验证的高客单西语验收页，严禁为了数量灌水。
