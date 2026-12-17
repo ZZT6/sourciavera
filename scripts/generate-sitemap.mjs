@@ -41,7 +41,7 @@ const MODE_DIFF = argv.has('--diff');
 const MODE_CI = argv.has('--ci');
 const VERBOSE = argv.has('--verbose');
 
-const SKIP_DIRS = new Set(['.git', '.github', '.claude', '.vercel', 'node_modules', 'api', 'scripts', 'images', 'sourciavera.com-audit']);
+const SKIP_DIRS = new Set(['.git', '.github', '.claude', '.vercel', 'node_modules', 'api', 'scripts', 'images', 'sourciavera.com-audit', 'docs']);
 const SKIP_BASENAME = /^(404|500|test|draft|drafts|tmp)$|^[_.]|^(draft|test)[-_]|[-_](draft|drafts)$/i;
 
 // [pattern, changefreq, priority] - first match wins.
