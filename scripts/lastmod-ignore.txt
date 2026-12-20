@@ -97,3 +97,5 @@ bbd535b0  # 2026-12-13 3-round self-audit: JPG OGs, CTA dedup, 320px table scrol
 c438dca21fa64980c77d631200b226d6465aac92  # 2026-12-16 link-only & EN hreflang cleanup: replace 20 merged /blog/es/* links with direct P1-P10 URLs (no fact/date changes)
 0f89731b182f8ace0b68dcd70489567a1055ddc7  # legal entity/USCC footer & org-schema sync only (2026-12-19), no content change
 ec301da10e551848558ec25aeff3d9d62f394037  # 2026-12-19 sync shared Organization JSON-LD serviceType (no page content/date changes)
+
+e3ccd21563889c47afcc8ded99fe21dc93e4f7c7  # What We Can & Cannot Verify contextual link note on 11 service pages (2026-12-19), no content change
