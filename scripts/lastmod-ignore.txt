@@ -101,3 +101,4 @@ ec301da10e551848558ec25aeff3d9d62f394037  # 2026-12-19 sync shared Organization 
 e3ccd21563889c47afcc8ded99fe21dc93e4f7c7  # What We Can & Cannot Verify contextual link note on 11 service pages (2026-12-19), no content change
 9021369b  # 2026-12-20 GEO batch 1: EN/ES title trim, ES desc fix, curated llms-full.txt (metadata only, no body change)
 77bab4c4  # 2026-12-20 GEO schema cleanup: align legacy JSON-LD prices (399/120/449) and link llms-full.txt (no body change)
+f18144e63dd7789259666c01dbe9204a1cc23696  # 2026-12-20 terminology-only: man-day/día-hombre -> person-day/persona-día (no price or fact changes)
