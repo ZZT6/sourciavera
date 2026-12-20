@@ -630,3 +630,29 @@ html,body.sv2{overflow-x:clip}
 .sv-scope-note{font-size:.9rem;line-height:1.6;padding:.85rem 1.1rem;background:#F8FAFC;border-left:3px solid #00796B;border-radius:4px;margin:1rem 0;color:#1E293B}
 .sv-scope-note a{color:#00796B;font-weight:600}
 @media(max-width:768px){.scope-grid{grid-template-columns:1fr}.rc-preview-body{padding:.9rem}.ev-table{min-width:460px}}
+/* Verified Google Review Card & Evidence Pair */
+.sv-grev{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:22px 24px;margin:28px 0;box-shadow:0 2px 10px rgba(15,23,42,.04);max-width:100%;box-sizing:border-box}
+.sv-grev--compact{margin:24px 0 0;padding:18px 18px 16px}
+.sv-grev-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.sv-grev-badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#1e293b}
+.sv-grev-badge svg{width:18px;height:18px;flex-shrink:0}
+.sv-grev-stars{color:#f59e0b;font-size:17px;letter-spacing:2px;line-height:1}
+.sv-grev-quote{margin:0;padding:0;border:0;font-size:15.5px;line-height:1.68;color:#0f172a;font-style:normal}
+.sv-grev--compact .sv-grev-quote{font-size:14.2px;line-height:1.6}
+.sv-grev-note{margin:8px 0 0;font-size:12.5px;color:#64748b;font-style:italic}
+.sv-grev-meta{margin:14px 0 0;padding-top:12px;border-top:1px solid #f1f5f9;display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 12px}
+.sv-grev-author{font-size:14.5px;font-weight:700;color:#0f172a}
+.sv-grev-sub{font-size:12.5px;color:#475569}
+.sv-grev-proof{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.sv-grev-fig{margin:0;border:1px solid #e2e8f0;border-radius:8px;overflow:hidden;background:#f8fafc}
+.sv-grev-fig img{display:block;width:100%;height:auto;max-width:100%}
+.sv-grev-fig figcaption{padding:8px 12px;font-size:12.5px;line-height:1.45;color:#475569;border-top:1px solid #e2e8f0}
+.sv-grev-thumb{margin:12px 0 0;border:1px solid #e2e8f0;border-radius:6px;overflow:hidden;background:#fff}
+.sv-grev-thumb img{display:block;width:100%;height:auto;max-width:100%}
+.sv-grev-link{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:600;color:var(--accent-text,#b45309);text-decoration:none}
+.sv-grev-link:hover{text-decoration:underline}
+@media(max-width:767px){
+  .sv-grev{padding:18px 16px;margin:22px 0}
+  .sv-grev--compact{margin:20px 0 0;padding:16px}
+  .sv-grev-proof{grid-template-columns:1fr;gap:12px}
+}
