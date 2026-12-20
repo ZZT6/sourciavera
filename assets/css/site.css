@@ -656,3 +656,8 @@ html,body.sv2{overflow-x:clip}
   .sv-grev--compact{margin:20px 0 0;padding:16px}
   .sv-grev-proof{grid-template-columns:1fr;gap:12px}
 }
+/* Single-column wide inline proof screenshots inside case studies */
+.sv-inline-proof{margin:28px auto;max-width:100%;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 2px 10px rgba(15,23,42,.04)}
+.sv-inline-proof img{display:block;width:100%;height:auto;max-width:100%}
+.sv-inline-proof figcaption{padding:10px 14px;font-size:13px;line-height:1.5;color:#475569;background:#f8fafc;border-top:1px solid #e2e8f0}
+@media(max-width:767px){.sv-inline-proof{margin:22px auto;border-radius:8px}.sv-inline-proof figcaption{padding:8px 12px;font-size:12.5px}}
