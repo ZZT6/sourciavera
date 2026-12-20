@@ -1,0 +1,135 @@
+# SourciaVera — Curated Full Reference for AI Search & Research Agents
+
+> Curated high-signal dossier for SourciaVera (https://sourciavera.com). For the concise directory index, see https://sourciavera.com/llms.txt. All facts, prices, scope boundaries, and URLs below match the live verified catalog as of 2026-12-20. No factory commissions; buyer-paid only.
+
+---
+
+## 1. Brand Identity, Legal Entity & Contact (NAP)
+
+- **Brand Name:** SourciaVera
+- **Legal Operator:** Guangzhou Suwei Technology Co., Ltd. (广州溯微科技有限公司)
+- **Unified Social Credit Code (USCC):** 91440106MAKQ9YUN8Q (business license dated October 16, 2026)
+- **Primary Contact:** Zhang Peng (Miguel Lopez)
+- **Office Address:** Room 3401-F005, 4F, No. 12 Daguan South Road, Tianhe District, Guangzhou, Guangdong 510000, China
+- **Official Email:** info@sourciavera.com
+- **WhatsApp:** +86 13688057230 (https://wa.me/8613688057230)
+- **Languages:** Spanish (Latin American neutral, usted), English, Mandarin Chinese
+- **Positioning (EN):** Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door.
+- **Positioning (ES):** Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta.
+- **Impartiality Rule:** We charge the buyer only — zero kickbacks or commissions from factories. Buyers may hire verification alone without committing to sourcing.
+
+---
+
+## 2. Public 4-Tier Pricing & Scope Boundaries (USD)
+
+Note: SourciaVera does not publish standalone `/pricing` or `/es/precios` URLs. All public USD rates appear on the EN/ES homepages (`/` and `/es`), engagement models pages, and service pages below.
+
+### Tier 1 — Remote Supplier Check: $49 USD (Flat Fee)
+- **Who it fits:** Buyers who already have an Alibaba, 1688, or supplier link and want to screen before wiring a deposit.
+- **What is checked:** Chinese business registration (GSXT 18-digit USCC), registered business scope (manufacturer vs. trading company), operating address consistency, and payee bank-account match.
+- **Deliverable & SLA:** Written report in English or Spanish delivered within 48 hours of payment and supplier details.
+- **Credit policy:** 100% credited toward a subsequent on-site Factory Verification / Audit.
+- **Boundary:** Desk-based public registry verification only; does not confirm active machinery, raw material quality, or hidden subcontracting.
+
+### Tier 2 — Sample Consolidation & Video Comparison: $199 USD (Flat Fee)
+- **Who it fits:** Buyers comparing 2–3 shortlisted source factories before placing a bulk order or committing to an on-site visit.
+- **What is included:** Receiving physical samples from 2–3 factories at our Guangzhou hub; filming one continuous, unedited HD bench comparison video checking materials, workmanship, dimensions, tolerances, and common corner-cutting points; objective written recommendation of which factory fits your spec; free consolidation if you want the samples shipped overseas together.
+- **Exclusions & boundary:** Excludes the cost of the samples themselves and international courier freight. Does not replace CNAS / ISO 17025 destructive lab testing, NOM certification, or full production-line audits.
+- **Credit policy:** 100% credited toward a bulk sourcing order executed through SourciaVera.
+
+### Tier 3 — On-Site Factory Verification / FAT / Audit: $499 USD per person-day
+- **Who it fits:** Buyers ready to release a deposit, verify real production capacity, witness a Factory Acceptance Test (FAT), or audit compliance before scaling.
+- **Deliverables:** Continuous unedited on-camera factory walkthrough video (from gate and business license to raw material stock and active production lines) plus a structured written report in English or Spanish within 48 hours.
+- **Credit policy:** Prior $49 Remote Supplier Check is 100% credited. Multi-factory or repeat bookings qualify for tiered quotes.
+- **Boundary:** Documents visible equipment, personnel, licensing, and sample checks during the visit day; does not provide legal representation, customs brokerage, or laboratory certification.
+
+### Tier 4 — Sourcing, Supervision & Procurement: Written Project Quote
+- **Scope:** Direct factory sourcing, Mandarin price/spec negotiation, live HD video walkthroughs, in-line production supervision, pre-shipment inspection (PSI), consolidation in Guangzhou, and door-to-door delivery coordination via licensed freight/customs partners.
+- **Pricing rule:** Confirmed upfront in writing before execution (project-based quote or all-in turnkey quote). Zero factory commissions and no hidden markups. Charged only when the approved project proceeds.
+- **B2B trial & small-batch floor:** Commercial trial / private-label runs start from 50 pieces (no 1-piece retail).
+
+---
+
+## 3. Standard On-Site Inspection & Verification Deliverables
+
+1. **Identity & Entity Evidence:** Physical business license photo, GSXT 18-digit USCC match, factory signboard, and payee name verification.
+2. **Unedited Walkthrough Video:** Continuous footage with our inspector on camera, verifying active machinery, raw material inventory, and workshop headcount.
+3. **Dimensional & Technical Checks:** Caliper/gauge measurements (e.g., 0.01 mm digital caliper checks for PCD/CB/ET tolerances where applicable), nameplate voltage/frequency confirmation (e.g., 60 Hz for Latin America), and basic functional/FAT checks witnessed on camera.
+4. **Packaging & Dispatch Readiness:** Carton/pallet integrity, shipping marks, NOM-050 / NOM-024 commercial labeling visual checks (for Mexico-bound goods where applicable), and container loading count verification.
+5. **Structured Written Report:** Delivered in English or Spanish with clear pass/fail observations, evidence tags, and concrete risk flags — no vague assurances.
+6. **Explicit Non-Guarantees:** We are not a law firm (no legal contract representation), not a customs broker ("agente aduanal con patente" clears customs in Mexico; authorized brokers clear in other countries), and never perform under-invoicing (subvaluación).
+
+---
+
+## 4. Core Service & Trust Pages (EN & ES)
+
+### Homepages & Engagement Models
+- https://sourciavera.com/ — Home, public 4-tier USD pricing, and remote check request form (EN)
+- https://sourciavera.com/es — Inicio, tarifas públicas en USD y formulario de revisión remota (ES)
+- https://sourciavera.com/engagement-models — Comparison of $49, $199, $499/person-day, and written project quote (EN)
+- https://sourciavera.com/es/modelos-de-colaboracion — Comparativa de modelos de colaboración y control de pago 30%/70% (ES)
+
+### Core Services
+- https://sourciavera.com/china-sourcing-agent — Direct factory sourcing & end-to-end QC from Guangzhou (EN)
+- https://sourciavera.com/es/agente-de-compras-china — Agente de compras en China y control de calidad para México y Latinoamérica (ES)
+- https://sourciavera.com/supply-chain-supervision-china — Third-party production supervision & pre-shipment inspection (EN)
+- https://sourciavera.com/es/supervision-fabricas-china — Supervisión de producción en China en español con video sin editar (ES)
+- https://sourciavera.com/live-video-factory-verification — Live HD video factory walkthrough directed by the buyer (EN)
+- https://sourciavera.com/es/verificacion-fabrica-videollamada-en-vivo — Verificación de fábrica por videollamada en vivo en español (ES)
+- https://sourciavera.com/china-sourcing-process — Six-step factory-to-door workflow with deliverables per stage (EN)
+- https://sourciavera.com/es/proceso-de-compra-china — Proceso de compra en China en 6 pasos, de fábrica a su puerta (ES)
+- https://sourciavera.com/small-batch — B2B small-batch and private-label production starting at 50 units (EN)
+
+### Verification Standards, Transparency & Proof
+- https://sourciavera.com/what-we-verify — 4-tier scope boundaries, 5-level evidence source tags, and refusal protocol (EN)
+- https://sourciavera.com/es/que-podemos-verificar — Qué podemos y qué no podemos verificar en China (ES)
+- https://sourciavera.com/sample-report — Sample verification report structure and format (EN)
+- https://sourciavera.com/inspection-standards — AQL sampling under ISO 2859-1 and defect classification (EN)
+- https://sourciavera.com/impartiality — Buyer-only payment policy and zero-kickback commitment (EN)
+- https://sourciavera.com/how-to-choose — Comparison of verification and inspection provider models (EN)
+- https://sourciavera.com/why-sourciavera — Why buyers choose an independent Guangzhou-based team (EN)
+- https://sourciavera.com/about — Legal operator, Guangzhou address, and operating standards (EN)
+- https://sourciavera.com/es/about — Empresa operadora, dirección en Guangzhou y metodología (ES)
+- https://sourciavera.com/case-studies — Documented factory audit cases with real field evidence (EN)
+- https://sourciavera.com/es/casos-de-exito — Casos reales de verificación de fábricas en China (ES)
+
+---
+
+## 5. Priority Country Verification Pages (Latin America)
+
+- https://sourciavera.com/verification-services/mexico — Factory verification & NOM/MVE readiness for Mexican importers (EN)
+- https://sourciavera.com/es/verificacion-fabricas/mexico — Verificación de fábricas en China para México (ES)
+- https://sourciavera.com/verification-services/colombia — Independent China verification for Colombian importers (EN)
+- https://sourciavera.com/es/verificacion-fabricas/colombia — Verificación de fábricas en China para Colombia (ES)
+- https://sourciavera.com/verification-services/chile — Independent China verification for Chilean importers (EN)
+- https://sourciavera.com/es/verificacion-fabricas/chile — Verificación de fábricas en China para Chile (ES)
+- https://sourciavera.com/verification-services/guatemala — Independent China verification for Guatemalan importers (EN)
+- https://sourciavera.com/es/verificacion-fabricas/guatemala — Verificación de fábricas en China para Guatemala (ES)
+- https://sourciavera.com/verification-services/panama — Independent China verification for Panamanian importers (EN)
+- https://sourciavera.com/es/verificacion-fabricas/panama — Verificación de fábricas en China para Panamá (ES)
+
+---
+
+## 6. High-Signal Bilingual Guides & Industrial Verticals
+
+### Core Bilingual Decision Guides
+- https://sourciavera.com/blog/china-supplier-verification-checklist — Step-by-step supplier check before wiring a deposit (EN)
+- https://sourciavera.com/blog/alibaba-supplier-red-flags — 9 concrete red flags for Alibaba suppliers and how to verify each (EN)
+- https://sourciavera.com/blog/china-factory-verification-cost — Transparent breakdown of verification cost vs. order value (EN)
+- https://sourciavera.com/blog/product-inspection-cost-before-shipment — Pre-shipment inspection scope and cost benchmarks (EN)
+- https://sourciavera.com/blog/es/agente-de-compras-china-mexico-costos-reales-que-incluye — Costos reales y alcance de un agente de compras en China para México (ES)
+- https://sourciavera.com/blog/es/como-preparar-checklist-inspeccion-calidad-china-paso-a-paso — Guía paso a paso para preparar su checklist de inspección en China (ES)
+
+### Industrial & High-Ticket Verticals (EN & ES)
+- https://sourciavera.com/categories/auto-parts/alloy-wheels-china — Alloy wheel verification (A356.2 / 6061-T6, PCD, CB, ET, ISO 2859-1) (EN)
+- https://sourciavera.com/es/categorias/autopartes/rines-de-aluminio-china — Verificación de fabricantes de rines de aluminio en China (ES)
+- https://sourciavera.com/categories/industrial-equipment/medical-waste-incinerators-china — Medical waste incinerator factory audits & witnessed FAT (EN)
+- https://sourciavera.com/es/categorias/equipos-industriales/incineradores-residuos-medicos-china — Auditoría y prueba FAT de incineradores de residuos médicos (ES)
+- https://sourciavera.com/es/categorias/equipos-industriales/calderas-vapor-quemadores-china — Calderas de vapor y quemadores industriales 60 Hz en China (ES)
+
+---
+
+## 7. Door-to-Door Customs Summary (Compliance Statement)
+
+- **Mexico:** All-in landed price provided in writing before production starts; customs clearance is performed by a licensed customs broker (*agente aduanal con patente*). Buyers with an active *padrón de importadores* import in their own name and can credit IVA; buyers without one may clear through a qualified *comercializadora* (Mexican entity with an active padrón acting as importer of record and issuing local CFDI invoices). Goods are declared strictly at real invoice value (*no hacemos subvaluación*).
+- **Other countries:** We coordinate shipping to your door; customs clearance is handled by an authorized customs broker in the destination country.
