@@ -8,6 +8,8 @@ Puerta a puerta: precio total antes de producir, despacho por agente aduanal con
 
 > Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door. SourciaVera is an independent third-party factory verification and sourcing service operated by Guangzhou Suwei Technology Co., Ltd. (广州溯微科技有限公司, USCC: 91440106MAKQ9YUN8Q, business license dated October 16, 2026), located at Room 3401-F005, 4F, No. 12 Daguan South Road, Tianhe District, Guangzhou, Guangdong 510000, China. Before a buyer pays, our team checks Chinese suppliers on the ground: we visit the factory in person, film on-site video and report in English or Spanish. We work for buyers only and take no commission from factories. Public USD pricing: $49 Remote Supplier Check, $199 Sample Verification, $499/man-day On-Site Factory Audit, and Written Project Quote for custom projects and end-to-end sourcing. Official contact: info@sourciavera.com | WhatsApp: +86 13688057230.
 
+> **Curated Full Reference:** For complete 4-tier pricing boundaries, inspection deliverables, and high-signal EN/ES guides, see [llms-full.txt](https://sourciavera.com/llms-full.txt).
+
 ## Low-Threshold Services & Public Prices (Start Here)
 
 - **Remote Supplier Check — $49 flat fee:** Written report verifying company registration, manufacturer-vs-trader status, address and payment-account consistency; delivered within 48 hours of payment and supplier details; in English or Spanish (credited toward an on-site verification if you continue). URL: https://sourciavera.com/#remote-check | https://sourciavera.com/es#remote-check
