@@ -9,8 +9,8 @@
     "es": "Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta."
   },
   "description": {
-    "en": "Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door. Independent third-party verification agency for Alibaba suppliers, based in Guangzhou, China. We visit factories in person, film on-site video, and negotiate directly in Chinese on behalf of international buyers. Start with a $49 remote supplier check, a $120/hour live video factory walkthrough, or an on-site factory verification from $449.",
-    "es": "Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta. Agencia de verificación de fábricas y abastecimiento desde China con base en Guangzhou. Visitamos proveedores de Alibaba en persona, filmamos en video y negociamos directamente en chino en nombre de compradores internacionales. Empiece con una revisión remota de proveedor por $49, una videollamada en vivo desde la fábrica por $120/hora, o una verificación de fábrica en sitio desde $449. Atención completa en español."
+    "en": "Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door. Independent third-party verification agency for Alibaba suppliers, based in Guangzhou, China. We visit factories in person, film on-site video, and negotiate directly in Chinese on behalf of international buyers. Start with a $49 remote supplier check, a Written Project Quote live video factory walkthrough, or an on-site factory verification $499/man-day.",
+    "es": "Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta. Agencia de verificación de fábricas y abastecimiento desde China con base en Guangzhou. Visitamos proveedores de Alibaba en persona, filmamos en video y negociamos directamente en chino en nombre de compradores internacionales. Empiece con una revisión remota de proveedor por $49, una videollamada en vivo desde la fábrica por Cotización por escrito, o una verificación de fábrica en sitio $499/día-hombre. Atención completa en español."
   },
   "founded": "2025",
   "headquarters": {
@@ -71,12 +71,12 @@
     },
     {
       "id": "live-video-en",
-      "name": "Live Video Factory Verification ($120/hour)",
+      "name": "Live Video Factory Verification (Written Project Quote)",
       "url": "https://sourciavera.com/live-video-factory-verification"
     },
     {
       "id": "live-video-es",
-      "name": "Verificación de Fábrica por Videollamada en Vivo ($120/hora)",
+      "name": "Verificación de Fábrica por Videollamada en Vivo (Cotización por escrito)",
       "url": "https://sourciavera.com/es/verificacion-fabrica-videollamada-en-vivo"
     },
     {
@@ -131,14 +131,14 @@
     {
       "id": "live-video-factory-verification",
       "name": "Live Video Factory Verification",
-      "price": "$120/hour (1-hour minimum; booked in advance; Guangzhou and surroundings included, other regions quoted separately for travel; Guangzhou & surroundings included)",
+      "price": "Written Project Quote (or paired with $499/man-day audit / $199 sample verification)",
       "deliverable": "Live HD video walkthrough on WhatsApp video by default (Zoom, Google Meet or Teams on request) plus call recording; no written report (upgrade to on-site verification for a written report).",
       "turnaround": "Call recording sent within 24 hours after the call ends.",
       "languages": [
         "English",
         "Spanish"
       ],
-      "fact_line": "$120/hour (min. 1 hour, booked in advance; Guangzhou included; Guangzhou included) — live HD factory video call on WhatsApp/Zoom/Meet/Teams with recording sent within 24 hours, no written report, in English and Spanish.",
+      "fact_line": "Written Project Quote (min. 1 hour, booked in advance; Guangzhou included; Guangzhou included) — live HD factory video call on WhatsApp/Zoom/Meet/Teams with recording sent within 24 hours, no written report, in English and Spanish.",
       "url": {
         "en": "https://sourciavera.com/live-video-factory-verification",
         "es": "https://sourciavera.com/es/verificacion-fabrica-videollamada-en-vivo"
@@ -147,14 +147,14 @@
     {
       "id": "factory-verification",
       "name": "Factory Verification (on-site visit)",
-      "price": "From $449/visit ($49 remote check credited toward on-site visit; tiered rates for multi-factory & repeat orders)",
+      "price": "$499/man-day on-site factory audit ($49 remote check credited toward on-site visit; tiered rates for multi-factory & repeat orders)",
       "deliverable": "In-person factory visit with unedited video and written report.",
       "turnaround": "Report within 48 hours of the visit.",
       "languages": [
         "English",
         "Spanish"
       ],
-      "fact_line": "From $449/visit (tiered rates for multi-factory & repeat orders) — on-site visit with unedited video and written report within 48 hours in English or Spanish.",
+      "fact_line": "$499/man-day on-site factory audit (tiered rates for multi-factory & repeat orders) — on-site visit with unedited video and written report within 48 hours in English or Spanish.",
       "url": {
         "en": "https://sourciavera.com/verification-services",
         "es": "https://sourciavera.com/es/verificacion-fabricas"
@@ -163,14 +163,14 @@
     {
       "id": "pre-shipment-inspection",
       "name": "Pre-Shipment Inspection",
-      "price": "$399/man-day ($49 remote check credited toward on-site visit; tiered rates for multi-factory & repeat orders)",
+      "price": "Written Project Quote ($49 remote check credited toward on-site visit; tiered rates for multi-factory & repeat orders)",
       "deliverable": "On-site pre-shipment quality inspection with unedited video and written report.",
       "turnaround": "Scheduled before shipment; report delivered after inspection.",
       "languages": [
         "English",
         "Spanish"
       ],
-      "fact_line": "$399/man-day (tiered rates for multi-factory & repeat orders) — on-site pre-shipment inspection with unedited video in English or Spanish.",
+      "fact_line": "Written Project Quote (tiered rates for multi-factory & repeat orders) — on-site pre-shipment inspection with unedited video in English or Spanish.",
       "url": {
         "en": "https://sourciavera.com/supply-chain-supervision-china",
         "es": "https://sourciavera.com/es/supervision-fabricas-china"

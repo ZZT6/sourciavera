@@ -24,9 +24,9 @@ function build(lang) {
   // The founder is defined once as its own node (buildPerson) and referenced here by @id: the company and the founder's
   // own profile are linked without being merged. The personal LinkedIn stays in Person.sameAs, never in the Organization's.
   const founder = { '@id': cfg.founder['@id'] };
-  const { '@context': ctx, '@type': type, '@id': id, name, foundingDate, url, logo, address, areaServed, knowsLanguage, email, telephone, priceRange, currenciesAccepted, sameAs } = cfg.common;
+  const { '@context': ctx, '@type': type, '@id': id, name, legalName, taxID, foundingDate, url, logo, address, areaServed, knowsLanguage, email, telephone, priceRange, currenciesAccepted, sameAs } = cfg.common;
   return {
-    '@context': ctx, '@type': type, '@id': id, name, foundingDate, url, logo, description: l.description, address, areaServed,
+    '@context': ctx, '@type': type, '@id': id, name, legalName, taxID, foundingDate, url, logo, description: l.description, address, areaServed,
     availableLanguage: l.availableLanguage, knowsLanguage, email, telephone, priceRange, currenciesAccepted,
     serviceType: l.serviceType, founder, sameAs,
   };
