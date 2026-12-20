@@ -1,0 +1,105 @@
+name: Auto-Post Social (FB & X)
+
+on:
+  schedule:
+    # Every 2 hours at :15 UTC — publishes any due & unpublished task
+    - cron: '15 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run only (validate without publishing)'
+        required: true
+        default: true
+        type: boolean
+      task_id:
+        description: 'Optional single task ID (e.g. fb-01 or x-01)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-post-social
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout main repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install social-bot dependencies
+        working-directory: scripts/social-bot
+        run: npm install --no-audit --no-fund
+
+      - name: Checkout social-state branch into .social-state (create orphan if missing)
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin social-state >/dev/null 2>&1; then
+            echo "Found existing social-state branch."
+            git fetch origin social-state:social-state
+            git worktree add .social-state social-state
+          else
+            echo "Creating orphan social-state branch..."
+            git worktree add --detach .social-state
+            git -C .social-state checkout --orphan social-state
+            git -C .social-state rm -rf . >/dev/null 2>&1 || true
+            echo '{"updated_at": null, "published": {}}' > .social-state/published-log.json
+            git -C .social-state add published-log.json
+            git -C .social-state commit -m "chore(social-state): initialize published-log.json"
+            git -C .social-state push -u origin social-state
+          fi
+
+      - name: Run social publisher
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          INPUT_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+          INPUT_TASK_ID: ${{ github.event.inputs.task_id || '' }}
+        run: |
+          set -e
+          ARGS="--log=.social-state/published-log.json"
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          if [ -n "$INPUT_TASK_ID" ]; then
+            ARGS="$ARGS --id=$INPUT_TASK_ID"
+          fi
+          echo "Running: node scripts/social-bot/publish.mjs $ARGS"
+          node scripts/social-bot/publish.mjs $ARGS
+
+      - name: Commit & push published-log.json to social-state (never main)
+        if: always()
+        run: |
+          set -e
+          if [ ! -d ".social-state/.git" ] && [ ! -f ".social-state/.git" ]; then
+            echo "No .social-state worktree found; skipping."
+            exit 0
+          fi
+          if git -C .social-state diff --quiet && [ -z "$(git -C .social-state status --porcelain)" ]; then
+            echo "No new published records to persist."
+            exit 0
+          fi
+          git -C .social-state add published-log.json
+          git -C .social-state commit -m "chore(social-state): update published log $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git -C .social-state push origin social-state

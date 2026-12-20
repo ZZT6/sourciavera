@@ -1,0 +1,17 @@
+{
+  "name": "sourciavera-social-bot",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Automated Facebook Page & X (Twitter) publisher using official APIs via GitHub Actions",
+  "scripts": {
+    "publish": "node publish.mjs",
+    "dry-run": "node publish.mjs --dry-run"
+  },
+  "dependencies": {
+    "twitter-api-v2": "^1.19.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

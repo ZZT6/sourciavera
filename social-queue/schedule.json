@@ -1,0 +1,127 @@
+[
+  {
+    "id": "fb-01",
+    "platform": "fb",
+    "publish_at_utc": "2026-12-21T14:00:00Z",
+    "location": "Shandong, China",
+    "image": "social-queue/fb/images/fb-01-en-480v-60hz-trap.jpg",
+    "message": "If you wire the final 70% balance on a Chinese cold room, compressor skid, or farm machine based on a 10-second WhatsApp clip, one mistake can brick the unit the day it lands on your dock. China’s domestic grid runs at 380V / 50Hz. Most US shops, farms, and job sites run at 220V, 440V, or 480V / 60Hz. Every month, buyers discover too late that a supplier left a 50Hz winding inside the housing and slapped a printed 60Hz sticker on top. On-site field inspection verifies specs and safety—it is not an EPA, UL, or lab certification, so verify local emissions and code paperwork separately before importing.\n\nBefore you release your final 70% balance, lock three physical checks on camera:\n- Photograph the riveted metal motor nameplate and serial number—never trust a vinyl sticker.\n- Run a clamp-meter amp draw log and timed dry nitrogen pressure-decay hold on refrigeration coils.\n- Measure steel cladding with a 0.01 mm caliper and confirm PU panel density spec (38–42 kg/m³).\n\nHave you ever had a piece of imported machinery show up wired for the wrong voltage or missing a local spec plate?\n\n#ChinaMachinery #IndustrialEquipment #FactoryInspection #EquipmentImport",
+    "first_comment": "Full 60Hz compressor & cold-room FAT checklist we use on site (plus free pre-shipment inspection guide, no email wall): https://sourciavera.com/blog/commercial-refrigeration-cold-room-china-60hz-compressor-fat-guide"
+  },
+  {
+    "id": "x-01",
+    "platform": "x",
+    "publish_at_utc": "2026-12-21T14:30:00Z",
+    "image": "social-queue/fb/images/fb-01-en-480v-60hz-trap.jpg",
+    "tweets": [
+      "Buying industrial equipment from China?\n\nOne wiring mistake can turn a $30k machine into dead scrap the day it lands in the US.\n\nChina runs on 380V / 50Hz. Your shop runs on 480V / 60Hz.\n\nHere is the 4-check FAT we run before wiring the 70% balance.",
+      "1. Check the riveted metal motor plate. Never trust a vinyl sticker.\n\nSome workshops leave stock 380V / 50Hz windings inside and just slap on a 60Hz label.\n\nAlways compare the stamped plate against your Proforma Invoice.",
+      "2. Run it under real load—not a 10-second dry spin.\n\nWe run a 30-min warmup, then a 2–4 hr load run logging amp draw with a clamp meter.\n\nEmpty air spins hide bearing knock, weak gearboxes, and VFD trips.",
+      "3. Hit the red E-stop live while it is powered.\n\nIf power does not cut instantly—or safety guard interlocks are bypassed—do not let them crate the unit.\n\nAlso inspect welds and wiring under 500+ lux lighting.",
+      "4. Keep the 70% balance locked until every punch-list item is fixed and re-tested on camera.\n\nOur full field FAT checklist is free here (no email wall):\nhttps://sourciavera.com/blog/factory-acceptance-test-fat-checklist-industrial-equipment-china"
+    ]
+  },
+  {
+    "id": "fb-02",
+    "platform": "fb",
+    "publish_at_utc": "2026-12-23T15:00:00Z",
+    "location": "Shandong, China",
+    "image": "social-queue/fb/images/fb-02-es-excavadoras-shandong.jpg",
+    "message": "En Alibaba aparecen miles de excavadoras y miniexcavadoras de 1.5 a 22 toneladas fabricadas en Shandong, Jiangsu y Anhui. El problema real nunca ocurre en la cotización: ocurre cuando ya pagó el 30% de anticipo y no sabe si habla con un ensamblador real o con un taller que repinta equipos usados y remarca motores genéricos. Un video promocional de 10 segundos moviendo el brazo en vacío no prueba absolutamente nada sobre la vida útil de la bomba hidráulica ni el desgaste real del tren de rodaje. Recuerde que una inspección presencial verifica conjuntos físicos y prueba FAT en planta; no sustituye pruebas metalúrgicas de laboratorio ni certificados locales de emisiones en su país.\n\nAntes de soltar el 70% de saldo, exija tres controles frente a cámara:\n- Macrofotografía de la placa metálica troquelada del motor (Cummins, Yanmar o Kubota) y serie del bloque.\n- Código fundido en el cuerpo de la bomba principal (Kawasaki, Rexroth, Eaton o Nachi), no calcomanía impresa.\n- Prueba FAT continua con carga real de excavación, revisión de temperatura de aceite y línea auxiliar para martillo.\n\n¿Qué equipo está evaluando traer este trimestre y qué duda le frena antes de mandar el anticipo?\n\n#ExcavadorasChina #MaquinariaPesada #ImportarDeChina #VerificacionDeFabricas",
+    "first_comment": "Aquí está la guía técnica completa con los puntos que revisamos en planta y la opción de filtro remoto GSXT antes de pagar: https://sourciavera.com/es/categorias/equipos-industriales/excavadoras-china"
+  },
+  {
+    "id": "x-02",
+    "platform": "x",
+    "publish_at_utc": "2026-12-23T15:30:00Z",
+    "image": "images/anticipo-30-alibaba-vendedor-desaparecio-incinerador-shandong-panama-photo.jpg",
+    "tweets": [
+      "Un empresario panameño pagó el 30% de anticipo en Alibaba por un incinerador en Shandong.\n\nLuego ocurrió el peor escenario: su vendedor dejó de contestar.\n\nY otro contacto le pidió mandar el 70% restante en otra plataforma.\n\nLo que hicimos después:",
+      "Lo primero fue frenar el saldo. Nunca se paga un cambio de cuenta o plataforma a ciegas.\n\nEn vez de adivinar desde Panamá, se hizo una llamada directa a la empresa en Shandong.\n\nResultado: el vendedor estaba de permiso por su boda.",
+      "¿Eso bastaba para transferir el 70%? No.\n\nQuedaban dudas sobre el tamaño real del equipo, la ficha técnica y quién controlaba la cuenta de cobro.\n\nUna foto enviada por chat no resuelve eso.",
+      "Se viajó 1,700 km desde Guangzhou hasta Liaocheng, Shandong.\n\nSe grabó video continuo sin editar junto al equipo real, se revisó la planta y se confirmó la cuenta de cobro en persona antes de liberar saldo.",
+      "Regla práctica: nunca pague un cambio de cuenta sin verificar la fábrica en sitio.\n\nCaso real anonimizado completo aquí:\nhttps://sourciavera.com/blog/es/anticipo-30-alibaba-vendedor-desaparecio-incinerador-shandong-panama"
+    ]
+  },
+  {
+    "id": "fb-03",
+    "platform": "fb",
+    "publish_at_utc": "2026-12-26T14:30:00Z",
+    "location": "Guangzhou, China",
+    "image": "social-queue/fb/images/fb-03-bi-remote-check-49.jpg",
+    "message": "EN — Before you wire a deposit to a Chinese supplier, spend 48 hours checking facts instead of promises. Our team sits in Guangzhou, works only for buyers (zero factory kickbacks), and checks whether a company is a real plant or a trading desk.\n- $49 Remote Supplier Check: GSXT 18-digit legal license, business scope, address review, and payment-account match—delivered in 48 hours (100% credited if you upgrade to on-site verification).\n- Every on-site visit delivers continuous unedited shop-floor video and a written 10-section report.\n- Not sure what the report looks like? Our redacted 2-page PDF sample requires zero email sign-up.\n\nES — Antes de transferir un anticipo a China, verifique hechos en 48 horas. Operamos desde Guangzhou solo para el comprador, sin comisiones ocultas de fábricas.\n- Revisión Remota de $49 USD: licencia legal GSXT de 18 dígitos, fabricante vs. comercializadora y coincidencia bancaria (100% acreditable si contrata visita presencial).\n- Cada visita incluye video continuo sin editar e informe escrito de 10 secciones en español o inglés.\n- El PDF de ejemplo se descarga directo, sin registro ni correo.\n\nWhen you shortlist a supplier online, what is the very first thing you check—price, reviews, or legal registration? / ¿Qué revisa primero usted antes de pagar?\n\n#FactoryVerification #ChinaSourcing #VerificacionDeFabricas #ImportadoresLatam",
+    "first_comment": "Sample 10-section report (EN, no sign-up required): https://sourciavera.com/sample-report\nInforme de ejemplo en español (sin registro): https://sourciavera.com/es/informe-de-ejemplo"
+  },
+  {
+    "id": "x-03",
+    "platform": "x",
+    "publish_at_utc": "2026-12-26T15:00:00Z",
+    "image": "images/china-factory-verification-onsite-scope-audit.jpg",
+    "tweets": [
+      "Unpopular take on China sourcing:\n\nMost factory audits look like filler until you know the 3 things that actually protect your money:\n\n1. GSXT 18-digit license vs. invoice name\n2. Real production line vs. trading desk\n3. Timestamped unedited video",
+      "Before paying anyone to visit a plant, check what a real 10-section verification report looks like.\n\nIllustrative PDF sample, zero sign-up required:\nhttps://sourciavera.com/sample-report"
+    ]
+  },
+  {
+    "id": "fb-04",
+    "platform": "fb",
+    "publish_at_utc": "2026-12-28T14:00:00Z",
+    "location": "Shandong, China",
+    "image": "social-queue/fb/images/fb-04-en-top10-defects-70pct.jpg",
+    "message": "Standard consumer-goods inspections catch scratched paint and wrong carton labels. They completely miss the industrial machinery defects that cost $5,000 to $20,000 to fix after a crate clears US customs. Once your machine is bolted inside a plywood box and the final 70% wire leaves your bank, leverage disappears overnight. Most costly failures are visible inside the electrical cabinet, under the hydraulic guards, or stamped onto the wooden crate—if someone actually opens them under 500+ lux lighting before crating day. (Note: field FAT and PSI verify build quality and running behavior; they do not replace CNAS lab chemistry tests or ASME/EPA certifications.)\n\nThree quiet defects we catch again and again before balance release:\n- Non-functional red mushroom E-stops, bypassed guard interlocks, and PLC touchscreens locked in Chinese with zero printed wiring diagrams.\n- Grade 4.8 bolts swapped in where specs called for ISO 898-1 Grade 8.8 or 10.9, plus porous tack welds buried under fresh primer.\n- Unstamped solid-wood crates over 40 kg that violate ISPM-15 and get flagged at port arrival.\n\nWhich one of these would hurt your operation the most if it slipped through before shipping?\n\n#PreShipmentInspection #HeavyEquipment #ChinaImports #QualityControl",
+    "first_comment": "Here is the full breakdown of all 10 defects plus the pre-balance inspection checklist (and our illustrative cost ratio table): https://sourciavera.com/blog/top-10-defects-chinese-industrial-equipment-pre-shipment-check"
+  },
+  {
+    "id": "x-04",
+    "platform": "x",
+    "publish_at_utc": "2026-12-28T14:30:00Z",
+    "image": "social-queue/fb/images/fb-04-en-top10-defects-70pct.jpg",
+    "tweets": [
+      "Standard inspections check paint scratches and box labels.\n\nFor heavy machinery from China, that misses the defects that cost $5k–$20k to fix in the US.\n\n5 things we check inside the machine before your 70% balance clears:",
+      "1. Control cabinet wiring.\n\nOpen the door under 500+ lux lighting. Look for numbered wires, proper PE grounding, and breakers sized for real draw.\n\n2. PLC and HMI locked in Chinese with zero printed wiring diagram inside.",
+      "3. Fasteners and welds.\n\nGrade 4.8 bolts swapped in where specs called for ISO 898-1 Grade 8.8 or 10.9.\n\nAnd porous tack welds painted over with thick primer.",
+      "4. Steel grades and certificates.\n\nMill Test Certificates can be faked in 5 minutes. Compare plate thickness with a 0.01 mm caliper and verify grades properly before shipment.\n\n5. Unstamped solid-wood crates over 40 kg (ISPM-15 customs hold risk).",
+      "Remember: on-site inspection checks build quality, not CNAS lab chemistry or ASME/EPA certs.\n\nFull breakdown of all 10 machinery defects before balance payment:\nhttps://sourciavera.com/blog/top-10-defects-chinese-industrial-equipment-pre-shipment-check"
+    ]
+  },
+  {
+    "id": "fb-05",
+    "platform": "fb",
+    "publish_at_utc": "2026-12-30T15:00:00Z",
+    "location": "Shandong, China",
+    "image": "social-queue/fb/images/fb-05-es-trituradoras-60hz-fat.jpg",
+    "message": "Las fábricas de trituradoras industriales de uno, dos y cuatro ejes para plástico, madera, llanta y chatarra metálica se concentran en Zhengzhou (Henan), Anhui y Jiangsu. El riesgo real no está en la primera cotización de Alibaba, sino en los recortes invisibles en catálogo: cuchillas sin tratamiento térmico y motores chinos 380V / 50Hz disfrazados para redes de 60 Hz en Latinoamérica. Cuando recibe una máquina así y ya pagó el 70% de saldo, pierde todo el margen y semanas de producción.\n\nAntes de liberar su saldo del 70%, exija tres controles físicos en planta (FAT):\n- Dureza real de cuchillas: acero D2 / SKD11, Cr12MoV o H13 (típicamente 54–60 HRC), verificado con durómetro Leeb y hoja de temple—no acero 45# o 65Mn pintado.\n- Potencia y frecuencia reales: motores bobinados de origen a 220V / 440V / 480V 60 Hz con placa metálica troquelada y medición con pinza amperimétrica.\n- Prueba FAT con carga real: trituración continua con material comparable, revisión del reductor endurecido (ZLYJ/ZQ) y reversa automática en PLC—jamás un video girando ejes al aire.\n\n¿Qué material planea triturar (plástico, llanta, madera o metal) y qué voltaje maneja su planta?\n\n#TrituradorasChina #ReciclajeIndustrial #ImportarMaquinaria #VerificacionDeFabricas",
+    "first_comment": "Aquí puede revisar los parámetros técnicos, la lista de 6 controles en planta y la opción de verificación remota GSXT antes de pagar: https://sourciavera.com/es/categorias/equipos-industriales/trituradoras-industriales-china"
+  },
+  {
+    "id": "x-05",
+    "platform": "x",
+    "publish_at_utc": "2026-12-30T15:30:00Z",
+    "image": "social-queue/fb/images/fb-05-es-trituradoras-60hz-fat.jpg",
+    "tweets": [
+      "Dos trituradoras de metal en Alibaba se ven idénticas en fotos y cuestan casi lo mismo.\n\nUna trabaja años. La otra pierde filo en semanas y quema el motor al primer mes.\n\nLas 3 revisiones en planta que separan una de otra:",
+      "1. Cuchillas reales.\n\nCotizan acero D2 / Cr12MoV o H13 (54–60 HRC), pero algunos montan acero 45# o 65Mn blando.\n\nEn planta pida hoja de tratamiento térmico y prueba de dureza Leeb sobre las piezas reales.",
+      "2. Motor 60 Hz real y reductor.\n\nEn China operan a 380V / 50Hz. Exija bobinado de origen a 220V / 440V / 480V 60Hz y pinza amperimétrica.\n\nVerifique además caja reductora endurecida (serie ZLYJ / ZQ), no una subdimensionada.",
+      "3. Nunca acepte un video girando ejes al aire. Exija trituración con material real y reversa automática en PLC antes de soltar el 70%.\n\nGuía técnica completa en español:\nhttps://sourciavera.com/es/categorias/equipos-industriales/trituradoras-industriales-china"
+    ]
+  },
+  {
+    "id": "fb-06",
+    "platform": "fb",
+    "publish_at_utc": "2027-01-02T14:30:00Z",
+    "location": "Guangzhou, China",
+    "image": "social-queue/fb/images/fb-06-bi-live-video-120h.jpg",
+    "message": "EN — Edited factory promo clips only show what the sales rep wants you to see. When you are between a $49 desk check and a full on-site audit, a live bilingual video walkthrough puts you inside the workshop in real time—starting at $120/hour (1-hour minimum, Guangzhou and surroundings travel included).\n- Direct the camera yourself on WhatsApp, Zoom, Google Meet, or Teams.\n- Ask to see active lines, raw material shelves, nameplates, and serial numbers on the spot.\n- Recording delivered within 24 hours (no written report on live calls; upgrade anytime if you need a formal report).\n\nES — Los videos promocionales solo muestran lo que el vendedor quiere enseñar. Con una videollamada en vivo bilingüe (ES/EN), usted dirige la cámara dentro de la planta en tiempo real: $120/hora (mínimo 1 hora, traslado incluido en Guangzhou y alrededores).\n- Vea líneas activas, almacén de materia prima y placas de serie sin cortes.\n- Grabación enviada en 24 horas (sin informe escrito; si requiere reporte formal, se escala a visita en sitio).\n- Solo cobramos al cliente, cero comisiones de fábricas.\n\nIf you had 60 live minutes inside a Chinese factory, which corner of the workshop would you ask to see first? / ¿Qué área de la planta pediría ver primero usted?\n\n#LiveFactoryInspection #ChinaFactoryAudit #VideollamadaEnVivo #CompradoresB2B",
+    "first_comment": "Live video walkthrough details (EN): https://sourciavera.com/live-video-factory-verification\nDetalles de videollamada en vivo (ES): https://sourciavera.com/es/verificacion-fabrica-videollamada-en-vivo"
+  },
+  {
+    "id": "x-06",
+    "platform": "x",
+    "publish_at_utc": "2027-01-02T15:00:00Z",
+    "image": "social-queue/fb/images/fb-06-bi-live-video-120h.jpg",
+    "tweets": [
+      "A 10-second promo clip from a supplier proves one thing:\n\nThey have a phone and a quiet corner of a warehouse.\n\nA 60-minute live unedited walkthrough—where you tell the camera where to turn—exposes whether the plant is actually running.",
+      "Here is what you can realistically verify on a live video factory walkthrough (and what still needs an in-person audit):\nhttps://sourciavera.com/live-video-factory-verification"
+    ]
+  }
+]
