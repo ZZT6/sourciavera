@@ -1,23 +1,62 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /docs/
+Disallow: /scripts/
 
-# AI crawlers — explicitly permitted
-User-agent: GPTBot
+# Search & AI crawlers — explicitly permitted for public content
+User-agent: Googlebot
 Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Anthropic-AI
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
+Disallow: /api/
+Disallow: /docs/
+Disallow: /scripts/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /api/
+Disallow: /docs/
+Disallow: /scripts/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /docs/
+Disallow: /scripts/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /docs/
+Disallow: /scripts/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /docs/
+Disallow: /scripts/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /docs/
+Disallow: /scripts/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /docs/
+Disallow: /scripts/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /docs/
+Disallow: /scripts/
+
+User-agent: Anthropic-AI
+Allow: /
+Disallow: /api/
+Disallow: /docs/
+Disallow: /scripts/
 
 Sitemap: https://sourciavera.com/sitemap.xml
