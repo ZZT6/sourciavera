@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" role="img" aria-labelledby="title-en desc-en">
+  <title id="title-en">SourciaVera China Sourcing and Verification Workflow</title>
+  <desc id="desc-en">Six-step buyer-paid workflow from $49 remote supplier check and $199 sample comparison to on-site audit, unedited pre-shipment video QC, and broker-cleared delivery.</desc>
+  <rect width="920" height="260" rx="14" fill="#FFF8F0" stroke="#E8E0D5" stroke-width="2"/>
+  <text x="28" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0D2240">Buyer-Paid Sourcing &amp; Verification Workflow (0% Factory Commission)</text>
+  <text x="28" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#6B6B6B">Clear deliverables and written approval gates before you release each payment stage</text>
+
+  <!-- Step 1 -->
+  <rect x="28" y="76" width="132" height="148" rx="10" fill="#FFFFFF" stroke="#0D2240" stroke-width="1.5"/>
+  <rect x="28" y="76" width="132" height="28" rx="10" fill="#0D2240"/>
+  <rect x="28" y="94" width="132" height="10" fill="#0D2240"/>
+  <text x="94" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#F5C842">STEP 1 · $49</text>
+  <text x="94" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D2240">Remote Check</text>
+  <text x="94" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">GSXT USCC match</text>
+  <text x="94" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Factory vs. trader</text>
+  <text x="94" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Payee account check</text>
+  <text x="94" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#00796B">48 h written report</text>
+
+  <!-- Arrow 1 -->
+  <path d="M162 150 L174 150" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M170 145 L176 150 L170 155" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <rect x="176" y="76" width="132" height="148" rx="10" fill="#FFFFFF" stroke="#00796B" stroke-width="1.5"/>
+  <rect x="176" y="76" width="132" height="28" rx="10" fill="#00796B"/>
+  <rect x="176" y="94" width="132" height="10" fill="#00796B"/>
+  <text x="242" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">STEP 2 · $199</text>
+  <text x="242" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D2240">Sample Bench</text>
+  <text x="242" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">2–3 factory samples</text>
+  <text x="242" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Unedited HD video</text>
+  <text x="242" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Tolerance check</text>
+  <text x="242" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#00796B">100% credited bulk</text>
+
+  <!-- Arrow 2 -->
+  <path d="M310 150 L322 150" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M318 145 L324 150 L318 155" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <rect x="324" y="76" width="132" height="148" rx="10" fill="#FFFFFF" stroke="#0D2240" stroke-width="1.5"/>
+  <rect x="324" y="76" width="132" height="28" rx="10" fill="#0D2240"/>
+  <rect x="324" y="94" width="132" height="10" fill="#0D2240"/>
+  <text x="390" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#F5C842">STEP 3 · QUOTE</text>
+  <text x="390" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D2240">Spec &amp; Pricing</text>
+  <text x="390" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Mandarin negotiation</text>
+  <text x="390" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">MOQ &amp; lead time</text>
+  <text x="390" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Written project quote</text>
+  <text x="390" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#C93A1F">Approved upfront</text>
+
+  <!-- Arrow 3 -->
+  <path d="M458 150 L470 150" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M466 145 L472 150 L466 155" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4 -->
+  <rect x="472" y="76" width="132" height="148" rx="10" fill="#FFFFFF" stroke="#C93A1F" stroke-width="1.5"/>
+  <rect x="472" y="76" width="132" height="28" rx="10" fill="#C93A1F"/>
+  <rect x="472" y="94" width="132" height="10" fill="#C93A1F"/>
+  <text x="538" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">STEP 4 · $499/d</text>
+  <text x="538" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D2240">On-Site Audit</text>
+  <text x="538" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Active lines &amp; staff</text>
+  <text x="538" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">License on camera</text>
+  <text x="538" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Witnessed FAT check</text>
+  <text x="538" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#C93A1F">Unedited walkthrough</text>
+
+  <!-- Arrow 4 -->
+  <path d="M606 150 L618 150" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M614 145 L620 150 L614 155" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 5 -->
+  <rect x="620" y="76" width="132" height="148" rx="10" fill="#FFFFFF" stroke="#00796B" stroke-width="1.5"/>
+  <rect x="620" y="76" width="132" height="28" rx="10" fill="#00796B"/>
+  <rect x="620" y="94" width="132" height="10" fill="#00796B"/>
+  <text x="686" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">STEP 5 · PSI</text>
+  <text x="686" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D2240">Pre-Shipment QC</text>
+  <text x="686" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">ISO 2859-1 sampling</text>
+  <text x="686" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Quantity &amp; cartons</text>
+  <text x="686" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">NOM / label review</text>
+  <text x="686" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#00796B">Before final balance</text>
+
+  <!-- Arrow 5 -->
+  <path d="M754 150 L766 150" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M762 145 L768 150 L762 155" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 6 -->
+  <rect x="768" y="76" width="124" height="148" rx="10" fill="#FFFFFF" stroke="#0D2240" stroke-width="1.5"/>
+  <rect x="768" y="76" width="124" height="28" rx="10" fill="#0D2240"/>
+  <rect x="768" y="94" width="124" height="10" fill="#0D2240"/>
+  <text x="830" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#F5C842">STEP 6 · SHIP</text>
+  <text x="830" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D2240">Consolidate &amp; Ship</text>
+  <text x="830" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Guangzhou hub</text>
+  <text x="830" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Real invoice value</text>
+  <text x="830" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Licensed broker</text>
+  <text x="830" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#0D2240">Door-to-door coord.</text>
+
+  <text x="28" y="246" font-family="system-ui, sans-serif" font-size="10" fill="#6B6B6B">SourciaVera · Guangzhou Suwei Technology Co., Ltd. · Not a law firm or customs broker. Customs clearance is performed by a licensed broker.</text>
+</svg>

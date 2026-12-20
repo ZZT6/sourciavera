@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" role="img" aria-labelledby="title-sup desc-sup">
+  <title id="title-sup">Los 4 puntos de control en la supervisión de producción en China</title>
+  <desc id="desc-sup">Esquema de los cuatro hitos de supervisión en planta: llegada de materias primas, primera pieza, punto medio al 50 por ciento y pre-carga del contenedor con video sin editar y revisión documental.</desc>
+  <rect width="920" height="250" rx="14" fill="#FFF8F0" stroke="#E8E0D5" stroke-width="2"/>
+  <text x="28" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0D2240">4 Puntos Críticos de Supervisión de Producción en China</text>
+  <text x="28" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#6B6B6B">Cada hito se documenta con video sin editar en cámara y reporte escrito en español antes de avanzar</text>
+
+  <!-- Checkpoint 1 -->
+  <rect x="28" y="74" width="200" height="140" rx="10" fill="#FFFFFF" stroke="#0D2240" stroke-width="1.5"/>
+  <rect x="28" y="74" width="200" height="30" rx="10" fill="#0D2240"/>
+  <rect x="28" y="94" width="200" height="10" fill="#0D2240"/>
+  <text x="128" y="94" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#F5C842">1. MATERIA PRIMA (0%)</text>
+  <text x="44" y="128" font-family="system-ui, sans-serif" font-size="11" fill="#0D2240">• Composición, calibre y lote</text>
+  <text x="44" y="148" font-family="system-ui, sans-serif" font-size="11" fill="#0D2240">• Coincidencia vs. cotización</text>
+  <text x="44" y="168" font-family="system-ui, sans-serif" font-size="11" fill="#0D2240">• Video con fecha y n.º de orden</text>
+  <text x="44" y="196" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#00796B">Evita sustituciones tempranas</text>
+
+  <path d="M232 144 L248 144" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M243 139 L249 144 L243 149" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Checkpoint 2 -->
+  <rect x="250" y="74" width="200" height="140" rx="10" fill="#FFFFFF" stroke="#00796B" stroke-width="1.5"/>
+  <rect x="250" y="74" width="200" height="30" rx="10" fill="#00796B"/>
+  <rect x="250" y="94" width="200" height="10" fill="#00796B"/>
+  <text x="350" y="94" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">2. PRIMERA PIEZA (FAI)</text>
+  <text x="266" y="128" font-family="system-ui, sans-serif" font-size="11" fill="#0D2240">• Medidas con calibrador 0.01 mm</text>
+  <text x="266" y="148" font-family="system-ui, sans-serif" font-size="11" fill="#0D2240">• Ensamble y acabado en mesa</text>
+  <text x="266" y="168" font-family="system-ui, sans-serif" font-size="11" fill="#0D2240">• Placa técnica (ej. 60 Hz)</text>
+  <text x="266" y="196" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#00796B">Corrige molde antes de serie</text>
+
+  <path d="M454 144 L470 144" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M465 139 L471 144 L465 149" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Checkpoint 3 -->
+  <rect x="472" y="74" width="200" height="140" rx="10" fill="#FFFFFF" stroke="#C93A1F" stroke-width="1.5"/>
+  <rect x="472" y="74" width="200" height="30" rx="10" fill="#C93A1F"/>
+  <rect x="472" y="94" width="200" height="10" fill="#C93A1F"/>
+  <text x="572" y="94" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">3. PUNTO MEDIO (50%)</text>
+  <text x="488" y="128" font-family="system-ui, sans-serif" font-size="11" fill="#0D2240">• Muestreo en línea activa</text>
+  <text x="488" y="148" font-family="system-ui, sans-serif" font-size="11" fill="#0D2240">• Control de avance real</text>
+  <text x="488" y="168" font-family="system-ui, sans-serif" font-size="11" fill="#0D2240">• Detección de deriva de calidad</text>
+  <text x="488" y="196" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#C93A1F">Evita retrabajo costoso al final</text>
+
+  <path d="M676 144 L692 144" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M687 139 L693 144 L687 149" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Checkpoint 4 -->
+  <rect x="694" y="74" width="198" height="140" rx="10" fill="#FFFFFF" stroke="#0D2240" stroke-width="1.5"/>
+  <rect x="694" y="74" width="198" height="30" rx="10" fill="#0D2240"/>
+  <rect x="694" y="94" width="198" height="10" fill="#0D2240"/>
+  <text x="793" y="94" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#F5C842">4. PRE-CARGA (100%)</text>
+  <text x="710" y="128" font-family="system-ui, sans-serif" font-size="11" fill="#0D2240">• Conteo y cajas (ISTA 1A)</text>
+  <text x="710" y="148" font-family="system-ui, sans-serif" font-size="11" fill="#0D2240">• Muestreo ISO 2859-1 Nivel II</text>
+  <text x="710" y="168" font-family="system-ui, sans-serif" font-size="11" fill="#0D2240">• Etiquetas NOM-050 / NOM-024</text>
+  <text x="710" y="196" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#0D2240">Antes de liberar saldo final</text>
+
+  <text x="28" y="236" font-family="system-ui, sans-serif" font-size="10" fill="#6B6B6B">SourciaVera · Auditoría presencial $499/día-hombre · Supervisión continua cotizada por escrito · Sin comisiones de fábrica</text>
+</svg>

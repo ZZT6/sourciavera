@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" role="img" aria-labelledby="title-es desc-es">
+  <title id="title-es">Proceso de compras y verificación de fábricas en China — SourciaVera</title>
+  <desc id="desc-es">Flujo de seis pasos pagado solo por el comprador: revisión remota de $49, comparativa de muestras de $199, cotización escrita, auditoría de $499/día-hombre, inspección pre-embarque y entrega coordinada con agente aduanal.</desc>
+  <rect width="920" height="260" rx="14" fill="#FFF8F0" stroke="#E8E0D5" stroke-width="2"/>
+  <text x="28" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#0D2240">Flujo de Compras y Verificación en China (0% Comisión de Fábrica)</text>
+  <text x="28" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#6B6B6B">Entregables concretos y aprobación por escrito antes de liberar cada etapa de pago</text>
+
+  <!-- Step 1 -->
+  <rect x="28" y="76" width="132" height="148" rx="10" fill="#FFFFFF" stroke="#0D2240" stroke-width="1.5"/>
+  <rect x="28" y="76" width="132" height="28" rx="10" fill="#0D2240"/>
+  <rect x="28" y="94" width="132" height="10" fill="#0D2240"/>
+  <text x="94" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#F5C842">PASO 1 · $49</text>
+  <text x="94" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D2240">Revisión Remota</text>
+  <text x="94" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Registro GSXT/USCC</text>
+  <text x="94" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Fábrica vs. trader</text>
+  <text x="94" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Titular de cuenta</text>
+  <text x="94" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#00796B">Reporte en 48 h</text>
+
+  <path d="M162 150 L174 150" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M170 145 L176 150 L170 155" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <rect x="176" y="76" width="132" height="148" rx="10" fill="#FFFFFF" stroke="#00796B" stroke-width="1.5"/>
+  <rect x="176" y="76" width="132" height="28" rx="10" fill="#00796B"/>
+  <rect x="176" y="94" width="132" height="10" fill="#00796B"/>
+  <text x="242" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">PASO 2 · $199</text>
+  <text x="242" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D2240">Muestras en Mesa</text>
+  <text x="242" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">2–3 fábricas en GZ</text>
+  <text x="242" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Video HD sin editar</text>
+  <text x="242" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Medidas y acabado</text>
+  <text x="242" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#00796B">100% acreditable</text>
+
+  <path d="M310 150 L322 150" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M318 145 L324 150 L318 155" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <rect x="324" y="76" width="132" height="148" rx="10" fill="#FFFFFF" stroke="#0D2240" stroke-width="1.5"/>
+  <rect x="324" y="76" width="132" height="28" rx="10" fill="#0D2240"/>
+  <rect x="324" y="94" width="132" height="10" fill="#0D2240"/>
+  <text x="390" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#F5C842">PASO 3 · QUOTE</text>
+  <text x="390" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D2240">Cotización Escrita</text>
+  <text x="390" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Negociación en chino</text>
+  <text x="390" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">MOQ y plazos claros</text>
+  <text x="390" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Alcance por escrito</text>
+  <text x="390" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#C93A1F">Aprobación previa</text>
+
+  <path d="M458 150 L470 150" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M466 145 L472 150 L466 155" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4 -->
+  <rect x="472" y="76" width="132" height="148" rx="10" fill="#FFFFFF" stroke="#C93A1F" stroke-width="1.5"/>
+  <rect x="472" y="76" width="132" height="28" rx="10" fill="#C93A1F"/>
+  <rect x="472" y="94" width="132" height="10" fill="#C93A1F"/>
+  <text x="538" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">PASO 4 · $499/d</text>
+  <text x="538" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D2240">Auditoría en Sitio</text>
+  <text x="538" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Líneas y personal</text>
+  <text x="538" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Licencia en cámara</text>
+  <text x="538" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Pruebas FAT en vivo</text>
+  <text x="538" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#C93A1F">Video sin editar</text>
+
+  <path d="M606 150 L618 150" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M614 145 L620 150 L614 155" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 5 -->
+  <rect x="620" y="76" width="132" height="148" rx="10" fill="#FFFFFF" stroke="#00796B" stroke-width="1.5"/>
+  <rect x="620" y="76" width="132" height="28" rx="10" fill="#00796B"/>
+  <rect x="620" y="94" width="132" height="10" fill="#00796B"/>
+  <text x="686" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">PASO 5 · PSI</text>
+  <text x="686" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D2240">QC Pre-Embarque</text>
+  <text x="686" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Muestreo ISO 2859-1</text>
+  <text x="686" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Conteo y empaque</text>
+  <text x="686" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Etiquetas NOM/MVE</text>
+  <text x="686" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#00796B">Antes del saldo</text>
+
+  <path d="M754 150 L766 150" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M762 145 L768 150 L762 155" fill="none" stroke="#C93A1F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 6 -->
+  <rect x="768" y="76" width="124" height="148" rx="10" fill="#FFFFFF" stroke="#0D2240" stroke-width="1.5"/>
+  <rect x="768" y="76" width="124" height="28" rx="10" fill="#0D2240"/>
+  <rect x="768" y="94" width="124" height="10" fill="#0D2240"/>
+  <text x="830" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#F5C842">PASO 6 · ENVÍO</text>
+  <text x="830" y="126" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D2240">Consolidación</text>
+  <text x="830" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Bodega en Guangzhou</text>
+  <text x="830" y="164" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Valor real de factura</text>
+  <text x="830" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#4A5568">Agente aduanal</text>
+  <text x="830" y="206" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#0D2240">Sin subvaluación</text>
+
+  <text x="28" y="246" font-family="system-ui, sans-serif" font-size="10" fill="#6B6B6B">SourciaVera · Guangzhou Suwei Technology Co., Ltd. · No somos abogados ni agente aduanal. El despacho lo realiza un agente aduanal autorizado.</text>
+</svg>
