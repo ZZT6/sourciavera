@@ -95,3 +95,5 @@ bbd535b0  # 2026-12-13 3-round self-audit: JPG OGs, CTA dedup, 320px table scrol
 764f188889e3b10d844bc0fb559f0a1bb6a26186  # 2026-12-16 strip Trustpilot/Clutch footer claim site-wide and align blog CTA/pricing wording (no article date changes)
 30240c688784cbbdfddd0ca3357211faee3bdfef  # 2026-12-16 link cleanup & anchor polish: strip 12 deleted C-end links & add #remote-check-form scroll-margin-top (no fact/date changes)
 c438dca21fa64980c77d631200b226d6465aac92  # 2026-12-16 link-only & EN hreflang cleanup: replace 20 merged /blog/es/* links with direct P1-P10 URLs (no fact/date changes)
+
+0f89731b182f8ace0b68dcd70489567a1055ddc7  # legal entity/USCC footer & org-schema sync only (2026-12-19), no content change

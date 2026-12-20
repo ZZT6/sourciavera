@@ -5,11 +5,14 @@
     "@type": "ProfessionalService",
     "@id": "https://sourciavera.com/#organization",
     "name": "SourciaVera",
-    "foundingDate": "2025",
+    "legalName": "Guangzhou Suwei Technology Co., Ltd. (广州溯微科技有限公司)",
+    "taxID": "91440106MAKQ9YUN8Q",
+    "foundingDate": "2026-10-16",
     "url": "https://sourciavera.com",
     "logo": "https://sourciavera.com/og-image.png",
     "address": {
       "@type": "PostalAddress",
+      "streetAddress": "Room 3401-F005, 4F, No. 12 Daguan South Road, Tianhe District",
       "addressLocality": "Guangzhou",
       "addressRegion": "Guangdong",
       "addressCountry": "CN"
@@ -58,15 +61,16 @@
     "sameAs": "https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303"
   },
   "en": {
-    "description": "Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door. Independent third-party verification agency for Alibaba suppliers, based in Guangzhou, China. We visit factories in person, film on-site video, and negotiate directly in Chinese on behalf of international buyers. Start with a $49 remote supplier check, a $120/hour live video factory walkthrough, or an on-site factory verification from $449.",
+    "description": "Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door. Independent third-party verification agency operated by Guangzhou Suwei Technology Co., Ltd. (USCC: 91440106MAKQ9YUN8Q) in Guangzhou, China. Start with a $49 remote supplier check, $199 sample consolidation video comparison, $120/hour live video factory verification, $399/person-day pre-shipment inspection, on-site factory verification & FAT from $449, or $499/person-day full factory quality audit.",
     "serviceType": [
       "Remote Supplier Check",
+      "Sample Consolidation & Video Comparison",
       "Live Video Factory Verification",
-      "Factory Verification",
-      "Supplier Audit",
+      "On-site Factory Verification & FAT",
+      "Full Factory Quality Audit",
       "Pre-Shipment Inspection",
       "Sourcing Agent",
-      "Procurement"
+      "Direct Factory Sourcing"
     ],
     "availableLanguage": [
       "English",
@@ -76,15 +80,16 @@
     "jobTitle": "Founder"
   },
   "es": {
-    "description": "Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta. Agencia de verificación de fábricas y abastecimiento desde China con base en Guangzhou. Visitamos proveedores de Alibaba en persona, filmamos en video y negociamos directamente en chino en nombre de compradores internacionales. Empiece con una revisión remota de proveedor por $49, una videollamada en vivo desde la fábrica por $120/hora, o una verificación de fábrica en sitio desde $449. Atención completa en español.",
+    "description": "Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta. Agencia independiente de verificación de fábricas y abastecimiento operada por Guangzhou Suwei Technology Co., Ltd. (USCC: 91440106MAKQ9YUN8Q) en Guangzhou, China. Empiece con revisión remota por $49, consolidación de muestras en video por $199, videollamada en vivo por $120/hora, inspección pre-embarque por $399/día-hombre, verificación presencial y FAT desde $449 o auditoría completa por $499/día-hombre.",
     "serviceType": [
       "Revisión Remota de Proveedor",
-      "Verificación de Fábrica por Videollamada en Vivo",
-      "Verificación de Fábrica",
-      "Auditoría de Fábrica",
-      "Inspección Previa al Embarque",
+      "Consolidación de Muestras en Video",
+      "Verificación por Videollamada en Vivo",
+      "Verificación Presencial de Fábrica y FAT",
+      "Auditoría Completa de Fábrica",
+      "Inspección Pre-Embarque",
       "Agente de Compras en China",
-      "Negociación y Compra"
+      "Abastecimiento Directo de Fábrica"
     ],
     "availableLanguage": [
       "Spanish",
