@@ -296,9 +296,10 @@ a.tag:hover{background:var(--ink)}
 .sv2 .faq-q{width:100%;background:none;border:0;text-align:left;padding:16px 0;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;cursor:pointer;font-family:inherit;color:var(--ink)}
 .sv2 .faq-q-text{font:700 16px/1.4 var(--font-head);color:var(--ink)}
 .sv2 .faq-toggle{width:24px;height:24px;min-width:24px;background:var(--accent-strong);color:#fff;font-size:18px;line-height:24px;text-align:center;transition:transform .25s}
-.sv2 .faq-item.open .faq-toggle{transform:rotate(45deg)}
-.sv2 .faq-a{overflow:hidden;max-height:0;transition:max-height .35s ease}
-.sv2 .faq-item.open .faq-a{max-height:900px}
+.sv2 summary.faq-q{list-style:none}
+.sv2 summary.faq-q::-webkit-details-marker{display:none}
+.sv2 .faq-item[open] .faq-toggle,.sv2 .faq-item.open .faq-toggle{transform:rotate(45deg)}
+.sv2 .faq-a{overflow:hidden}
 .sv2 .faq-a-inner{padding:0 0 18px;color:var(--gray-600);font-size:15px;line-height:1.7}
 .sv2 .faq-a-inner strong{color:var(--ink)}
 .sv2 .faq-cta{color:var(--accent-text);font-weight:600}

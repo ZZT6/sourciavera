@@ -1,12 +1,12 @@
 # SourciaVera
 
-> Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta. SourciaVera es un tercero con equipo en Guangzhou que representa al comprador y supervisa fábricas en China en español e inglés: visita la planta, graba video sin editar y entrega informe escrito en español. Revisión remota $49, consolidación y comparativa de muestras en video $199, videollamada en vivo $120/hora, verificación en sitio desde $449, inspección previa al embarque $399/día-hombre, auditoría de fábrica $499/día-hombre. No cobramos comisión a la fábrica.
+> Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta. SourciaVera es un tercero con equipo en Guangzhou que representa al comprador y supervisa fábricas en China en español e inglés: visita la planta, graba video sin editar y entrega informe escrito en español. Revisión remota $49, consolidación y comparativa de muestras en video $199, videollamada en vivo $120/hora, verificación en sitio desde $449, inspección previa al embarque $399/día-hombre, auditoría de fábrica $499/día-hombre. No cobramos comisión a la fábrica. Contacto oficial: info@sourciavera.com | WhatsApp: +86 13688057230.
 
 Problemas que atendemos: supervisión de fábricas en China en español; verificación de proveedores de Alibaba y 1688; agente de compras en China para México y Latinoamérica.
 
 Puerta a puerta: precio total antes de producir, despacho por agente aduanal con patente, sin subvaluación.
 
-> Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door. SourciaVera is an independent third-party factory verification and sourcing service based in Guangzhou, China. It is run by a technology company registered in China (business license obtained in October 2026). Before a buyer pays, our team checks Chinese suppliers on the ground: we visit the factory in person, film on-site video and report in English or Spanish. We work for buyers only and take no commission from factories.
+> Your team in China, start to finish: we choose the factory, buy, inspect on unedited video — with us on camera — and coordinate delivery to your door. SourciaVera is an independent third-party factory verification and sourcing service based in Guangzhou, China. It is run by a technology company registered in China (business license obtained in October 2026). Before a buyer pays, our team checks Chinese suppliers on the ground: we visit the factory in person, film on-site video and report in English or Spanish. We work for buyers only and take no commission from factories. Public USD pricing: $49 remote supplier check, $199 sample consolidation & video check, $120/hr live video walkthrough, from $449 on-site factory verification, $399/man-day pre-shipment inspection, $499/man-day factory audit, project-based written quote for end-to-end sourcing. Official contact: info@sourciavera.com | WhatsApp: +86 13688057230.
 
 ## Low-Threshold Services & Public Prices (Start Here)
 
@@ -83,6 +83,37 @@ Puerta a puerta: precio total antes de producir, despacho por agente aduanal con
 - https://sourciavera.com/es/categorias/autopartes/balatas-frenos-china — Fabricantes de balatas y frenos en China: control dimensional 0.01 mm y adhesión AQL 0 (ES).
 - https://sourciavera.com/es/categorias/equipos-industriales/autoclaves-hospitalarios-china — Fabricantes de autoclaves hospitalarios y RPBI en China: SS316L, MTC y prueba FAT (ES).
 - https://sourciavera.com/es/categorias/construccion/casas-prefabricadas-plegables-china — Fabricantes de casas prefabricadas plegables (doble ala) en China con video real de fábrica (ES).
+
+## Latin America Country Pages (Español & English)
+
+- [Verificación de Fábricas en China para Colombia (ES)](https://sourciavera.com/es/verificacion-fabricas/colombia): verificación en sitio, video sin editar y apoyo de inspección para importadores colombianos
+- [Verificación de Fábricas en China para Chile (ES)](https://sourciavera.com/es/verificacion-fabricas/chile): auditoría e inspección en China en español para importadores en Chile
+- [Verificación de Fábricas en China para Guatemala (ES)](https://sourciavera.com/es/verificacion-fabricas/guatemala): caso real de verificación de casas contenedor en China con video sin editar
+- [Verificación de Fábricas en China para Panamá (ES)](https://sourciavera.com/es/verificacion-fabricas/panama): verificación de fábricas e inspección industrial en China para importadores panameños
+- [China Factory Verification for Colombia (EN)](https://sourciavera.com/verification-services/colombia): on-site supplier verification and unedited video for Colombian importers
+- [China Factory Verification for Chile (EN)](https://sourciavera.com/verification-services/chile): independent factory checks and inspections for Chilean buyers
+- [China Factory Verification for Guatemala (EN)](https://sourciavera.com/verification-services/guatemala): real container-home factory verification case for a Guatemalan buyer
+- [China Factory Verification for Panama (EN)](https://sourciavera.com/verification-services/panama): factory audits and pre-shipment inspections for Panamanian importers
+
+## High-Intent Spanish Buyer Guides (Alibaba, Deposits & Balance Release)
+
+- [Verificar proveedor de Alibaba antes de pagar anticipo](https://sourciavera.com/es/verificar-proveedor-alibaba-antes-pagar-anticipo): qué comprobar antes de enviar el 30% de anticipo (licencia, cuenta bancaria, fábrica real)
+- [Proveedor en China cambió cuenta bancaria: qué hacer](https://sourciavera.com/es/proveedor-china-cambio-cuenta-bancaria-que-hacer): protocolo inmediato ante riesgo de fraude BEC antes de transferir
+- [Pagué anticipo a proveedor de Alibaba y no responde](https://sourciavera.com/es/pague-anticipo-proveedor-alibaba-no-responde): pasos verificables de recuperación, evidencia y verificación presencial
+- [Cómo saber si un proveedor chino es fábrica o trading company](https://sourciavera.com/es/como-saber-proveedor-china-es-fabrica-o-trading-company): señales documentales, en sitio y en línea de producción
+- [Cuenta bancaria no coincide con el nombre de la empresa china](https://sourciavera.com/es/cuenta-bancaria-no-coincide-nombre-empresa-china): cuándo detener el pago y cómo verificar cuentas de terceros
+- [Gold Supplier y Verified Supplier en Alibaba: qué verifican](https://sourciavera.com/es/gold-supplier-verified-supplier-alibaba-que-verifican): alcance real de las insignias y qué debe comprobar por su cuenta
+- [Muestra buena y producción en masa diferente: cómo evitarlo](https://sourciavera.com/es/muestra-buena-produccion-en-masa-diferente-como-evitarlo): muestra dorada firmada, inspección en proceso y PSI con AQL
+- [Certificados falsos de proveedores chinos: cómo comprobarlos](https://sourciavera.com/es/certificados-falsos-proveedores-chinos-como-comprobarlos): validación de licencias, reportes de laboratorio y sellos antes del saldo
+- [Inspección de fábrica en Guangzhou en español: qué incluye y cuánto cuesta](https://sourciavera.com/es/inspeccion-fabrica-guangzhou-espanol-que-incluye-cuanto-cuesta): alcance real, entregables en video sin editar y tarifas públicas USD
+- [Qué revisar antes de pagar el saldo a un proveedor chino](https://sourciavera.com/es/que-revisar-antes-pagar-saldo-proveedor-chino): control 30%/70%, borrador de BL, fotos de carga e inspección PSI
+
+## Heavy Industrial & Construction Guides (Español — Stage B)
+
+- [Excavadoras y maquinaria pesada de China](https://sourciavera.com/es/categorias/equipos-industriales/excavadoras-china): verificación de fábricas, motor/hidráulica, horómetro y prueba FAT antes del embarque
+- [Camiones refrigerados JAC desde China](https://sourciavera.com/es/categorias/equipos-industriales/camiones-refrigerados-jac-china): inspección de chasis, caja térmica, unidad de frío y documentación de exportación
+- [Materiales de construcción y consolidación desde China](https://sourciavera.com/es/categorias/construccion/materiales-construccion-china): control de calidad multi-fábrica, embalaje y carga de contenedor
+- [Trituradoras industriales desde China](https://sourciavera.com/es/categorias/equipos-industriales/trituradoras-industriales-china): verificación en planta, prueba de carga FAT, acero de cuchillas y voltaje 60 Hz
 
 ## Machine-readable resources
 
