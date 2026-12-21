@@ -60,6 +60,7 @@ Puerta a puerta: precio total antes de producir, despacho por agente aduanal con
 - [How to Choose a Verification Provider](https://sourciavera.com/how-to-choose): three types of China verification and inspection providers compared
 - [Impartiality](https://sourciavera.com/impartiality): how SourciaVera is paid and why findings are not influenced by the factory
 - [What We Can & Cannot Verify (EN)](https://sourciavera.com/what-we-verify): 4-tier scope boundaries, 5-level evidence source tags, refusal protocol, and explicit non-guarantees
+- [Alibaba B2B Machinery & Bulk Order QC SOP (EN)](https://sourciavera.com/blog/alibaba-b2b-machinery-bulk-order-qc-sop): 6-step field-tested QC SOP for $2k+ Alibaba machinery orders covering GSXT checks, 50Hz/60Hz & EPA specs, loaded FAT, and ISPM-15 container loading
 - [Qué Podemos y Qué No Podemos Verificar (ES)](https://sourciavera.com/es/que-podemos-verificar): alcance real de las 4 tarifas, 5 etiquetas de evidencia, protocolo ante negativa y límites objetivos
 - [Import Glossary](https://sourciavera.com/import-glossary): customs and import terms with official sources
 - [China Supplier Verification Checklist](https://sourciavera.com/blog/china-supplier-verification-checklist): what to check before paying a supplier

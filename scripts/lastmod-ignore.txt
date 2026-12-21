@@ -104,3 +104,5 @@ e3ccd21563889c47afcc8ded99fe21dc93e4f7c7  # What We Can & Cannot Verify contextu
 f18144e63dd7789259666c01dbe9204a1cc23696  # 2026-12-20 terminology-only: man-day/día-hombre -> person-day/persona-día (no price or fact changes)
 b373e25eebc38c43f5db76a127dffa18ab98584c  # 2026-12-20: pure HTML semantic fix (H1->H3 to H1->H2 with locked inline styles) on 9 blog posts, no content change
 205e371be72c2a673167889aef181f9e3c8bdd03  # 2026-12-20 perf-only: add intrinsic width/height to 235 local images for CLS (no content/date changes)
+
+c741a679c4eab0d5e0813590af396ada81b63d53  # link-only: Dec 21 inbound links to machinery QC SOP pillar, excavadoras-china, and camiones-refrigerados-jac-china
