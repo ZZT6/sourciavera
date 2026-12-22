@@ -17,7 +17,7 @@
 ### 2.1 中国注册主体公开展示 & 清除旧品牌名
 - 法定主体：`广州溯微科技有限公司`（`Guangzhou Suwei Technology Co., Ltd.`，运营品牌：`SourciaVera`）
 - 统一社会信用代码（USCC）：`91440106MAKQ9YUN8Q`
-- 法定代表人：`张鹏（Zhang Peng / Miguel López）`
+- 法定代表人：`张鹏（Zhang Peng (Miguel)）`
 - 成立日期：`2026-10-16`（同时说明品牌自 2025 年开始运营、法人实体于 2026-10-16 正式注册，消除时间矛盾）
 - 注册地址：`广州市天河区大观南路12号四层3401房自编F005`（`Room 3401-F005, 4F, No. 12 Daguan South Road, Tianhe District, Guangzhou, China`）
 - 登记机关：`广州市天河区市场监督管理局`
