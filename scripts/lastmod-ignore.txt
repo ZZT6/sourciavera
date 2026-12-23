@@ -107,3 +107,5 @@ b373e25eebc38c43f5db76a127dffa18ab98584c  # 2026-12-20: pure HTML semantic fix (
 
 c741a679c4eab0d5e0813590af396ada81b63d53  # link-only: Dec 21 inbound links to machinery QC SOP pillar, excavadoras-china, and camiones-refrigerados-jac-china
 e862d989e622b3755ceab18daa6801f9f4dc341a  # 2026-12-22 identity normalization: Miguel Lopez -> Miguel in author/schema/RSS (no article fact/date changes)
+086931b4  # 2026-12-23 replace 44 AI hero groups (52 EN/ES pages) with 22 real documentary photos (no fact/date changes)
+4981dadf  # 2026-12-23 delete 44 unreferenced old AI hero WebPs and 36 0-ref JPG companions
