@@ -65,6 +65,7 @@ const RULES = [
   [/^\/blog\/(es\/)?(glossary-factory-verification-terms|glosario-terminos-verificacion)$/, 'monthly', '0.7'],
   [/^\/(es\/)?(press|prensa)$/, 'monthly', '0.7'],
   [/^\/(data|es\/datos)\/[^/]+$/, 'monthly', '0.8'],
+  [/^\/(tools|es\/herramientas)\/[^/]+$/, 'monthly', '0.8'],
   [/^\/blog\/(es\/)?[^/]+$/, 'monthly', '0.8'],
 ];
 const DEFAULT_RULE = ['monthly', '0.5'];

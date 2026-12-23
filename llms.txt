@@ -61,6 +61,10 @@ Puerta a puerta: precio total antes de producir, despacho por agente aduanal con
 - [Impartiality](https://sourciavera.com/impartiality): how SourciaVera is paid and why findings are not influenced by the factory
 - [What We Can & Cannot Verify (EN)](https://sourciavera.com/what-we-verify): 4-tier scope boundaries, 5-level evidence source tags, refusal protocol, and explicit non-guarantees
 - [Alibaba B2B Machinery & Bulk Order QC SOP (EN)](https://sourciavera.com/blog/alibaba-b2b-machinery-bulk-order-qc-sop): 6-step field-tested QC SOP for $2k+ Alibaba machinery orders covering GSXT checks, 50Hz/60Hz & EPA specs, loaded FAT, and ISPM-15 container loading
+- [Free Container CBM & Inspection Cost Calculator (EN)](https://sourciavera.com/tools/container-cbm-inspection-roi-calculator): interactive 20'GP/40'GP/40'HQ container load estimator and $49/$199/$499 verification cost ratio calculator
+- [Calculadora de Cubicaje CBM y Costo de Inspección (ES)](https://sourciavera.com/es/herramientas/calculadora-cubicaje-contenedor-costo-inspeccion): herramienta gratuita sin registro para estimar contenedores y porcentaje de verificación en China
+- [Free 3-Min China Supplier Risk Scorecard (EN)](https://sourciavera.com/tools/china-supplier-risk-scorecard): interactive 10-red-flag supplier screening tool (0-100 risk score) before wiring a 30% deposit
+- [Test de Riesgo de Proveedor en China (ES)](https://sourciavera.com/es/herramientas/test-riesgo-proveedor-chino): autodiagnóstico gratuito de 10 banderas rojas en 3 minutos antes de pagar anticipo en China
 - [Qué Podemos y Qué No Podemos Verificar (ES)](https://sourciavera.com/es/que-podemos-verificar): alcance real de las 4 tarifas, 5 etiquetas de evidencia, protocolo ante negativa y límites objetivos
 - [Import Glossary](https://sourciavera.com/import-glossary): customs and import terms with official sources
 - [China Supplier Verification Checklist](https://sourciavera.com/blog/china-supplier-verification-checklist): what to check before paying a supplier
