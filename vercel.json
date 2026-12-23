@@ -264,6 +264,36 @@
       "source": "/blog/es/inspeccion-pre-embarque-china-precio-dia-hombre-que-revisa",
       "destination": "/es/que-revisar-antes-pagar-saldo-proveedor-chino",
       "permanent": true
+    },
+    {
+      "source": "/blog/buy-single-product-alibaba-personal-use",
+      "destination": "/small-batch",
+      "permanent": true
+    },
+    {
+      "source": "/blog/buying-one-item-retail-alibaba-what-happens",
+      "destination": "/small-batch",
+      "permanent": true
+    },
+    {
+      "source": "/blog/minimum-order-aliexpress",
+      "destination": "/small-batch",
+      "permanent": true
+    },
+    {
+      "source": "/blog/es/comprar-un-solo-producto-alibaba-uso-personal",
+      "destination": "/es/lotes-pequenos",
+      "permanent": true
+    },
+    {
+      "source": "/blog/es/comprar-una-pieza-alibaba-como-minorista-que-pasa",
+      "destination": "/es/lotes-pequenos",
+      "permanent": true
+    },
+    {
+      "source": "/blog/es/pedido-minimo-aliexpress",
+      "destination": "/es/lotes-pequenos",
+      "permanent": true
     }
   ],
   "headers": [
