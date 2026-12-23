@@ -64,7 +64,7 @@ Puerta a puerta: precio total antes de producir, despacho por agente aduanal con
 - [Free Container CBM & Inspection Cost Calculator (EN)](https://sourciavera.com/tools/container-cbm-inspection-roi-calculator): interactive 20'GP/40'GP/40'HQ container load estimator and $49/$199/$499 verification cost ratio calculator
 - [Calculadora de Cubicaje CBM y Costo de Inspección (ES)](https://sourciavera.com/es/herramientas/calculadora-cubicaje-contenedor-costo-inspeccion): herramienta gratuita sin registro para estimar contenedores y porcentaje de verificación en China
 - [Free 3-Min China Supplier Risk Scorecard (EN)](https://sourciavera.com/tools/china-supplier-risk-scorecard): interactive 10-red-flag supplier screening tool (0-100 risk score) before wiring a 30% deposit
-- [Test de Riesgo de Proveedor en China (ES)](https://sourciavera.com/es/herramientas/test-riesgo-proveedor-chino): autodiagnóstico gratuito de 10 banderas rojas en 3 minutos antes de pagar anticipo en China
+- [Test de Riesgo de Proveedor en China (ES)](https://sourciavera.com/es/herramientas/evaluacion-riesgo-proveedor-chino): autodiagnóstico gratuito de 10 banderas rojas en 3 minutos antes de pagar anticipo en China
 - [Qué Podemos y Qué No Podemos Verificar (ES)](https://sourciavera.com/es/que-podemos-verificar): alcance real de las 4 tarifas, 5 etiquetas de evidencia, protocolo ante negativa y límites objetivos
 - [Import Glossary](https://sourciavera.com/import-glossary): customs and import terms with official sources
 - [China Supplier Verification Checklist](https://sourciavera.com/blog/china-supplier-verification-checklist): what to check before paying a supplier
