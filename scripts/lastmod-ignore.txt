@@ -123,3 +123,4 @@ b47fbab1  # 2026-12-26 home #remote-check broken div alignment fix & Formspree h
 2656f241  # 2026-12-26 blog related-cards grid class fix (4 pages) & missing sidebar/related-cards/links (6 pages), no fact/date changes
 72cf8fdf  # 2026-12-26 replace placeholder covers and add tailored documentary hero images for 3 EN/ES smart-hardware guides (no fact/date changes)
 bac0436f  # 2026-12-26 add standard left-side social share rail to 6 EN/ES smart-hardware guides (no fact/date changes)
+a16d7058  # 2026-12-26 3-pass audit: restore full body/header/footer/side-card/side-wa chrome on 6 EN/ES smart-hardware guides (no fact/date changes)
