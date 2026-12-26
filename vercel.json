@@ -294,6 +294,16 @@
       "source": "/blog/es/pedido-minimo-aliexpress",
       "destination": "/es/lotes-pequenos",
       "permanent": true
+    },
+    {
+      "source": "/categories/squishy-toys",
+      "destination": "/categories",
+      "permanent": true
+    },
+    {
+      "source": "/es/categorias/squishies",
+      "destination": "/es/categorias",
+      "permanent": true
     }
   ],
   "headers": [

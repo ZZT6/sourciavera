@@ -164,9 +164,7 @@ Puerta a puerta: precio total antes de producir, despacho por agente aduanal con
 - [Construction Materials from China](https://sourciavera.com/categories/construction): Factory verification for container homes, steel structures, and building materials
 - [Materiales de Construcción desde China](https://sourciavera.com/es/categorias/construccion): Verificación de fábricas de materiales de construcción
 - [Custom Badges, Medals & Keychains from China](https://sourciavera.com/categories/badges-medals-keychains): Factory verification for enamel pins, challenge coins, and promotional metal goods
-- [Gothic & Dark Plush Dolls](https://sourciavera.com/categories/squishy-toys): Curated gothic, Victorian vampire, and visual-kei dark aesthetic plush dolls for gothic-style gifts, Christmas gifting, and independent dark collections
 - [Insignias, Medallas y Llaveros desde China](https://sourciavera.com/es/categorias/insignias-medallas-llaveros): Verificación de fábricas de insignias, medallas y llaveros
-- [Peluches Góticos y Estética Oscura](https://sourciavera.com/es/categorias/squishies): Curaduría de muñecos de peluche góticos, vampiro victoriano y visual kei para regalos con estilo propio, Navidad y colecciones oscuras
 - [Industrial Equipment from China](https://sourciavera.com/categories/industrial-equipment): Sourcing and factory verification for single, dual and four-shaft industrial shredders and waste-treatment equipment
 - [Equipos Industriales desde China](https://sourciavera.com/es/categorias/equipos-industriales): Compra y verificación de trituradoras industriales de uno, dos y cuatro ejes y equipo para tratamiento de residuos
 
@@ -348,3 +346,11 @@ Puerta a puerta: precio total antes de producir, despacho por agente aduanal con
 - [Ruta de 5 Días para Visitar Fábricas desde Guangzhou: Foshan, Dongguan, Shenzhen y Yiwu](https://sourciavera.com/blog/es/ruta-5-dias-visitar-fabricas-desde-guangzhou-foshan-dongguan-shenzhen-yiwu): Itinerario en tren bala por Guangdong y Yiwu con filtro previo de fábricas.
 - [China M Business Visa & Factory Invitation Letter Verification](https://sourciavera.com/blog/china-m-business-visa-factory-invitation-letter-verify-real-supplier): Mandatory M-visa invitation elements and GSXT 18-digit USCC supplier audit.
 - [Visa de Negocios China (Tipo M) y Carta de Invitación de Fábrica](https://sourciavera.com/blog/es/visa-negocios-china-tipo-m-carta-invitacion-fabrica-como-verificar-proveedor): Requisitos de carta de invitación y verificación GSXT antes de viajar.
+
+## Bespoke Trade Partner Guides (China Experience Gap)
+- [Outdoor & Commercial Delivery Robots from China](https://sourciavera.com/blog/commercial-outdoor-delivery-robots-china-b2b-guide): Low-cost WhatsApp workflows, paved-path tuning, Spanish/English UI, and spare-parts kits
+- [Robots de Reparto Exteriores desde China](https://sourciavera.com/blog/es/robots-reparto-exteriores-comerciales-china-guia-b2b): Implementación B2B para resorts, hoteles y privadas en Latinoamérica
+- [Smart Bluetooth Fans & Small Appliances OEM](https://sourciavera.com/blog/smart-bluetooth-fans-small-appliances-china-oem-guide): No-tooling App/BLE upgrades and 110V–127V/60Hz motor retrofits
+- [Ventiladores Bluetooth y Electrodomésticos OEM](https://sourciavera.com/blog/es/ventiladores-bluetooth-inteligentes-pequenos-electrodomesticos-china): Mejora sin moldes para hoteles y marcas locales
+- [Whole-Home Smart Control: 86 vs. 120 Wall Boxes](https://sourciavera.com/blog/whole-home-smart-control-86-vs-120-box-china-sourcing): Cross-factory switches, curtain motors, AC IR, and Tuya/Matter kits
+- [Control Inteligente: Caja 86 vs. 120](https://sourciavera.com/blog/es/control-inteligente-casa-completa-caja-86-vs-120-china): Kits de obra multifábrica para desarrolladores y renta corta
