@@ -111,3 +111,4 @@ e862d989e622b3755ceab18daa6801f9f4dc341a  # 2026-12-22 identity normalization: M
 4981dadf  # 2026-12-23 delete 44 unreferenced old AI hero WebPs and 36 0-ref JPG companions
 f17686f2  # 2026-12-23 remove 39 residual ill-tag badges on replaced real photos & card-img diagram CSS
 483b26b6  # 2026-12-23 restore original 16/10 card frame with cover + center crop (no fact/date changes)
+dbdf894e0ceda8d091ad652002929c8078721c5e  # link-only: sibling cross-links to Dec 26 China business trip guides
