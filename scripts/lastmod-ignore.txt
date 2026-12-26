@@ -127,3 +127,4 @@ a16d7058  # 2026-12-26 3-pass audit: restore full body/header/footer/side-card/s
 660e87e6  # 2026-12-26 fix dark CTA box text contrast override after sv2 body class update (no fact/date changes)
 8b1c73fb  # 2026-12-26 restore missing .sv-bar navigation menu & close #sv-header div across 14 EN/ES blog pages (no fact/date changes)
 77e568ff  # 2026-12-26 replace 4 duplicate blog hero/card covers with unique documentary photos across 58 pages (no fact/date changes)
+9445aa21  # 2026-12-26 eliminate all 18 duplicate cover images on /blog and /blog/es (5 new documentary WebP + 13 unused local real photos, no fact/date changes)
