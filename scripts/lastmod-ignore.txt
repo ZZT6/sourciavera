@@ -121,3 +121,4 @@ f0c1dc5f3523ac31b7ff2baa81eac30e5a7a82bb  # copy-polish: unify warm partner tone
 b47fbab1  # 2026-12-26 home #remote-check broken div alignment fix & Formspree honeypot/replyto hardening (no content change)
 406301b901f2b4b1ec2d2c67d5554517a388dba1  # merge commit fix/form-and-layout-margins (no content change)
 2656f241  # 2026-12-26 blog related-cards grid class fix (4 pages) & missing sidebar/related-cards/links (6 pages), no fact/date changes
+72cf8fdf  # 2026-12-26 replace placeholder covers and add tailored documentary hero images for 3 EN/ES smart-hardware guides (no fact/date changes)
