@@ -115,3 +115,4 @@ dbdf894e0ceda8d091ad652002929c8078721c5e  # link-only: sibling cross-links to De
 a3fe5cd24ae0dfa734ef88565700831cbcdee298  # link-only: Pair 1&2 -> Pair 3&4 China business trip cross-links
 ac82f165  # 2026-12-26 contextual internal links to /china-sourcing-agent & 301 factory-vs-trader page (no fact/date changes)
 f0c1dc5f3523ac31b7ff2baa81eac30e5a7a82bb  # copy-polish: unify warm partner tone across blog fine-print & tools
+798805db  # 2026-12-26 replace hero image with China provincial industrial clusters map (no fact/date changes)
