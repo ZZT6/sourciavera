@@ -117,3 +117,4 @@ ac82f165  # 2026-12-26 contextual internal links to /china-sourcing-agent & 301 
 f0c1dc5f3523ac31b7ff2baa81eac30e5a7a82bb  # copy-polish: unify warm partner tone across blog fine-print & tools
 798805db  # 2026-12-26 replace hero image with China provincial industrial clusters map (no fact/date changes)
 5a1f17e1  # 2026-12-26 replace ES travel guide hero with Google Maps flight-route map (no fact/date changes)
+247a48bce016e0ce870bbdf8cb7810a8e59997a6  # nav-only: remove offlined squishy-toys/squishies dropdown link, no content change (2026-12-26)
