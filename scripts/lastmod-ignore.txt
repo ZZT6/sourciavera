@@ -113,3 +113,4 @@ f17686f2  # 2026-12-23 remove 39 residual ill-tag badges on replaced real photos
 483b26b6  # 2026-12-23 restore original 16/10 card frame with cover + center crop (no fact/date changes)
 dbdf894e0ceda8d091ad652002929c8078721c5e  # link-only: sibling cross-links to Dec 26 China business trip guides
 a3fe5cd24ae0dfa734ef88565700831cbcdee298  # link-only: Pair 1&2 -> Pair 3&4 China business trip cross-links
+ac82f165  # 2026-12-26 contextual internal links to /china-sourcing-agent & 301 factory-vs-trader page (no fact/date changes)
