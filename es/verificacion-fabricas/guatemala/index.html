@@ -123,7 +123,7 @@
   "inLanguage": "es",
   "url": "https://sourciavera.com/es/verificacion-fabricas/guatemala",
   "datePublished": "2026-08-28",
-  "dateModified": "2026-12-16"
+  "dateModified": "2026-12-26"
 }
 </script>
 <style>
@@ -272,6 +272,29 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
 
 <style id="rem-scale">html{font-size:clamp(100%,1.25vw,150%)}input[type=checkbox],input[type=radio]{width:.8125rem;height:.8125rem}img.article-img{width:100%}</style>
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/roboto-slab-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/css/site.css?v=20261030"><script src="/js/sv-ui.js" defer></script>
+<style>
+  .sv-ctry-pills{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.25rem}
+  .sv-ctry-pill{display:inline-flex;align-items:center;font-size:.82rem;font-weight:600;color:#ffffff;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.24);border-radius:8px;padding:.32rem .62rem}
+  .sv-ctry-wa{display:inline-flex;align-items:center;justify-content:center;gap:.48rem;background:#25D366;color:#1a2332;font-weight:800;font-size:.94rem;padding:.85rem 1.35rem;border-radius:8px;text-decoration:none;border:0;line-height:1.2;box-shadow:0 4px 14px rgba(37,211,102,.28)}
+  .sv-ctry-wa:hover{filter:brightness(.95);color:#1a2332}
+  .sv-ctry-wa svg{width:17px;height:17px;fill:#1a2332;flex-shrink:0}
+  .sv-ctry-sublink{margin:1rem 0 0;font-size:.84rem;color:rgba(255,255,255,.82)}
+  .sv-ctry-sublink a{color:#ffffff;text-decoration:underline;font-weight:600}
+  .sv-ctry-sticky{display:none}
+  @media (max-width:900px){
+    body{padding-bottom:76px}
+    .hero-btns{flex-direction:column;align-items:stretch}
+    .sv-ctry-wa,.hero-btns .btn-main,.hero-btns .btn-outline{width:100%;text-align:center}
+    .sv-ctry-sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:990;background:#1a2332;border-top:2px solid #00796B;padding:.55rem .8rem;align-items:center;justify-content:space-between;gap:.55rem;box-shadow:0 -4px 18px rgba(18,25,38,.28)}
+    .sv-ctry-sticky-info{min-width:0;color:#ffffff;line-height:1.2}
+    .sv-ctry-sticky-info strong{display:block;font-size:.88rem;color:#ffffff}
+    .sv-ctry-sticky-info span{display:block;font-size:.71rem;color:rgba(255,255,255,.8);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .sv-ctry-sticky-btns{display:flex;gap:.45rem;flex-shrink:0}
+    .sv-ctry-sticky .m-wa{display:inline-flex;align-items:center;gap:.32rem;background:#25D366;color:#1a2332;font-weight:800;font-size:.83rem;padding:.58rem .82rem;border-radius:8px;text-decoration:none;white-space:nowrap}
+    .sv-ctry-sticky .m-wa svg{width:15px;height:15px;fill:#1a2332}
+    .sv-ctry-sticky .m-go{display:inline-flex;align-items:center;background:#C93A1F;color:#ffffff;font-weight:700;font-size:.8rem;padding:.58rem .72rem;border-radius:8px;text-decoration:none;white-space:nowrap}
+  }
+</style>
 </head>
 <body>
 
@@ -287,11 +310,19 @@ span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
   <div class="hero-inner">
     <div class="hero-tag">🇬🇹 Servicio de Verificación — Compradores Guatemaltecos · Guangzhou, China</div>
     <h1>Importe desde China a Guatemala <span>sin sorpresas desagradables.</span></h1>
-    <p>China es una de las principales fuentes de importación para Guatemala — y cada año, una parte de ese dinero se pierde en proveedores falsos, calidad inconsistente o intermediarios disfrazados de fábricas. <strong>Nosotros vamos por usted, en persona, antes de que pague un solo quetzal.</strong></p>
-    <div class="hero-btns">
-      <button class="btn-main" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Verificar mi proveedor</button>
-      <button class="btn-outline" onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'})">Ver servicios y precios</button>
+    <p>China es una de las principales fuentes de importación para Guatemala — y cada año, una parte de ese dinero se pierde en proveedores falsos, calidad inconsistente o intermediarios disfrazados de fábricas. <strong>SourciaVera es su socio independiente de compras y verificación en China: validamos desde $49 USD en 48 h o visitamos la planta en persona ($499/persona-día) antes de que pague un solo quetzal.</strong></p>
+    <div class="sv-ctry-pills">
+      <span class="sv-ctry-pill">$49 USD Revisión Remota (48 h)</span>
+      <span class="sv-ctry-pill">100 % acreditable a $499/persona-día</span>
+      <span class="sv-ctry-pill">Video sin editar desde Guangzhou</span>
+      <span class="sv-ctry-pill">0 % comisión de fábrica</span>
     </div>
+    <div class="hero-btns">
+      <a class="sv-ctry-wa" href="https://wa.me/8613688057230?text=Hola%20SourciaVera%2C%20importo%20desde%20China%20a%20Guatemala%20y%20quiero%20cotizar%20Revisi%C3%B3n%20Remota%20%28%2449%29%20o%20Verificaci%C3%B3n%20en%20Sitio%20%28%24499%29." target="_blank" rel="noopener" data-wa-location="gt-hero"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> Hablar por WhatsApp ($49 / $499)</a>
+      <button class="btn-main" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Verificar mi proveedor</button>
+      <button class="btn-outline" onclick="document.getElementById('servicios').scrollIntoView({behavior:'smooth'})">Ver precios</button>
+    </div>
+    <p class="sv-ctry-sublink">¿Quiere ver cómo entregamos el reporte? <a href="/es/informe-de-ejemplo">Ver informe de ejemplo (10 secciones)</a> &middot; <a href="/blog/es/caso-casas-expandibles-guatemala">Leer caso real de Guatemala &rarr;</a></p>
   </div>
 </section>
 
@@ -597,5 +628,13 @@ CookieConsent.run({
 });
 </script>
 <script>document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('nav').classList.remove('nav-open');});});</script>
+<div class="sv-ctry-sticky" role="region" aria-label="Acción rápida móvil">
+  <div class="sv-ctry-sticky-info"><strong>$49 remoto · $499 en sitio</strong><span>Guatemala · 100 % acreditable</span></div>
+  <div class="sv-ctry-sticky-btns">
+    <a class="m-wa" href="https://wa.me/8613688057230?text=Hola%20SourciaVera%2C%20importo%20a%20Guatemala%20y%20quiero%20verificar%20mi%20proveedor%20en%20China%20%28%2449%20remoto%20o%20%24499%20en%20sitio%29." target="_blank" rel="noopener" data-wa-location="gt-sticky"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> WhatsApp</a>
+    <a class="m-go" href="#contacto">Solicitar</a>
+  </div>
+</div>
+
 </body>
 </html>
