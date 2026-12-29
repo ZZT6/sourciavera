@@ -251,11 +251,11 @@ function buildSpanishPage(pages) {
   );
   const secCountries = sortByOrder(
     esPages.filter((p) => p.url.startsWith('/es/verificacion-fabricas/')),
-    ['/es/verificacion-fabricas/mexico', '/es/verificacion-fabricas/colombia', '/es/verificacion-fabricas/chile', '/es/verificacion-fabricas/panama']
+    ['/es/verificacion-fabricas/mexico', '/es/verificacion-fabricas/espana', '/es/verificacion-fabricas/colombia', '/es/verificacion-fabricas/chile', '/es/verificacion-fabricas/panama']
   );
   const secCategories = sortByOrder(
     esPages.filter((p) => p.url === '/es/categorias' || p.url.startsWith('/es/categorias/')),
-    ['/es/categorias', '/es/categorias/autopartes', '/es/categorias/maquinaria-industrial']
+    ['/es/categorias', '/es/categorias/autopartes', '/es/categorias/equipos-industriales']
   );
   const secTools = sortByOrder(
     esPages.filter((p) => toolTrustUrls.has(p.url) || p.url.startsWith('/es/herramientas/') || p.url.startsWith('/es/datos/')),

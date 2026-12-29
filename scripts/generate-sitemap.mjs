@@ -52,7 +52,7 @@ const RULES = [
   [/^\/verification-services$/, 'monthly', '0.9'],
   [/^\/verification-services\/mexico$/, 'monthly', '0.8'],
   [/^\/verification-services\/[^/]+$/, 'monthly', '0.6'],
-  [/^\/es\/verificacion-fabricas(\/mexico)?$/, 'monthly', '0.9'],
+  [/^\/es\/verificacion-fabricas(\/(mexico|espana))?$/, 'monthly', '0.9'],
   [/^\/es\/verificacion-fabricas\/[^/]+$/, 'monthly', '0.6'],
   [/^\/(es\/)?categor(ies|ias)(\/.*)?$/, 'monthly', '0.7'],
   [/^\/(es\/)?(privacy|terms)$/, 'yearly', '0.3'],
