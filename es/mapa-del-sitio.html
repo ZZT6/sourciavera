@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<meta charset="UTF-8">
+<!-- Google tag (gtag.js): production hostname only, so previews, localhost and file:// are not counted -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  // Internal traffic flag: open any page with ?sv_internal=1 to mark this browser, ?sv_internal=0 to clear it (GA4 then gets traffic_type=internal).
+  var svInternal = false;
+  try {
+    var svQ = /[?&]sv_internal=([01])(?:&|#|$)/.exec(location.search);
+    if (svQ) { if (svQ[1] === '1') localStorage.setItem('sv_internal', '1'); else localStorage.removeItem('sv_internal'); svInternal = svQ[1] === '1'; }
+    else svInternal = localStorage.getItem('sv_internal') === '1';
+  } catch (e) { if (svQ && svQ[1] === '1') svInternal = true; }
+  if (location.hostname === 'sourciavera.com' || location.hostname === 'www.sourciavera.com') {
+    // Consent Mode by region (owner rule 2026-10-16, memory §137): EEA + UK + Switzerland start with analytics denied until Accept;
+    // every other region starts granted (banner still shown, Reject All stops collection at once). Ads stay denied everywhere.
+    var svEU = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH','BR'], svAd = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' }, svChoice = null;
+    try { var svM = document.cookie.match(/(?:^|; )cc_cookie=([^;]*)/); if (svM) svChoice = (JSON.parse(decodeURIComponent(svM[1])).categories || []).indexOf('analytics') > -1; } catch (e) {}
+    if (svChoice === null) {
+      gtag('consent', 'default', Object.assign({ analytics_storage: 'denied', region: svEU, wait_for_update: 500 }, svAd));
+      gtag('consent', 'default', Object.assign({ analytics_storage: 'granted' }, svAd));
+    } else {
+      gtag('consent', 'default', Object.assign({ analytics_storage: svChoice ? 'granted' : 'denied', wait_for_update: 500 }, svAd));
+      if (!svChoice) window['ga-disable-G-TV9FH98VZK'] = true;
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-TV9FH98VZK', svInternal ? { traffic_type: 'internal' } : {});
+    document.head.appendChild(Object.assign(document.createElement('script'), { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=G-TV9FH98VZK' }));
+  }
+</script>
+<script src="/js/sv-site.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa del Sitio HTML en Español | SourciaVera</title>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="description" content="Índice completo de 168 páginas en español de SourciaVera: verificación de fábricas en China, compras para Latinoamérica y España, herramientas y guías.">
+<link rel="canonical" href="https://sourciavera.com/es/mapa-del-sitio">
+<link rel="alternate" hreflang="en" href="https://sourciavera.com/site-map">
+<link rel="alternate" hreflang="es" href="https://sourciavera.com/es/mapa-del-sitio">
+<link rel="alternate" hreflang="x-default" href="https://sourciavera.com/site-map">
+<link rel="alternate" type="application/rss+xml" title="SourciaVera Blog (Español)" href="https://sourciavera.com/es/rss.xml">
+<meta property="og:title" content="Mapa del Sitio HTML en Español | SourciaVera">
+<meta property="og:site_name" content="SourciaVera">
+<meta property="og:description" content="Índice completo de 168 páginas en español de SourciaVera: verificación de fábricas en China, compras para Latinoamérica y España, herramientas y guías.">
+<meta property="og:url" content="https://sourciavera.com/es/mapa-del-sitio">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://sourciavera.com/og-image-es.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mapa del Sitio HTML en Español | SourciaVera">
+<meta name="twitter:description" content="Índice completo de 168 páginas en español de SourciaVera: verificación de fábricas en China, compras para Latinoamérica y España, herramientas y guías.">
+<meta name="twitter:image" content="https://sourciavera.com/og-image-es.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.css"></noscript>
+<link rel="stylesheet" href="/assets/css/site.css?v=20261030">
+<style>
+.sm-hero{background:var(--navy,#0D2240);color:#fff;padding:3rem 0 2.5rem;border-bottom:3px solid var(--coral,#C93A1F)}
+.sm-wrap{max-width:80rem;margin:0 auto;padding:0 1.5rem}
+.sm-tag{display:inline-block;background:var(--coral,#C93A1F);color:#fff;font-size:0.75rem;letter-spacing:0.12em;text-transform:uppercase;padding:0.28rem 0.75rem;font-weight:600;margin-bottom:0.9rem}
+.sm-hero h1{font-size:clamp(1.75rem,3.6vw,2.5rem);font-weight:700;line-height:1.18;margin:0 0 0.75rem;color:#fff}
+.sm-hero p{color:rgba(255,255,255,0.82);font-size:0.98rem;max-width:46rem;margin:0 0 1.4rem;line-height:1.65}
+.sm-pills{display:flex;flex-wrap:wrap;gap:0.55rem}
+.sm-pills a{display:inline-flex;align-items:center;gap:0.35rem;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.22);color:#fff;text-decoration:none;font-size:0.84rem;padding:0.42rem 0.85rem;border-radius:3px;transition:background 0.15s,border-color 0.15s}
+.sm-pills a:hover{background:var(--coral,#C93A1F);border-color:var(--coral,#C93A1F);color:#fff}
+.sm-pills a.sm-pill-alt{border-color:rgba(245,200,66,0.55);color:#F5C842}
+.sm-pills a.sm-pill-alt:hover{background:#F5C842;color:#0D2240;border-color:#F5C842}
+.sm-main{padding:2.75rem 0 3.5rem;background:var(--white,#FFFDF8)}
+.sm-sec{margin-bottom:2.75rem;scroll-margin-top:5.5rem}
+.sm-sec:last-child{margin-bottom:0}
+.sm-sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;padding-bottom:0.75rem;margin-bottom:1.15rem;border-bottom:2px solid var(--border,#E8E0D5)}
+.sm-sec-head h2{font-size:1.35rem;font-weight:700;color:var(--navy,#0D2240);margin:0;line-height:1.25}
+.sm-sec-sub{margin:0.3rem 0 0;font-size:0.88rem;color:var(--muted,#5A5A5A);line-height:1.5}
+.sm-count{flex-shrink:0;background:var(--light,#FFF8F0);border:1px solid var(--border,#E8E0D5);color:var(--navy,#0D2240);font-size:0.8rem;font-weight:700;padding:0.2rem 0.65rem;border-radius:999px}
+.sm-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0.65rem 1.25rem}
+.sm-grid li{min-width:0}
+.sm-grid a{display:flex;justify-content:space-between;align-items:baseline;gap:0.75rem;padding:0.62rem 0.85rem;background:#fff;border:1px solid var(--border,#E8E0D5);border-left:3px solid var(--teal,#00796B);border-radius:3px;color:var(--navy,#0D2240);text-decoration:none;font-size:0.92rem;line-height:1.45;transition:border-color 0.15s,background 0.15s}
+.sm-grid a:hover{border-left-color:var(--coral,#C93A1F);background:var(--light,#FFF8F0);color:var(--coral,#C93A1F)}
+.sm-link-title{min-width:0;overflow-wrap:anywhere}
+.sm-date{flex-shrink:0;font-size:0.76rem;color:var(--muted,#5A5A5A);font-variant-numeric:tabular-nums}
+.sm-note{margin-top:2.5rem;padding:1.25rem 1.5rem;background:var(--light,#FFF8F0);border:1px solid var(--border,#E8E0D5);border-left:4px solid var(--coral,#C93A1F);border-radius:3px;font-size:0.9rem;color:var(--navy,#0D2240);line-height:1.65}
+.sm-note a{color:var(--coral,#C93A1F);font-weight:600;text-decoration:underline}
+@media(max-width:768px){
+  .sm-hero{padding:2.2rem 0 2rem}
+  .sm-grid{grid-template-columns:1fr}
+  .sm-sec-head{align-items:flex-start}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://sourciavera.com/es/mapa-del-sitio#webpage",
+      "url": "https://sourciavera.com/es/mapa-del-sitio",
+      "name": "Mapa del Sitio HTML en Español | SourciaVera",
+      "description": "Índice completo de 168 páginas en español de SourciaVera: verificación de fábricas en China, compras para Latinoamérica y España, herramientas y guías.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://sourciavera.com/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://sourciavera.com/es"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mapa del sitio",
+          "item": "https://sourciavera.com/es/mapa-del-sitio"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="sv-header" role="banner" id="sv-header"><div class="sv-top"><div class="sv-wrap sv-top-in"><a class="sv-logo" href="/es">Sourcia<span>Vera</span></a><div class="sv-top-r"><div class="sv-lang"><a href="/site-map" hreflang="en" lang="en">EN</a><a class="active" aria-current="true" lang="es">ES</a></div><a class="sv-wa-sm" href="https://wa.me/8613688057230?text=Hola%2C%20quiero%20verificar%20un%20proveedor%20en%20China%20antes%20de%20pagar." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class="sv-brand"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg><span>WhatsApp</span></a><button type="button" class="sv-burger" aria-expanded="false" aria-controls="sv-menu" aria-label="Menú"><svg class="sv-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></div></div><div class="sv-bar" role="navigation" aria-label="Principal"><div class="sv-wrap"><ul class="sv-menu" id="sv-menu"><li><a href="/es">Inicio</a></li><li class="has-dd"><a href="/es/categorias">Categorías</a><ul class="sv-dd"><li><a href="/es/categorias">Todas las categorías</a></li><li><a href="/es/categorias/construccion">Construcción y casas contenedor</a></li><li><a href="/es/categorias/equipos-industriales">Equipos industriales</a></li><li><a href="/es/categorias/empaques-bebidas">Empaques para bebidas</a></li><li><a href="/es/categorias/insignias-medallas-llaveros">Insignias, medallas y llaveros</a></li></ul></li><li class="has-dd"><a href="/es/verificacion-fabricas">Servicios</a><ul class="sv-dd"><li><a href="/es/proceso-de-compra-china">Proceso de compra en China</a></li><li><a href="/es/verificacion-fabricas">Verificación de fábricas</a></li><li><a href="/es/verificacion-fabrica-videollamada-en-vivo">Verificación por videollamada</a></li><li><a href="/es/agente-de-compras-china">Agente de compras</a></li><li><a href="/es/supervision-fabricas-china">Supervisión de fábricas</a></li><li><a href="/es/lotes-pequenos">Lotes pequeños</a></li></ul></li><li class="has-dd"><a href="/es/como-elegir">Recursos</a><ul class="sv-dd"><li><a href="/es/normas-de-inspeccion">Normas de inspección</a></li><li><a href="/es/informe-de-ejemplo">Informe de ejemplo</a></li><li><a href="/es/imparcialidad">Imparcialidad</a></li><li><a href="/es/como-elegir">Cómo elegir un proveedor</a></li><li><a href="/es/casos-de-exito">Casos de éxito</a></li><li><a href="/es/modelos-de-colaboracion">Modelos de colaboración</a></li></ul></li><li><a href="/blog/es">Blog</a></li><li><a href="/es/about">Nosotros</a></li><li><a href="/es#faq">FAQ</a></li><li><a href="/es/contacto">Contacto</a></li></ul></div></div></div>
+<header class="sm-hero">
+  <div class="sm-wrap">
+    <span class="sm-tag">Directorio Completo · Español</span>
+    <h1>Mapa del Sitio de SourciaVera</h1>
+    <p>Acceso directo a las 168 páginas indexables en español para compradores e importadores de México, Latinoamérica y España: servicios de verificación de fábricas en China, categorías industriales, herramientas gratuitas y guías prácticas.</p>
+    <nav class="sm-pills" aria-label="Secciones del mapa del sitio">
+      <a href="#servicios">Servicios (11)</a>
+      <a href="#paises">Por país (5)</a>
+      <a href="#categorias">Categorías (17)</a>
+      <a href="#herramientas">Herramientas y casos (14)</a>
+      <a href="#guias-prevencion">Guías anti-estafa (11)</a>
+      <a href="#blog-es">Blog en español (110)</a>
+      <a href="#english-hub" class="sm-pill-alt">English Sitemap</a>
+    </nav>
+  </div>
+</header>
+<main class="sm-main">
+  <div class="sm-wrap">
+    <section class="sm-sec" id="servicios">
+  <div class="sm-sec-head">
+    <div>
+      <h2>Servicios de Verificación y Compras en China</h2>
+      <p class="sm-sec-sub">Páginas principales de verificación remota ($49), auditoría en planta ($499/día-persona), muestras y abastecimiento en Guangzhou.</p>
+    </div>
+    <span class="sm-count">11</span>
+  </div>
+  <ul class="sm-grid">
+<li><a href="/es"><span class="sm-link-title">Socio Comercial en China para LatAm y España</span></a></li>
+<li><a href="/es/verificacion-fabricas"><span class="sm-link-title">Verificación de Fábricas en China por País</span></a></li>
+<li><a href="/es/verificacion-fabrica-videollamada-en-vivo"><span class="sm-link-title">Verificación de Fábrica por Videollamada</span></a></li>
+<li><a href="/es/agente-de-compras-china"><span class="sm-link-title">Agente de Compras en China para México</span></a></li>
+<li><a href="/es/supervision-fabricas-china"><span class="sm-link-title">Supervisión de Producción en China en Vivo</span></a></li>
+<li><a href="/es/proceso-de-compra-china"><span class="sm-link-title">Proceso de Compra en China, de la Fábrica a su Puerta</span></a></li>
+<li><a href="/es/lotes-pequenos"><span class="sm-link-title">Fabricación en Lotes Pequeños desde China</span></a></li>
+<li><a href="/es/modelos-de-colaboracion"><span class="sm-link-title">Modelos de Colaboración y Control de Saldo</span></a></li>
+<li><a href="/es/por-que-sourciavera"><span class="sm-link-title">Por Qué SourciaVera: Verificación de Fábricas en China</span></a></li>
+<li><a href="/es/como-elegir"><span class="sm-link-title">Cómo Elegir Proveedor de Verificación de Fábricas en China</span></a></li>
+<li><a href="/es/aliados"><span class="sm-link-title">Programa de Aliados: Agentes Aduanales y Forwarders</span></a></li>
+  </ul>
+</section>
+    <section class="sm-sec" id="paises">
+  <div class="sm-sec-head">
+    <div>
+      <h2>Verificación de Fábricas por País</h2>
+      <p class="sm-sec-sub">Guías adaptadas a requisitos locales de aduanas, etiquetado y cumplimiento para importadores en Latinoamérica.</p>
+    </div>
+    <span class="sm-count">5</span>
+  </div>
+  <ul class="sm-grid">
+<li><a href="/es/verificacion-fabricas/mexico"><span class="sm-link-title">Verificación de Fábricas en China para México</span></a></li>
+<li><a href="/es/verificacion-fabricas/colombia"><span class="sm-link-title">Verificación de Fábricas en China | Importadores de Colombia</span></a></li>
+<li><a href="/es/verificacion-fabricas/chile"><span class="sm-link-title">Verificación de Fábricas en China | Importadores de Chile</span></a></li>
+<li><a href="/es/verificacion-fabricas/panama"><span class="sm-link-title">Verificación de Fábricas en China | Importadores de Panamá</span></a></li>
+<li><a href="/es/verificacion-fabricas/guatemala"><span class="sm-link-title">Verificación de Fábricas en China para Guatemala</span></a></li>
+  </ul>
+</section>
+    <section class="sm-sec" id="categorias">
+  <div class="sm-sec-head">
+    <div>
+      <h2>Categorías de Productos y Maquinaria</h2>
+      <p class="sm-sec-sub">Inspección y control de calidad técnico por rubro: autopartes, maquinaria industrial, construcción y más.</p>
+    </div>
+    <span class="sm-count">17</span>
+  </div>
+  <ul class="sm-grid">
+<li><a href="/es/categorias"><span class="sm-link-title">Autopartes y Productos Verificados en China</span></a></li>
+<li><a href="/es/categorias/autopartes"><span class="sm-link-title">Inspección de Autopartes en China | Fábricas y Calidad</span></a></li>
+<li><a href="/es/categorias/equipos-industriales/autoclaves-hospitalarios-china"><span class="sm-link-title">Autoclaves Hospitalarios y RPBI en China</span></a></li>
+<li><a href="/es/categorias/equipos-industriales/calderas-vapor-quemadores-china"><span class="sm-link-title">Calderas de Vapor y Quemadores en China</span></a></li>
+<li><a href="/es/categorias/equipos-industriales/camiones-refrigerados-jac-china"><span class="sm-link-title">Camiones Refrigerados JAC en China: Verificación y FAT</span></a></li>
+<li><a href="/es/categorias/construccion/casas-prefabricadas-plegables-china"><span class="sm-link-title">Casas Prefabricadas Plegables de China</span></a></li>
+<li><a href="/es/categorias/construccion"><span class="sm-link-title">Construcción desde China: Verificación de Fábricas</span></a></li>
+<li><a href="/es/categorias/empaques-bebidas"><span class="sm-link-title">Empaques para Bebidas desde China</span></a></li>
+<li><a href="/es/categorias/equipos-industriales"><span class="sm-link-title">Equipos Industriales en China: Verificación y Prueba FAT</span></a></li>
+<li><a href="/es/categorias/equipos-industriales/excavadoras-china"><span class="sm-link-title">Excavadoras y Miniexcavadoras de China: Inspección FAT</span></a></li>
+<li><a href="/es/categorias/autopartes/balatas-frenos-china"><span class="sm-link-title">Fabricantes de Balatas y Frenos en China</span></a></li>
+<li><a href="/es/categorias/autopartes/faros-led-automotrices-china"><span class="sm-link-title">Fabricantes de Faros LED Automotrices en China</span></a></li>
+<li><a href="/es/categorias/autopartes/rines-de-aluminio-china"><span class="sm-link-title">Fabricantes de Rines de Aluminio en China</span></a></li>
+<li><a href="/es/categorias/equipos-industriales/incineradores-residuos-medicos-china"><span class="sm-link-title">Incineradores de Residuos Médicos en China</span></a></li>
+<li><a href="/es/categorias/insignias-medallas-llaveros"><span class="sm-link-title">Insignias, Medallas y Llaveros desde China | Verificados</span></a></li>
+<li><a href="/es/categorias/construccion/materiales-construccion-china"><span class="sm-link-title">Materiales de Construcción en China: Inspección de Carga</span></a></li>
+<li><a href="/es/categorias/equipos-industriales/trituradoras-industriales-china"><span class="sm-link-title">Trituradoras Industriales de China: Verificación y FAT</span></a></li>
+  </ul>
+</section>
+    <section class="sm-sec" id="herramientas">
+  <div class="sm-sec-head">
+    <div>
+      <h2>Herramientas Gratuitas, Informes, Datos y Confianza</h2>
+      <p class="sm-sec-sub">Calculadoras gratuitas sin registro (AQL, CBM, test de riesgo), informe de ejemplo en PDF y casos verificados.</p>
+    </div>
+    <span class="sm-count">14</span>
+  </div>
+  <ul class="sm-grid">
+<li><a href="/es/normas-de-inspeccion"><span class="sm-link-title">Inspección de Calidad en China y Calculadora AQL (ISO)</span></a></li>
+<li><a href="/es/informe-de-ejemplo"><span class="sm-link-title">Informe de Ejemplo: Verificación de Fábrica en China</span></a></li>
+<li><a href="/es/casos-de-exito"><span class="sm-link-title">Casos Reales de Verificación en China</span></a></li>
+<li><a href="/es/herramientas/evaluacion-riesgo-proveedor-chino"><span class="sm-link-title">Test de Riesgo de Proveedor Chino: 10 Banderas Rojas</span></a></li>
+<li><a href="/es/herramientas/calculadora-cubicaje-contenedor-costo-inspeccion"><span class="sm-link-title">Calculadora Cubicaje Contenedor CBM y Costo Inspección</span></a></li>
+<li><a href="/es/datos/autopartes-china-mexico-importaciones-reforma-arancelaria-2026"><span class="sm-link-title">Autopartes (SA 8708) de China a México: +0.2% feb–ago 2026</span></a></li>
+<li><a href="/es/prensa"><span class="sm-link-title">Centro de prensa de SourciaVera: datos y contacto</span></a></li>
+<li><a href="/es/enlaces"><span class="sm-link-title">Contacto Rápido y Enlaces Oficiales</span></a></li>
+<li><a href="/es/contacto"><span class="sm-link-title">Contacto: Verificación y Compras en China</span></a></li>
+<li><a href="/es/imparcialidad"><span class="sm-link-title">Declaración de Imparcialidad: Cómo Cobra SourciaVera</span></a></li>
+<li><a href="/es/glosario-importacion"><span class="sm-link-title">Glosario de Importación: Aduana en México y EE. UU.</span></a></li>
+<li><a href="/es/privacy"><span class="sm-link-title">Política de Privacidad</span></a></li>
+<li><a href="/es/about"><span class="sm-link-title">Sobre SourciaVera — Nuestro Equipo y Por Qué Existimos</span></a></li>
+<li><a href="/es/terms"><span class="sm-link-title">Términos de Servicio</span></a></li>
+  </ul>
+</section>
+    <section class="sm-sec" id="guias-prevencion">
+  <div class="sm-sec-head">
+    <div>
+      <h2>Guías Anti-Estafa y Prevención Antes de Pagar</h2>
+      <p class="sm-sec-sub">Protocolos paso a paso para comprobar proveedores en Alibaba/1688, cuentas bancarias, certificados y contratos antes de transferir anticipos.</p>
+    </div>
+    <span class="sm-count">11</span>
+  </div>
+  <ul class="sm-grid">
+<li><a href="/es/certificados-falsos-proveedores-chinos-como-comprobarlos"><span class="sm-link-title">Certificados Falsos de Proveedores Chinos: Cómo Comprobarlos</span></a></li>
+<li><a href="/es/como-saber-proveedor-china-es-fabrica-o-trading-company"><span class="sm-link-title">Cómo Saber si Proveedor China es Fábrica o Trading Company</span></a></li>
+<li><a href="/es/cuenta-bancaria-no-coincide-nombre-empresa-china"><span class="sm-link-title">Cuenta Bancaria No Coincide con la Empresa China: Qué Hacer</span></a></li>
+<li><a href="/es/gold-supplier-verified-supplier-alibaba-que-verifican"><span class="sm-link-title">Gold y Verified Supplier en Alibaba: Qué Verifican y Qué No</span></a></li>
+<li><a href="/es/inspeccion-fabrica-guangzhou-espanol-que-incluye-cuanto-cuesta"><span class="sm-link-title">Inspección de Fábrica en Guangzhou en Español: Qué Incluye</span></a></li>
+<li><a href="/es/muestra-buena-produccion-en-masa-diferente-como-evitarlo"><span class="sm-link-title">Muestra Buena, Producción en Masa Diferente: Cómo Evitarlo</span></a></li>
+<li><a href="/es/pague-anticipo-proveedor-alibaba-no-responde"><span class="sm-link-title">Pagué el Anticipo y el Proveedor de Alibaba No Responde</span></a></li>
+<li><a href="/es/proveedor-china-cambio-cuenta-bancaria-que-hacer"><span class="sm-link-title">Proveedor en China Cambió Cuenta Bancaria: Qué Hacer Hoy</span></a></li>
+<li><a href="/es/que-podemos-verificar"><span class="sm-link-title">Qué Podemos y Qué No Podemos Verificar en China</span></a></li>
+<li><a href="/es/que-revisar-antes-pagar-saldo-proveedor-chino"><span class="sm-link-title">Qué Revisar Antes de Pagar el Saldo a un Proveedor Chino</span></a></li>
+<li><a href="/es/verificar-proveedor-alibaba-antes-pagar-anticipo"><span class="sm-link-title">Verificar Proveedor de Alibaba Antes de Pagar el Anticipo</span></a></li>
+  </ul>
+</section>
+    <section class="sm-sec" id="blog-es">
+  <div class="sm-sec-head">
+    <div>
+      <h2>Blog en Español — Guías y Análisis Completos</h2>
+      <p class="sm-sec-sub">Artículos técnicos sobre inspección de calidad, Incoterms, aduanas, normas NOM/CE y gestión de fábricas en China, ordenados por fecha.</p>
+    </div>
+    <span class="sm-count">110</span>
+  </div>
+  <ul class="sm-grid sm-grid-blog">
+<li><a href="/blog/es"><span class="sm-link-title">Blog SourciaVera: Importación desde China y Verificación</span></a></li>
+<li><a href="/blog/es/agente-de-compras-verificacion-fabricas-china-republica-dominicana"><span class="sm-link-title">Agente de Compras en China para República Dominicana</span><span class="sm-date">2026-12-26</span></a></li>
+<li><a href="/blog/es/agente-de-compras-verificacion-fabricas-china-argentina"><span class="sm-link-title">Agente de Compras y Verificación en China para Argentina</span><span class="sm-date">2026-12-26</span></a></li>
+<li><a href="/blog/es/agente-de-compras-verificacion-fabricas-china-ecuador"><span class="sm-link-title">Agente de Compras y Verificación en China para Ecuador</span><span class="sm-date">2026-12-26</span></a></li>
+<li><a href="/blog/es/agente-de-compras-verificacion-fabricas-china-espana"><span class="sm-link-title">Agente de Compras y Verificación en China para España</span><span class="sm-date">2026-12-26</span></a></li>
+<li><a href="/blog/es/agente-de-compras-verificacion-fabricas-china-peru"><span class="sm-link-title">Agente de Compras y Verificación en China para Perú</span><span class="sm-date">2026-12-26</span></a></li>
+<li><a href="/blog/es/alipay-wechat-pay-esim-tren-bala-guia-empresarios-extranjeros-china"><span class="sm-link-title">Alipay, WeChat Pay, eSIM y Tren Bala en China: Guía 2026</span><span class="sm-date">2026-12-26</span></a></li>
+<li><a href="/blog/es/importar-peletizadora-alimento-ganado-roscadora-china-60hz"><span class="sm-link-title">Peletizadora y Roscadora de China 60Hz: Guía de Compra</span><span class="sm-date">2026-12-26</span></a></li>
+<li><a href="/blog/es/ruta-5-dias-visitar-fabricas-desde-guangzhou-foshan-dongguan-shenzhen-yiwu"><span class="sm-link-title">Ruta de 5 Días para Visitar Fábricas desde Guangzhou: Foshan, Dongguan, Shenzhen y Yiwu</span><span class="sm-date">2026-12-26</span></a></li>
+<li><a href="/blog/es/visa-negocios-china-tipo-m-carta-invitacion-fabrica-como-verificar-proveedor"><span class="sm-link-title">Visa de Negocios China (Tipo M) y Carta de Invitación: Cómo Verificar si Es Fábrica Real</span><span class="sm-date">2026-12-26</span></a></li>
+<li><a href="/blog/es/como-viajar-de-mexico-y-latinoamerica-a-china-para-comprar-en-fabricas"><span class="sm-link-title">Viajar de México y LatAm a China a Comprar: Rutas y Costo</span><span class="sm-date">2026-12-25</span></a></li>
+<li><a href="/blog/es/control-inteligente-casa-completa-caja-86-vs-120-china"><span class="sm-link-title">Domótica inteligente desde China: Caja 120 vs 86</span><span class="sm-date">2026-12-24</span></a></li>
+<li><a href="/blog/es/ventiladores-bluetooth-inteligentes-pequenos-electrodomesticos-china"><span class="sm-link-title">Ventiladores Inalámbricos para Terrazas de Hoteles</span><span class="sm-date">2026-12-23</span></a></li>
+<li><a href="/blog/es/robots-reparto-exteriores-comerciales-china-guia-b2b"><span class="sm-link-title">Robots de Reparto para Resorts Europa 2027</span><span class="sm-date">2026-12-22</span></a></li>
+<li><a href="/blog/es/empaques-sin-pfas-china-cumplimiento-pruebas-lista-verificacion"><span class="sm-link-title">Empaques Sin PFAS en China: Límites, Pruebas y Checklist</span><span class="sm-date">2026-12-16</span></a></li>
+<li><a href="/blog/es/bolsas-stand-up-pouch-cafe-china-costos-moq-calidad"><span class="sm-link-title">Bolsas Stand-Up Pouch y Café en China: Costos, MOQ y QC</span><span class="sm-date">2026-12-15</span></a></li>
+<li><a href="/blog/es/subcontratacion-no-autorizada-fabricas-china-senales-auditoria"><span class="sm-link-title">Subcontratación No Autorizada en China: 7 Señales en Planta</span><span class="sm-date">2026-12-14</span></a></li>
+<li><a href="/blog/es/cuartos-frios-compresores-refrigeracion-60hz-china-inspeccion-fat"><span class="sm-link-title">Cuartos Fríos y Compresores 60 Hz de China: FAT y Calidad</span><span class="sm-date">2026-12-12</span></a></li>
+<li><a href="/blog/es/verificar-fabrica-china-por-videollamada-que-pedir-60-minutos"><span class="sm-link-title">Verificar Fábrica en China por Videollamada en 60 Minutos</span><span class="sm-date">2026-12-09</span></a></li>
+<li><a href="/blog/es/agente-de-compras-china-mexico-costos-reales-que-incluye"><span class="sm-link-title">Agente de Compras en China para México: Costos y Alcance</span><span class="sm-date">2026-12-08</span></a></li>
+<li><a href="/blog/es/nom-001-nom-003-seguridad-electrica-importar-china-mexico"><span class="sm-link-title">NOM-001 y NOM-003 China a México: Qué Revisar en Fábrica</span><span class="sm-date">2026-12-07</span></a></li>
+<li><a href="/blog/es/fabricantes-trituradoras-industriales-china-verificacion-fat"><span class="sm-link-title">Fabricantes de Trituradoras Industriales en China: FAT</span><span class="sm-date">2026-12-06</span></a></li>
+<li><a href="/blog/es/nom-024-nom-050-etiquetado-comercial-importar-china-mexico"><span class="sm-link-title">NOM-024 y NOM-050 en China Antes de Embarcar a México</span><span class="sm-date">2026-12-05</span></a></li>
+<li><a href="/blog/es/que-es-certificacion-inmetro-brasil-importar-de-china"><span class="sm-link-title">Certificación INMETRO de China a Brasil: Guía B2B</span><span class="sm-date">2026-12-04</span></a></li>
+<li><a href="/blog/es/despacho-de-aduanas-mexico-china-documentos-antes-del-embarque"><span class="sm-link-title">Despacho de Aduanas México-China: Documentos Antes de Pagar</span><span class="sm-date">2026-12-04</span></a></li>
+<li><a href="/blog/es/inspeccion-materiales-construccion-china-antes-embarque"><span class="sm-link-title">Inspección de Materiales de Construcción en China: Guía</span><span class="sm-date">2026-12-03</span></a></li>
+<li><a href="/blog/es/como-verificar-fabrica-equipos-medicos-consumibles-china"><span class="sm-link-title">Cómo Verificar Fábrica de Equipos Médicos en China</span><span class="sm-date">2026-12-02</span></a></li>
+<li><a href="/blog/es/temporada-alta-exportacion-china-como-evitar-retrasos-pedidos"><span class="sm-link-title">Temporada Alta en China: Cómo Evitar Retrasos en Pedidos</span><span class="sm-date">2026-12-01</span></a></li>
+<li><a href="/blog/es/como-optimizar-tamano-cajas-maximizar-espacio-contenedor-china"><span class="sm-link-title">Optimizar Cajas y Evitar Flete de Aire en Contenedor China</span><span class="sm-date">2026-11-30</span></a></li>
+<li><a href="/blog/es/mapa-zonas-industriales-china-autopartes-maquinaria-construccion"><span class="sm-link-title">Zonas Industriales en China: Autopartes y Maquinaria</span><span class="sm-date">2026-11-29</span></a></li>
+<li><a href="/blog/es/problemas-calidad-despues-ano-nuevo-chino-como-prevenir"><span class="sm-link-title">Calidad Tras Año Nuevo Chino: Cómo Prevenir Fallas</span><span class="sm-date">2026-11-28</span></a></li>
+<li><a href="/blog/es/inspeccion-ckd-skd-autopartes-maquinaria-china"><span class="sm-link-title">Inspección CKD y SKD en China: Autopartes y Equipo</span><span class="sm-date">2026-11-27</span></a></li>
+<li><a href="/blog/es/supervision-carga-contenedor-china-evitar-humedad-colapso"><span class="sm-link-title">Supervisión de Carga de Contenedor en China: Guía</span><span class="sm-date">2026-11-26</span></a></li>
+<li><a href="/blog/es/como-preparar-checklist-inspeccion-calidad-china-paso-a-paso"><span class="sm-link-title">Checklist de Inspección en China: Cómo Prepararlo</span><span class="sm-date">2026-11-25</span></a></li>
+<li><a href="/blog/es/muestra-dorada-referencia-produccion-china-como-sellarla"><span class="sm-link-title">Muestra Dorada en China: Cómo Sellarla Antes de Producir</span><span class="sm-date">2026-11-24</span></a></li>
+<li><a href="/blog/es/quien-responde-maquinaria-defectuosa-china-evidencia-contrato"><span class="sm-link-title">¿Quién Responde por Maquinaria Defectuosa de China?</span><span class="sm-date">2026-11-23</span></a></li>
+<li><a href="/blog/es/como-comparar-cotizaciones-fabricas-chinas-matriz-decision"><span class="sm-link-title">Cómo Comparar Cotizaciones de Fábricas Chinas</span><span class="sm-date">2026-11-22</span></a></li>
+<li><a href="/blog/es/cajas-bebidas-tetra-pak-china-llenado-manual-imposible"><span class="sm-link-title">Envases Asépticos vs. Gable-Top en China: MOQ y Llenado</span><span class="sm-date">2026-11-22</span></a></li>
+<li><a href="/blog/es/hapag-lloyd-gri-1000-dolares-asia-mexico-latinoamerica-diciembre-2026"><span class="sm-link-title">Hapag-Lloyd Sube $1,000 USD por Contenedor a México</span><span class="sm-date">2026-11-21</span></a></li>
+<li><a href="/blog/es/prueba-aceptacion-fabrica-fat-maquinaria-china-guia"><span class="sm-link-title">Prueba de Aceptación en Fábrica (FAT) en China</span><span class="sm-date">2026-11-19</span></a></li>
+<li><a href="/blog/es/10-defectos-comunes-autopartes-china-antes-de-embarcar"><span class="sm-link-title">Inspección de Autopartes China: 10 Defectos Comunes</span><span class="sm-date">2026-11-18</span></a></li>
+<li><a href="/blog/es/aranceles-1463-fracciones-caida-28-importaciones-carga-aerea-china-mexico-2026"><span class="sm-link-title">1,463 Aranceles: Caen 28% Importaciones y Carga Aérea</span><span class="sm-date">2026-11-17</span></a></li>
+<li><a href="/blog/es/por-que-comision-transparente-10-por-ciento-protege-calidad-china"><span class="sm-link-title">Abastecimiento Directo y Control de Calidad en China</span><span class="sm-date">2026-11-16</span></a></li>
+<li><a href="/blog/es/puerto-chancay-dos-anos-340000-teu-ruta-directa-23-dias-que-revisar-importadores"><span class="sm-link-title">Puerto de Chancay: 340,000 TEU y Ruta de 23 Días a Asia</span><span class="sm-date">2026-11-15</span></a></li>
+<li><a href="/blog/es/deficit-comercial-mexico-china-enero-septiembre-2026-viaje-sheinbaum-shenzhen-que-revisar"><span class="sm-link-title">Déficit de México con China y Viaje a APEC: Qué Revisar</span><span class="sm-date">2026-11-13</span></a></li>
+<li><a href="/blog/es/trump-amenaza-duplicar-aranceles-mexico-caravanas-12-noviembre-2026-que-revisar-importadores"><span class="sm-link-title">Trump Amenaza Duplicar Aranceles a México: Qué Revisar</span><span class="sm-date">2026-11-12</span></a></li>
+<li><a href="/blog/es/importar-empaques-alimentos-bebidas-china-5-lineas-rojas-calidad"><span class="sm-link-title">Importar Empaques de Alimentos de China: 5 Líneas Rojas QC</span><span class="sm-date">2026-11-11</span></a></li>
+<li><a href="/blog/es/anticipo-30-alibaba-vendedor-desaparecio-incinerador-shandong-panama"><span class="sm-link-title">Trampas al Comprar Incinerador en Alibaba: Caso Panamá</span><span class="sm-date">2026-11-09</span></a></li>
+<li><a href="/blog/es/cbp-importador-de-registro-extranjero-ctpat-5-enero-2027-que-revisar-empresas-mexico"><span class="sm-link-title">CBP: Importador de Registro Extranjero y CTPAT en 2027</span><span class="sm-date">2026-11-08</span></a></li>
+<li><a href="/blog/es/operacion-trade-bridge-cbp-anam-otay-mesa-valor-origen-que-revisar-importadores"><span class="sm-link-title">Operación Trade Bridge: CBP y ANAM Revisan Valor y Origen</span><span class="sm-date">2026-11-07</span></a></li>
+<li><a href="/blog/es/hapag-lloyd-amx-servicio-semanal-china-mexico-enero-2027-que-preguntar-forwarder"><span class="sm-link-title">Hapag-Lloyd AMX: Ruta Semanal China-México en 2027</span><span class="sm-date">2026-11-06</span></a></li>
+<li><a href="/blog/es/elecciones-eeuu-tmec-ebrard-sheinbaum-xi-apec-que-cambia-para-importar-de-china"><span class="sm-link-title">Elecciones en EE. UU. y T-MEC: Qué Dijo Ebrard y Qué Sigue</span><span class="sm-date">2026-11-05</span></a></li>
+<li><a href="/blog/es/china-eu-mexico-embajadas-sheinbaum-sin-partido-apec-que-significa-para-importadores"><span class="sm-link-title">Disputa China-EE. UU. en México: Qué Significa al Importar</span><span class="sm-date">2026-11-04</span></a></li>
+<li><a href="/blog/es/autos-chinos-america-latina-argentina-mexico-brasil-rutas-distintas-byd"><span class="sm-link-title">Autos Chinos en Latinoamérica: Argentina, México y Brasil</span><span class="sm-date">2026-11-01</span></a></li>
+<li><a href="/blog/es/china-controles-exportacion-baterias-litio-grafito-suspension-10-noviembre-2026"><span class="sm-link-title">Controles de China a Baterías: Prórroga al 10 de Enero 2027</span><span class="sm-date">2026-10-30</span></a></li>
+<li><a href="/blog/es/mexico-permiso-previo-partes-ensamble-fraccion-9803-armadoras-lineamientos-snice"><span class="sm-link-title">Permiso Previo para Partes de Ensamble en México: Qué Cambia</span><span class="sm-date">2026-10-30</span></a></li>
+<li><a href="/blog/es/mexico-subvaluacion-2027-como-probar-precio-real-factura-importadores"><span class="sm-link-title">Subvaluación en México 2027: Cómo Probar su Precio Real</span><span class="sm-date">2026-10-28</span></a></li>
+<li><a href="/blog/es/producto-defectuoso-pedido-china-como-documentar-reclamo-proveedor"><span class="sm-link-title">Pedido Defectuoso de China: Pruebas y Reclamo Efectivo</span><span class="sm-date">2026-10-27</span></a></li>
+<li><a href="/blog/es/ficha-tecnica-especificacion-cotizar-proveedor-chino-que-incluir"><span class="sm-link-title">Ficha Técnica para Cotizar con un Proveedor Chino: Guía</span><span class="sm-date">2026-10-26</span></a></li>
+<li><a href="/blog/es/china-baterias-reembolso-iva-exportacion-6-por-ciento-cero-enero-2027-compradores"><span class="sm-link-title">Baterías de China: Termina el Reembolso de IVA en 2027</span><span class="sm-date">2026-10-25</span></a></li>
+<li><a href="/blog/es/mexico-revision-cuotas-antidumping-ceramica-china-que-hacer-importadores"><span class="sm-link-title">Cuotas a Cerámica China en México: Qué Hacer en la Revisión</span><span class="sm-date">2026-10-24</span></a></li>
+<li><a href="/blog/es/flete-asia-mexico-sube-5-6-septiembre-2026-como-proteger-su-pedido"><span class="sm-link-title">Flete Asia–México Sube 5.6% en Septiembre: Cómo Protegerse</span><span class="sm-date">2026-10-23</span></a></li>
+<li><a href="/blog/es/mexico-retira-proveedores-acero-asia-plantas-inexistentes-que-revisar"><span class="sm-link-title">México Retira 1,000+ Proveedores de Acero: ¿Y el Suyo?</span><span class="sm-date">2026-10-22</span></a></li>
+<li><a href="/blog/es/mexico-mve-manifestacion-valor-electronica-fechas-importadores-china"><span class="sm-link-title">MVE en México: Fechas y Qué Cuadrar con su Proveedor</span><span class="sm-date">2026-10-21</span></a></li>
+<li><a href="/blog/es/fraccion-arancelaria-codigo-hs-proveedor-chino-mexico-que-pedir"><span class="sm-link-title">Fracción Arancelaria en México: Qué Pedir al Proveedor Chino</span><span class="sm-date">2026-10-20</span></a></li>
+<li><a href="/blog/es/mexico-aduanas-certificados-de-molino-acero-firmas-sellos-importadores"><span class="sm-link-title">Certificados de Molino en Aduana de México: Qué Pedir</span><span class="sm-date">2026-10-19</span></a></li>
+<li><a href="/blog/es/seguro-de-carga-embarque-china-quien-contrata-que-cubre"><span class="sm-link-title">Seguro de Carga desde China: Quién Contrata y Qué Cubre</span><span class="sm-date">2026-10-18</span></a></li>
+<li><a href="/blog/es/mexico-reforma-ley-aduanera-embargo-mercancia-subvaluada-importadores"><span class="sm-link-title">Pueden Embargar su Mercancía Subvaluada en México: Qué Hacer</span><span class="sm-date">2026-10-17</span></a></li>
+<li><a href="/blog/es/china-reembolso-iva-exportacion-vehiculos-electricos-9-por-ciento-abril-2027"><span class="sm-link-title">Reembolso de IVA a NEV de China Baja a 9%: Qué Debe Hacer</span><span class="sm-date">2026-10-17</span></a></li>
+<li><a href="/blog/es/como-pagar-proveedor-chino-transferencia-trade-assurance-carta-de-credito"><span class="sm-link-title">Trade Assurance Alibaba: Cómo Funciona y Cómo Pagar</span><span class="sm-date">2026-10-16</span></a></li>
+<li><a href="/blog/es/mexico-arancel-cero-partes-ensamble-vehiculos-quien-aplica"><span class="sm-link-title">Arancel Cero a Partes de Ensamble en México: Quién Aplica</span><span class="sm-date">2026-10-15</span></a></li>
+<li><a href="/blog/es/fob-exw-cif-ddp-cotizacion-proveedor-chino"><span class="sm-link-title">FOB, EXW, CIF o DDP: Cómo Comparar Cotizaciones de China</span><span class="sm-date">2026-10-14</span></a></li>
+<li><a href="/blog/es/conocimiento-de-embarque-sea-waybill-proveedor-chino-antes-de-pagar-saldo"><span class="sm-link-title">Qué Es el Sea Waybill, Riesgos y Bill of Lading en China</span><span class="sm-date">2026-10-13</span></a></li>
+<li><a href="/blog/es/una-persona-en-china-decisiones-de-importacion"><span class="sm-link-title">¿Una persona en China para importar? 8 errores con datos</span><span class="sm-date">2026-10-12</span></a></li>
+<li><a href="/blog/es/caso-casas-expandibles-guatemala"><span class="sm-link-title">Casas Expandibles para Guatemala: Caso de Primera Compra</span><span class="sm-date">2026-10-11</span></a></li>
+<li><a href="/blog/es/factura-proforma-proveedor-chino-que-revisar"><span class="sm-link-title">Qué Es una PI en Compras y Proforma Invoice en China</span><span class="sm-date">2026-10-10</span></a></li>
+<li><a href="/blog/es/como-reducir-riesgo-comprar-en-china"><span class="sm-link-title">Reducir el Riesgo al Comprar en China: Revisiones por Pedido</span><span class="sm-date">2026-10-09</span></a></li>
+<li><a href="/blog/es/cuantos-proveedores-contactar-china-comparar"><span class="sm-link-title">¿A Cuántos Proveedores Contactar en China? Cómo Compararlos</span><span class="sm-date">2026-10-07</span></a></li>
+<li><a href="/blog/es/como-importar-autopartes-de-china-a-mexico"><span class="sm-link-title">Cómo Importar Autopartes de China a México (2026)</span><span class="sm-date">2026-10-02</span></a></li>
+<li><a href="/blog/es/como-encontrar-proveedores-chinos-confiables"><span class="sm-link-title">Cómo Encontrar Proveedores Chinos Confiables</span><span class="sm-date">2026-10-01</span></a></li>
+<li><a href="/blog/es/cuando-proveedor-chino-dice-no-hay-problema"><span class="sm-link-title">Proveedor Chino Dice &quot;No Hay Problema&quot;: Qué Significa</span><span class="sm-date">2026-09-30</span></a></li>
+<li><a href="/blog/es/como-encontrar-agente-de-compras-china"><span class="sm-link-title">Cómo Elegir Agente de Compras en China sin Perder Anticipo</span><span class="sm-date">2026-09-26</span></a></li>
+<li><a href="/blog/es/caso-verificacion-llanta-refaccion-byd-seagull"><span class="sm-link-title">Rin de Refacción BYD Seagull: Cómo Verificamos al Proveedor</span><span class="sm-date">2026-09-24</span></a></li>
+<li><a href="/blog/es/guia-terminologia-autopartes-mexico"><span class="sm-link-title">Refacciones en Inglés: Glosario para Importar de China</span><span class="sm-date">2026-09-22</span></a></li>
+<li><a href="/blog/es/transporte-china-comparacion-tiempos"><span class="sm-link-title">China a México: ¿FCL, LCL o Aéreo? Cómo Elegir el Transporte</span><span class="sm-date">2026-09-20</span></a></li>
+<li><a href="/blog/es/lista-verificacion-piezas-fibra-carbono-china"><span class="sm-link-title">Fibra de Carbono para Auto: 8 Revisiones Antes de Pedir</span><span class="sm-date">2026-09-18</span></a></li>
+<li><a href="/blog/es/oem-vs-odm-autopartes-marca-propia-china"><span class="sm-link-title">OEM vs ODM Autopartes: Lance su Marca Propia desde China</span><span class="sm-date">2026-09-15</span></a></li>
+<li><a href="/blog/es/como-reciben-fabricas-chinas-a-compradores"><span class="sm-link-title">Visita a Fábrica en China: Cómo Saber si es Comercializadora</span><span class="sm-date">2026-09-13</span></a></li>
+<li><a href="/blog/es/antes-fabricar-hardware-en-china"><span class="sm-link-title">Fabricar Hardware en China: Revise Primero si Ya Existe</span><span class="sm-date">2026-09-09</span></a></li>
+<li><a href="/blog/es/se-puede-comprar-en-alibaba-desde-estados-unidos"><span class="sm-link-title">Cómo Comprar en Alibaba desde EE. UU. y Puerto Rico</span><span class="sm-date">2026-09-06</span></a></li>
+<li><a href="/blog/es/como-comprar-al-por-mayor-de-una-fabrica"><span class="sm-link-title">Cómo Comprar al Por Mayor (Mayoreo) a una Fábrica en China</span><span class="sm-date">2026-09-04</span></a></li>
+<li><a href="/blog/es/como-afecta-moq-a-pequenos-negocios"><span class="sm-link-title">¿Cómo Afecta el Pedido Mínimo a un Negocio Pequeño?</span><span class="sm-date">2026-08-24</span></a></li>
+<li><a href="/blog/es/productos-mas-importados-china-mexico-guangzhou"><span class="sm-link-title">Productos que México Más Importa de China y Dónde se Hacen</span><span class="sm-date">2026-08-21</span></a></li>
+<li><a href="/blog/es/contenedor-completo-multiples-fabricas-china"><span class="sm-link-title">¿Puedo Llenar un Contenedor con Varias Fábricas Chinas?</span><span class="sm-date">2026-08-19</span></a></li>
+<li><a href="/blog/es/software-no-resuelve-productos-falsificados"><span class="sm-link-title">¿Puede un Software Frenar los Productos Falsificados?</span><span class="sm-date">2026-08-17</span></a></li>
+<li><a href="/blog/es/8-documentos-solicitar-fabricante-chino"><span class="sm-link-title">8 Documentos que Debe Pedir a su Fabricante en China</span><span class="sm-date">2026-08-06</span></a></li>
+<li><a href="/blog/es/6-verificaciones-calidad-autopartes-antes-embarque"><span class="sm-link-title">Refacciones de China: 6 Revisiones Antes de Embarcar</span><span class="sm-date">2026-08-04</span></a></li>
+<li><a href="/blog/es/diferencia-set-pieza-moq-alibaba"><span class="sm-link-title">Set vs Pieza en el MOQ de Alibaba: Cómo Comparar Precios</span><span class="sm-date">2026-08-01</span></a></li>
+<li><a href="/blog/es/cantidad-minima-de-pedido-importar-de-china"><span class="sm-link-title">MOQ en Importaciones de China: Cómo Negociar Mínimos</span><span class="sm-date">2026-07-29</span></a></li>
+<li><a href="/blog/es/agente-independiente-vs-empresa-sourcing"><span class="sm-link-title">Agente de Compras en China: ¿Independiente o Empresa?</span><span class="sm-date">2026-07-21</span></a></li>
+<li><a href="/blog/es/sourcing-transparente-alibaba-o-sourciavera"><span class="sm-link-title">Alibaba Directo o con Agente en China: Misma Transparencia</span><span class="sm-date">2026-07-18</span></a></li>
+<li><a href="/blog/es/lista-debida-diligencia-fabricante-china"><span class="sm-link-title">Cómo Elegir un Fabricante en China: Lista de Revisión</span><span class="sm-date">2026-07-16</span></a></li>
+<li><a href="/blog/es/verificacion-proveedores-china-mexico"><span class="sm-link-title">Verificación de Proveedores en China: Guía para México</span><span class="sm-date">2026-07-08</span></a></li>
+<li><a href="/blog/es/guia-estafas-piezas-led-alibaba"><span class="sm-link-title">Focos y Faros LED en Alibaba: Estafas y Errores Comunes</span><span class="sm-date">2026-07-03</span></a></li>
+<li><a href="/blog/es/importar-autopartes-led-china-guia"><span class="sm-link-title">Importar Autopartes LED de China a México: Guía Práctica</span><span class="sm-date">2026-06-30</span></a></li>
+<li><a href="/blog/es/squishies-mexico-por-mayoreo-china"><span class="sm-link-title">Squishies por Mayoreo desde China a México: Guía 2026</span><span class="sm-date">2026-06-27</span></a></li>
+<li><a href="/blog/es/glosario-terminos-verificacion"><span class="sm-link-title">Verificación, Auditoría o Inspección: ¿Cuál Necesita?</span><span class="sm-date">2026-06-26</span></a></li>
+<li><a href="/blog/es/empresas-inspeccion-china-comparativa-latinoamerica"><span class="sm-link-title">10 Empresas de Inspección en China Comparadas (2026)</span><span class="sm-date">2026-06-23</span></a></li>
+<li><a href="/blog/es/pedido-grande-capacidad-real-proveedor-china"><span class="sm-link-title">El Pedido de 480,000 USD Que Casi Quiebra a un Exportador</span><span class="sm-date">2026-06-22</span></a></li>
+<li><a href="/blog/es/estafa-alibaba"><span class="sm-link-title">Estafa en Alibaba China: Plan Real de 72 Horas por Monto</span><span class="sm-date">2026-06-19</span></a></li>
+  </ul>
+</section>
+    <section class="sm-sec" id="english-hub">
+  <div class="sm-sec-head">
+    <div>
+      <h2>Sección en Inglés (English Directory)</h2>
+      <p class="sm-sec-sub">Acceso rápido a las páginas principales en inglés y al mapa completo en idioma inglés.</p>
+    </div>
+    <span class="sm-count">8</span>
+  </div>
+  <ul class="sm-grid">
+<li><a href="/site-map"><span class="sm-link-title">Full English HTML Sitemap (All English Pages &amp; Blog Guides)</span></a></li>
+<li><a href="/"><span class="sm-link-title">Your On-the-Ground Trade Partner in China</span></a></li>
+<li><a href="/verification-services"><span class="sm-link-title">Factory Verification by Country</span></a></li>
+<li><a href="/china-sourcing-agent"><span class="sm-link-title">Spanish-Speaking China Sourcing Agent for Mexico &amp; LatAm</span></a></li>
+<li><a href="/inspection-standards"><span class="sm-link-title">Inspection Standards &amp; AQL Calculator</span></a></li>
+<li><a href="/sample-report"><span class="sm-link-title">Sample Factory Verification Report: What You Receive</span></a></li>
+<li><a href="/case-studies"><span class="sm-link-title">China Factory Verification Case Studies</span></a></li>
+<li><a href="/blog"><span class="sm-link-title">SourciaVera Blog — China Sourcing &amp; Supplier Verification</span></a></li>
+  </ul>
+</section>
+    <div class="sm-note">
+      <strong>Versiones técnicas para buscadores y lectores RSS:</strong>
+      <a href="/sitemap.xml">Sitemap XML</a> ·
+      <a href="/es/rss.xml">Feed RSS en Español</a> ·
+      <a href="/rss.xml">Feed RSS en Inglés</a> ·
+      <a href="/site-map">English HTML Sitemap</a>
+    </div>
+  </div>
+</main>
+<div class="sv-footer" role="contentinfo"><div class="sv-wrap sv-foot-grid"><div><a class="sv-logo" href="/es">Sourcia<span>Vera</span></a><p>Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta.</p><p>Con base en Guangzhou. Servicio en español e inglés. Solo cobramos al cliente: sin comisión de las fábricas.</p></div><div><div class="sv-foot-h">Servicios</div><ul class="sv-foot-list"><li><a href="/es/proceso-de-compra-china">Proceso de compra en China</a></li><li><a href="/es/verificacion-fabricas">Verificación de fábricas</a></li><li><a href="/es/verificacion-fabrica-videollamada-en-vivo">Verificación por videollamada</a></li><li><a href="/es/agente-de-compras-china">Agente de compras</a></li><li><a href="/es/supervision-fabricas-china">Supervisión de fábricas</a></li><li><a href="/es/lotes-pequenos">Lotes pequeños</a></li><li><a href="/es/verificacion-fabricas/mexico">Verificación para México</a></li><li><a href="/es/normas-de-inspeccion">Normas de inspección y AQL</a></li></ul></div><div><div class="sv-foot-h">Sitio</div><ul class="sv-foot-list"><li><a href="/blog/es">Blog</a></li><li><a href="/es/categorias">Categorías</a></li><li><a href="/es/about">Nosotros</a></li><li><a href="/es#faq">FAQ</a></li><li><a href="/es/contacto">Contacto</a></li><li><a href="/es/prensa">Prensa</a></li><li><a href="/es/imparcialidad">Imparcialidad</a></li><li><a href="/es/casos-de-exito">Casos de éxito</a></li><li><a href="/es/modelos-de-colaboracion">Modelos de colaboración</a></li><li><a href="/es/aliados">Aliados</a></li><li><a href="/es/mapa-del-sitio">Mapa del sitio</a></li></ul></div><div><div class="sv-foot-h">Síganos y escríbanos</div><a class="sv-foot-wa" href="https://wa.me/8613688057230" target="_blank" rel="noopener" data-wa-location="footer"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class="sv-brand"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> WhatsApp</a><div class="sv-social"><a href="https://www.youtube.com/@sourciavera" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 576 512" aria-hidden="true" focusable="false" class=""><path d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/></svg><span class="sr-only">YouTube</span></a><a href="https://www.instagram.com/sourciavera/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg><span class="sr-only">Instagram</span></a><a href="https://www.facebook.com/people/Sourciavera/61573330655140/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false" class=""><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"/></svg><span class="sr-only">Facebook</span></a><a href="https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg><span class="sr-only">LinkedIn</span></a><a href="https://www.pinterest.com/sourciavera/" target="_blank" rel="noopener" aria-label="Pinterest" title="Pinterest"><svg viewBox="0 0 496 512" aria-hidden="true" focusable="false" class=""><path d="M496 256c0 137-111 248-248 248-25.6 0-50.2-3.9-73.4-11.1 10.1-16.5 25.2-43.5 30.8-65 3-11.6 15.4-59 15.4-59 8.1 15.4 31.7 28.5 56.8 28.5 74.8 0 128.7-68.8 128.7-154.3 0-81.9-66.9-143.2-152.9-143.2-107 0-163.9 71.8-163.9 150.1 0 36.4 19.4 81.7 50.3 96.1 4.7 2.2 7.2 1.2 8.3-3.3.8-3.4 5-20.3 6.9-28.1.6-2.5.3-4.7-1.7-7.1-10.1-12.5-18.3-35.3-18.3-56.6 0-54.7 41.4-107.6 112-107.6 60.9 0 103.6 41.5 103.6 100.9 0 67.1-33.9 113.6-78 113.6-24.3 0-42.6-20.1-36.7-44.8 7-29.5 20.5-61.3 20.5-82.6 0-19-10.2-34.9-31.4-34.9-24.9 0-44.9 25.7-44.9 60.2 0 22 7.4 36.8 7.4 36.8s-24.5 103.8-29 123.2c-5 21.4-3 51.6-.9 71.2C65.4 450.9 0 361.1 0 256 0 119 111 8 248 8s248 111 248 248z"/></svg><span class="sr-only">Pinterest</span></a><a href="https://www.quora.com/profile/Miguel-Lopez-2706" target="_blank" rel="noopener" aria-label="Quora" title="Quora"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M440.5 386.7h-29.3c-1.5 13.5-10.5 30.8-33 30.8-20.5 0-35.3-14.2-49.5-35.8 44.2-34.2 74.7-87.5 74.7-153C403.5 111.2 306.8 32 205 32 105.3 32 7.3 111.7 7.3 228.7c0 134.1 131.3 221.6 249 189C276 451.3 302 480 351.5 480c81.8 0 90.8-75.3 89-93.3zM297 329.2C277.5 300 253.3 277 205.5 277c-30.5 0-54.3 10-69 22.8l12.2 24.3c6.2-3 13-4 19.8-4 35.5 0 53.7 30.8 69.2 61.3-10 3-20.7 4.2-32.7 4.2-75 0-107.5-53-107.5-156.7C97.5 124.5 130 71 205 71c76.2 0 108.7 53.5 108.7 157.7.1 41.8-5.4 75.6-16.7 100.5z"/></svg><span class="sr-only">Quora</span></a></div></div></div><div class="sv-foot-bar"><div class="sv-wrap"><div>© 2026 SourciaVera · Operado por Guangzhou Suwei Technology Co., Ltd. (广州溯微科技有限公司) · USCC: 91440106MAKQ9YUN8Q · Guangzhou, China</div><div class="sv-foot-links"><a href="/es/privacy" rel="nofollow">Política de Privacidad</a><a href="/es/terms" rel="nofollow">Términos de Servicio</a><a href="#" role="button" data-cc="show-preferencesModal">Configuración de cookies</a></div><button type="button" class="sv-top-btn" data-sv-top><svg class="sv-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7M12 19V5"/></svg><span>Volver arriba</span></button></div></div></div>
+<script type="module">
+import * as CookieConsent from 'https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.esm.js';
+CookieConsent.run({
+  guiOptions: { consentModal: { layout: 'bar', position: 'bottom' } },
+  categories: {
+    necessary: { enabled: true, readOnly: true },
+    analytics: {}
+  },
+  language: {
+    default: 'es',
+    translations: {
+      es: {
+        consentModal: {
+          title: 'Usamos cookies',
+          description: 'Usamos cookies para analizar el tráfico del sitio y mejorar su experiencia.',
+          acceptAllBtn: 'Aceptar Todo',
+          acceptNecessaryBtn: 'Rechazar Todo',
+          showPreferencesBtn: 'Gestionar Preferencias'
+        },
+        preferencesModal: {
+          title: 'Preferencias de Cookies',
+          acceptAllBtn: 'Aceptar Todo',
+          acceptNecessaryBtn: 'Rechazar Todo',
+          savePreferencesBtn: 'Guardar Preferencias',
+          closeIconLabel: 'Cerrar',
+          sections: [
+            { title: 'Cookies Necesarias', description: 'Requeridas para el correcto funcionamiento del sitio web.', linkedCategory: 'necessary' },
+            { title: 'Cookies de Análisis', description: 'Nos ayudan a entender cómo los visitantes usan nuestro sitio. Todos los datos son anonimizados.', linkedCategory: 'analytics' }
+          ]
+        }
+      }
+    }
+  }
+});
+</script>
+<script>document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){document.querySelector('nav').classList.remove('nav-open');});});</script>
+</body>
+</html>

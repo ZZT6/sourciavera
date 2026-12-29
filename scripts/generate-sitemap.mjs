@@ -56,6 +56,7 @@ const RULES = [
   [/^\/es\/verificacion-fabricas\/[^/]+$/, 'monthly', '0.6'],
   [/^\/(es\/)?categor(ies|ias)(\/.*)?$/, 'monthly', '0.7'],
   [/^\/(es\/)?(privacy|terms)$/, 'yearly', '0.3'],
+  [/^\/(site-map|es\/mapa-del-sitio)$/, 'weekly', '0.5'],
   [/^\/(es\/)?about$/, 'yearly', '0.7'],
   [/^\/(why-sourciavera|es\/why-sourciavera|es\/por-que-sourciavera)$/, 'yearly', '0.8'],
   [/^\/(small-batch|es\/small-batch|es\/lotes-pequenos)$/, 'monthly', '0.7'],
