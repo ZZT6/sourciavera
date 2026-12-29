@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<meta charset="UTF-8">
+<!-- Google tag (gtag.js): production hostname only, so previews, localhost and file:// are not counted -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  // Internal traffic flag: open any page with ?sv_internal=1 to mark this browser, ?sv_internal=0 to clear it (GA4 then gets traffic_type=internal).
+  var svInternal = false;
+  try {
+    var svQ = /[?&]sv_internal=([01])(?:&|#|$)/.exec(location.search);
+    if (svQ) { if (svQ[1] === '1') localStorage.setItem('sv_internal', '1'); else localStorage.removeItem('sv_internal'); svInternal = svQ[1] === '1'; }
+    else svInternal = localStorage.getItem('sv_internal') === '1';
+  } catch (e) { if (svQ && svQ[1] === '1') svInternal = true; }
+  if (location.hostname === 'sourciavera.com' || location.hostname === 'www.sourciavera.com') {
+    // Consent Mode by region (owner rule 2026-10-16, memory §137): EEA + UK + Switzerland start with analytics denied until Accept;
+    // every other region starts granted (banner still shown, Reject All stops collection at once). Ads stay denied everywhere.
+    var svEU = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH','BR'], svAd = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' }, svChoice = null;
+    try { var svM = document.cookie.match(/(?:^|; )cc_cookie=([^;]*)/); if (svM) svChoice = (JSON.parse(decodeURIComponent(svM[1])).categories || []).indexOf('analytics') > -1; } catch (e) {}
+    if (svChoice === null) {
+      gtag('consent', 'default', Object.assign({ analytics_storage: 'denied', region: svEU, wait_for_update: 500 }, svAd));
+      gtag('consent', 'default', Object.assign({ analytics_storage: 'granted' }, svAd));
+    } else {
+      gtag('consent', 'default', Object.assign({ analytics_storage: svChoice ? 'granted' : 'denied', wait_for_update: 500 }, svAd));
+      if (!svChoice) window['ga-disable-G-TV9FH98VZK'] = true;
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-TV9FH98VZK', svInternal ? { traffic_type: 'internal' } : {});
+    document.head.appendChild(Object.assign(document.createElement('script'), { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=G-TV9FH98VZK' }));
+  }
+</script>
+<script src="/js/sv-site.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Verificación de Fábricas en China para España | SourciaVera</title>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="description" content="Verificación de fábricas e inspección en China para importadores de España: 230V/50Hz, marcado CE, GPSR, GSXT y video sin editar en 48 h desde $49 USD.">
+<link rel="alternate" hreflang="es" href="https://sourciavera.com/es/verificacion-fabricas/espana">
+<link rel="alternate" hreflang="x-default" href="https://sourciavera.com/es/verificacion-fabricas/espana">
+<meta property="og:title" content="Verificación de Fábricas en China para España | SourciaVera">
+<meta property="og:description" content="Verificación de fábricas e inspección en China para importadores de España: 230V/50Hz, marcado CE, GPSR, GSXT y video sin editar en 48 h desde $49 USD.">
+<meta property="og:site_name" content="SourciaVera">
+<meta property="og:url" content="https://sourciavera.com/es/verificacion-fabricas/espana">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://sourciavera.com/og-image-es.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Verificación de Fábricas en China para España | SourciaVera">
+<meta name="twitter:description" content="Verificación de fábricas e inspección en China para importadores de España: 230V/50Hz, marcado CE, GPSR, GSXT y video sin editar en 48 h desde $49 USD.">
+<meta name="twitter:image" content="https://sourciavera.com/og-image-es.png">
+<link rel="canonical" href="https://sourciavera.com/es/verificacion-fabricas/espana">
+<link rel="alternate" type="application/rss+xml" title="SourciaVera Blog (Español)" href="https://sourciavera.com/es/rss.xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://sourciavera.com/es"},
+    {"@type": "ListItem", "position": 2, "name": "Servicios de Verificación", "item": "https://sourciavera.com/es/verificacion-fabricas"},
+    {"@type": "ListItem", "position": 3, "name": "España", "item": "https://sourciavera.com/es/verificacion-fabricas/espana"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://sourciavera.com/es/verificacion-fabricas/espana#service",
+      "name": "Verificación de fábricas e inspección en China para importadores de España",
+      "description": "Servicios independientes de verificación remota, consolidación de muestras, auditoría en fábrica e inspección previa al embarque (PSI/FAT) en China para empresas que importan a España y la Unión Europea.",
+      "url": "https://sourciavera.com/es/verificacion-fabricas/espana",
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://sourciavera.com/#organization",
+        "name": "SourciaVera",
+        "url": "https://sourciavera.com"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de verificación e inspección para España",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Revisión Remota de Proveedor en China (48 horas)"
+            },
+            "price": "49",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Consolidación de Muestras y Video Comparativo HD en Guangzhou"
+            },
+            "price": "199",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Verificación Presencial de Fábrica, FAT y Auditoría en China"
+            },
+            "price": "499",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "499",
+              "priceCurrency": "USD",
+              "unitText": "person-day"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Qué verifica SourciaVera en planta antes de exportar un pedido de China a España?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Comprobamos en sitio el registro GSXT (18 dígitos USCC), líneas de producción, especificación eléctrica 230V/50Hz con enchufe tipo F (Schuko) o C, etiquetado en español, trazabilidad GPSR, coherencia documental del marcado CE/DoC y muestreo ISO 2859-1 Nivel II con video sin editar e informe en 48 horas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Una verificación de fábrica en China reemplaza los ensayos CE, RoHS o RED de laboratorio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. La verificación presencial e inspección preembarque comprueban el estado real de la fábrica, las muestras y la correspondencia de certificados en origen, pero no sustituyen ensayos de laboratorio acreditado ISO/IEC 17025 ni la evaluación de un organismo notificado de la UE."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es el mejor horario para hacer una verificación en vivo desde España?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Guangzhou (UTC+8) lleva 7 horas de adelanto frente a España peninsular en horario de invierno (CET) y 6 horas en verano (CEST). Las visitas entre las 15:00 y 17:30 de China coinciden con las 08:00 a 11:30 en España, facilitando seguimiento en tiempo real por WhatsApp."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuánto cuesta verificar un proveedor chino antes de transferir el anticipo desde España?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La Revisión Remota de Proveedor cuesta $49 USD (informe escrito en 48 horas, 100 % acreditable a auditoría en sitio). La consolidación con video comparativo de 2 a 3 muestras en Guangzhou cuesta $199 USD, y la verificación presencial, FAT o auditoría en planta cuesta $499 USD por persona-día."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿SourciaVera gestiona el despacho aduanal en España ante la AEAT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Coordinamos el envío hasta su puerta; el despacho aduanal lo realiza un agente aduanal autorizado en su país. Antes del embarque revisamos que la factura comercial, lista de empaque, código HS y conocimiento de embarque coincidan para evitar bloqueos en puertos españoles."
+      }
+    }
+  ]
+}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--coral:#C93A1F;--yellow:#F5C842;--teal:#00796B;--navy:#0D2240;--white:#FFFDF8;--light:#FFF8F0;--muted:#6B6B6B;--border:#E8E0D5}
+body{background:var(--white);color:var(--navy);font-family:system-ui,sans-serif;font-weight:300;line-height:1.7}
+a{text-decoration:none}
+.breadcrumb{background:var(--navy);padding:0.6rem 3rem;border-top:1px solid rgba(255,255,255,0.08)}
+.breadcrumb a,.breadcrumb span{font-size:0.78rem;color:rgba(255,255,255,0.68)}
+.breadcrumb a:hover{color:var(--yellow)}
+.breadcrumb .sep{margin:0 0.5rem;color:rgba(255,255,255,0.6)}
+.breadcrumb .current{color:rgba(255,255,255,0.85)}
+.hero{background:var(--navy);padding:4.5rem 3rem;text-align:center}
+.hero-tag{display:inline-block;background:var(--coral);color:white;font-size:0.72rem;letter-spacing:0.15em;text-transform:uppercase;padding:0.3rem 0.8rem;margin-bottom:1.25rem;font-weight:500}
+.hero h1{font-size:clamp(1.8rem,3.5vw,2.75rem);line-height:1.15;font-weight:700;color:white;margin-bottom:1rem}
+.hero h1 span{color:var(--yellow)}
+.hero p{color:rgba(255,255,255,0.82);font-size:1rem;max-width:44rem;margin:0 auto 2rem;line-height:1.75}
+.pricing{padding:4rem 3rem;background:var(--white);text-align:center}
+.pricing h2{font-size:1.5rem;font-weight:700;color:var(--navy);margin-bottom:2rem}
+.price-row{display:flex;justify-content:center;gap:1.25rem;flex-wrap:wrap;max-width:68rem;margin:0 auto}
+.price-item{text-align:center;padding:1.4rem 1.6rem;border:1.5px solid var(--border);background:var(--white);min-width:13.5rem;flex:1 1 13.5rem}
+.price-val{font-size:1.35rem;font-weight:700;color:var(--coral);display:block;margin-bottom:0.3rem}
+.price-name{font-size:0.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.05em;display:block}
+.price-note{font-size:0.82rem;color:var(--muted);margin-top:0.4rem;line-height:1.5}
+span.sv-off{display:inline-flex;align-items:center;gap:0.4rem;background:#C93A1F;color:#fff;font-size:0.68rem;font-weight:600;line-height:1.2;padding:0.2rem 0.55rem;margin:0 0 0.45rem;border-radius:0.1875rem;text-align:left}
+span.sv-off b{color:#fff;font-size:0.82rem;font-weight:800}
+span.sv-off i{color:#fff;font-style:normal;opacity:0.95}
+.loc{background:var(--white);padding:4rem 3rem}.loc-in{max-width:60rem;margin:0 auto}
+.loc-tag{display:inline-block;background:var(--navy);color:#fff;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;padding:0.3rem 0.8rem;margin-bottom:1rem;font-weight:500}
+.loc h2{font-size:1.65rem;font-weight:700;color:var(--navy);margin:0 0 1rem;line-height:1.22}
+.loc h3{font-size:1.08rem;font-weight:700;color:var(--navy);margin:2rem 0 0.55rem}
+.loc p{color:var(--muted);font-size:0.95rem;line-height:1.85;margin:0 0 1rem}.loc a{color:var(--coral);text-decoration:underline}
+.loc-trap{background:var(--light);border-left:0.25rem solid var(--coral);padding:1rem 1.2rem;margin:1rem 0 1.5rem}.loc-trap p{margin:0;color:var(--navy)}
+.loc-q{border-left:0.25rem solid var(--teal);background:var(--light);padding:1rem 1.2rem;margin:0.8rem 0 1.2rem;color:var(--navy);font-size:0.95rem;line-height:1.75}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0.85rem 0 1.5rem}
+.loc .tbl{width:100%;border-collapse:collapse;font-size:0.88rem;min-width:34rem}
+.loc .tbl caption{caption-side:top;text-align:left;font-size:0.84rem;font-weight:600;color:var(--navy);margin-bottom:0.55rem}
+.loc .tbl th{background:var(--navy);color:#fff;text-align:left;padding:0.65rem 0.75rem;font-size:0.78rem;letter-spacing:0.03em}
+.loc .tbl td{padding:0.62rem 0.75rem;border-bottom:1px solid var(--border);color:var(--muted);vertical-align:top}
+.loc .tbl td:first-child{color:var(--navy);font-weight:600}
+.loc .tbl tr:nth-child(even) td{background:var(--light)}
+.loc-links{display:flex;flex-wrap:wrap;gap:0.65rem 1.4rem;margin:0.6rem 0 0}.loc-links a{font-size:0.92rem;font-weight:500}
+.faq-list{display:flex;flex-direction:column;gap:1rem;margin-top:1.1rem}
+.faq-card{border:1px solid var(--border);border-left:0.25rem solid var(--coral);background:#fff;padding:1.15rem 1.3rem}
+.faq-card h3{font-size:1rem;font-weight:700;color:var(--navy);margin:0 0 0.45rem}
+.faq-card p{color:var(--muted);font-size:0.92rem;line-height:1.75;margin:0}
+.sv-verified-note{font-size:0.84rem;color:var(--teal);font-weight:600;margin-top:-0.25rem;margin-bottom:1.25rem}
+.sv-disclaimer{font-size:0.8rem;color:var(--muted);margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--border)}
+.sv-ctry-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:0 auto 1.35rem;max-width:48rem}
+.sv-ctry-pill{display:inline-flex;align-items:center;font-size:.82rem;font-weight:600;color:#ffffff;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.24);border-radius:8px;padding:.32rem .65rem}
+.sv-ctry-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin:0 auto .95rem}
+.sv-ctry-wa{display:inline-flex;align-items:center;justify-content:center;gap:.48rem;background:#25D366;color:#0D2240;font-weight:800;font-size:.94rem;padding:.82rem 1.3rem;border-radius:10px;text-decoration:none;border:0;line-height:1.2;box-shadow:0 4px 14px rgba(37,211,102,.28)}
+.sv-ctry-wa:hover{filter:brightness(.95);color:#0D2240}
+.sv-ctry-wa svg{width:17px;height:17px;fill:#0D2240;flex-shrink:0}
+.sv-ctry-coral{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;background:#C93A1F;color:#ffffff;font-weight:700;font-size:.92rem;padding:.82rem 1.25rem;border-radius:10px;text-decoration:none;border:0;line-height:1.2}
+.sv-ctry-coral:hover{filter:brightness(.94);color:#ffffff}
+.sv-ctry-sub{font-size:.84rem;color:rgba(255,255,255,.82);margin:0}
+.sv-ctry-sub a{color:#ffffff;text-decoration:underline;font-weight:600}
+.sv-ctry-cta{background:#0D2240;color:#ffffff;padding:2.4rem 1.6rem;text-align:center;margin:2.25rem auto 0;max-width:60rem;border-radius:14px}
+.sv-ctry-cta h2{color:#ffffff;font-size:1.55rem;margin:0 0 .6rem;line-height:1.25}
+.sv-ctry-cta p{color:rgba(255,255,255,.88);max-width:44rem;margin:0 auto 1.25rem;font-size:.96rem;line-height:1.6}
+.sv-ctry-cta-foot{margin:.85rem 0 0;font-size:.82rem;color:rgba(255,255,255,.8)}
+.sv-ctry-cta-foot a{color:#ffffff;text-decoration:underline;font-weight:600}
+.sv-ctry-sticky{display:none}
+@media(max-width:768px){
+  .breadcrumb{padding:0.6rem 1.25rem}
+  .hero{padding:3rem 1.25rem}
+  .loc{padding:2.75rem 1.25rem}
+  .pricing{padding:2.75rem 1.25rem}
+}
+@media (max-width:900px){
+  body{padding-bottom:96px}
+  .sv-ctry-actions{flex-direction:column;align-items:stretch;max-width:24rem}
+  .sv-ctry-wa,.sv-ctry-coral{width:100%;text-align:center}
+  .sv-ctry-cta{margin:1.5rem 0 0;padding:1.6rem 1.1rem}
+  .sv-ctry-sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:990;background:#0D2240;border-top:2px solid #00796B;padding:.55rem .8rem;align-items:center;justify-content:space-between;gap:.55rem;box-shadow:0 -4px 18px rgba(18,25,38,.28)}
+  .sv-ctry-sticky-info{min-width:0;color:#ffffff;line-height:1.2}
+  .sv-ctry-sticky-info strong{display:block;font-size:.86rem;color:#ffffff}
+  .sv-ctry-sticky-info span{display:block;font-size:.71rem;color:rgba(255,255,255,.82);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sv-ctry-sticky-btns{display:flex;gap:.45rem;flex-shrink:0}
+  .sv-ctry-sticky .m-wa{display:inline-flex;align-items:center;gap:.32rem;background:#25D366;color:#0D2240;font-weight:800;font-size:.82rem;padding:.58rem .82rem;border-radius:8px;text-decoration:none;white-space:nowrap}
+  .sv-ctry-sticky .m-wa svg{width:15px;height:15px;fill:#0D2240}
+  .sv-ctry-sticky .m-go{display:inline-flex;align-items:center;background:#C93A1F;color:#ffffff;font-weight:700;font-size:.8rem;padding:.58rem .72rem;border-radius:8px;text-decoration:none;white-space:nowrap}
+}
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.css" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.css"></noscript>
+<style id="rem-scale">html{font-size:clamp(100%,1.25vw,150%)}input[type=checkbox],input[type=radio]{width:.8125rem;height:.8125rem}img.article-img{width:100%}</style>
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/roboto-slab-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/css/site.css?v=20261030"><script src="/js/sv-ui.js" defer></script>
+</head>
+<body>
+<div class="sv-header" role="banner" id="sv-header"><div class="sv-top"><div class="sv-wrap sv-top-in"><a class="sv-logo" href="/es">Sourcia<span>Vera</span></a><div class="sv-top-r"><div class="sv-lang"><a href="/verification-services" hreflang="en" lang="en">EN</a><a class="active" aria-current="true" lang="es">ES</a></div><a class="sv-wa-sm" href="https://wa.me/8613688057230?text=Hola%2C%20quiero%20verificar%20un%20proveedor%20en%20China%20para%20importar%20a%20Espa%C3%B1a." target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class="sv-brand"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg><span>WhatsApp</span></a><button type="button" class="sv-burger" aria-expanded="false" aria-controls="sv-menu" aria-label="Menú"><svg class="sv-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div></div></div><div class="sv-bar" role="navigation" aria-label="Principal"><div class="sv-wrap"><ul class="sv-menu" id="sv-menu"><li><a href="/es">Inicio</a></li><li class="has-dd"><a href="/es/categorias">Categorías</a><ul class="sv-dd"><li><a href="/es/categorias">Todas las categorías</a></li><li><a href="/es/categorias/construccion">Construcción y casas contenedor</a></li><li><a href="/es/categorias/equipos-industriales">Equipos industriales</a></li><li><a href="/es/categorias/empaques-bebidas">Empaques para bebidas</a></li><li><a href="/es/categorias/insignias-medallas-llaveros">Insignias, medallas y llaveros</a></li></ul></li><li class="has-dd"><a href="/es/verificacion-fabricas">Servicios</a><ul class="sv-dd"><li><a href="/es/proceso-de-compra-china">Proceso de compra en China</a></li><li><a href="/es/verificacion-fabricas">Verificación de fábricas</a></li><li><a href="/es/verificacion-fabrica-videollamada-en-vivo">Verificación por videollamada</a></li><li><a href="/es/agente-de-compras-china">Agente de compras</a></li><li><a href="/es/supervision-fabricas-china">Supervisión de fábricas</a></li><li><a href="/es/lotes-pequenos">Lotes pequeños</a></li></ul></li><li class="has-dd"><a href="/es/como-elegir">Recursos</a><ul class="sv-dd"><li><a href="/es/normas-de-inspeccion">Normas de inspección</a></li><li><a href="/es/informe-de-ejemplo">Informe de ejemplo</a></li><li><a href="/es/imparcialidad">Imparcialidad</a></li><li><a href="/es/como-elegir">Cómo elegir un proveedor</a></li><li><a href="/es/casos-de-exito">Casos de éxito</a></li><li><a href="/es/modelos-de-colaboracion">Modelos de colaboración</a></li></ul></li><li><a href="/blog/es">Blog</a></li><li><a href="/es/about">Nosotros</a></li><li><a href="/es#faq">FAQ</a></li><li><a href="/es/contacto">Contacto</a></li></ul></div></div></div>
+
+<div class="breadcrumb">
+  <a href="/es">Inicio</a><span class="sep">›</span>
+  <a href="/es/verificacion-fabricas">Servicios de Verificación</a><span class="sep">›</span>
+  <span class="current">España</span>
+</div>
+
+<section class="hero">
+  <div class="hero-tag">🇪🇸 Verificación de Fábricas e Inspección en China — España y UE</div>
+  <h1>Verificación de fábricas en China<br><span>para importadores de España.</span></h1>
+  <p>Verifique su proveedor chino en persona antes de pagar anticipo o saldo desde España: comprobamos registro GSXT, voltaje 230V/50Hz, enchufe Schuko tipo F, etiquetado GPSR/CE y calidad AQL con video sin editar desde <strong>$49 USD</strong> o <strong>$499/persona-día</strong>.</p>
+  <div class="sv-ctry-pills">
+    <span class="sv-ctry-pill">0 % comisión de fábrica · Base en Guangzhou</span>
+    <span class="sv-ctry-pill">$49 USD Revisión Remota (48 h)</span>
+    <span class="sv-ctry-pill">230V/50Hz · Schuko · Control CE/GPSR</span>
+    <span class="sv-ctry-pill">100 % acreditable a $499/persona-día</span>
+  </div>
+  <div class="sv-ctry-actions">
+    <a class="sv-ctry-wa" href="https://wa.me/8613688057230?text=Hola%20SourciaVera%2C%20importo%20desde%20China%20a%20Espa%C3%B1a%20y%20quiero%20cotizar%20Revisi%C3%B3n%20Remota%20%28%2449%29%20o%20Verificaci%C3%B3n%20en%20Sitio%20%28%24499%29." target="_blank" rel="noopener" data-wa-location="es-hero"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> Hablar por WhatsApp ($49 / $499)</a>
+    <a class="sv-ctry-coral" href="/es#remote-check-form">Solicitar Revisión Remota ($49) &rarr;</a>
+  </div>
+  <p class="sv-ctry-sub"><a href="/es/informe-de-ejemplo">Ver informe de ejemplo (10 secciones)</a> &middot; <a href="/blog/es/agente-de-compras-verificacion-fabricas-china-espana">Leer guía completa de compras para España &rarr;</a></p>
+</section>
+
+<!-- review_by: 2027-06-30 (recheck EU GPSR / CE / Battery Regulation (EU) 2023/1542 and Spanish AEAT VAT 21% import requirements) -->
+<section class="loc" id="local">
+  <div class="loc-in">
+    <div class="loc-tag">Inspección y Control en Origen · España y UE</div>
+    <h2>Qué verificamos en China antes de embarcar hacia España</h2>
+    <p class="sv-verified-note">Verificado al 2026-12-30 · SourciaVera es su socio independiente de compras y verificación en China.</p>
+    <p>Importar a España exige superar controles técnicos europeos mucho antes de que el contenedor toque Valencia, Algeciras, Barcelona o Bilbao. Una vez que la carga entra en inspección del SOIVRE o de la Agencia Tributaria (AEAT) sin marcado CE coherente, enchufe europeo o trazabilidad GPSR, corregir el lote en destino puede costar más que la mercancía. Por eso auditamos la fábrica y la mercancía directamente en planta en China.</p>
+
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <caption>Controles en fábrica en China específicos para importadores de España (verificado al 2026-12-30 · normativa oficial UE/AEAT)</caption>
+        <thead>
+          <tr>
+            <th>Área de control</th>
+            <th>Qué comprobamos físicamente en China</th>
+            <th>Riesgo evitado en España</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Identidad legal GSXT y banco</td>
+            <td>Licencia comercial china con código USCC de 18 dígitos, objeto social (fabricante vs. trading) y titular real de la cuenta receptora.</td>
+            <td>Evitar empresas fantasma, intermediarios ocultos y fraudes por cambio de cuenta bancaria (BEC).</td>
+          </tr>
+          <tr>
+            <td>Voltaje 230V / 50Hz y enchufe UE</td>
+            <td>Placa técnica real, prueba de encendido, cableado y clavija europea tipo F (Schuko) o tipo C; tolerancias con calibrador digital de 0,01 mm cuando aplica.</td>
+            <td>Rechazar lotes enviados por error en 110–127V/60Hz o enchufe americano.</td>
+          </tr>
+          <tr>
+            <td>Marcado CE, DoC y directivas UE</td>
+            <td>Coherencia entre modelo físico, placa CE, Declaración UE de Conformidad (DoC) e informes citados (LVD 2014/35/EU, EMC 2014/30/EU, RED 2014/53/EU, RoHS 2011/65/EU).</td>
+            <td>Detectar certificados de otros modelos, vencidos o emitidos por entidades no válidas antes de pagar el saldo.</td>
+          </tr>
+          <tr>
+            <td>GPSR (UE) 2023/988 y baterías</td>
+            <td>Etiqueta de lote/serie, datos de fabricante e importador o Persona Responsable en la UE, manual en español y reporte UN 38.3 / (UE) 2023/1542 para equipos con litio.</td>
+            <td>Retención de lotes de consumo, hostelería o electrónica por falta de etiquetado obligatorio UE.</td>
+          </tr>
+          <tr>
+            <td>Muestreo AQL y embalaje ISTA 1A</td>
+            <td>Inspección preembarque bajo ISO 2859-1 Nivel II (500+ lux a 50 cm), conteo de bultos, humedad y prueba de caída ISTA 1A (10 caídas en cartón de 9–19 kg cuando el cliente la aprueba).</td>
+            <td>Reducir merma por rotura en tránsito marítimo de 35–45 días y defectos en producción en masa.</td>
+          </tr>
+          <tr>
+            <td>Consistencia documental AEAT</td>
+            <td>Cruce línea por línea entre factura comercial, lista de empaque, peso bruto/neto, marcas de caja y borrador de B/L o Sea Waybill.</td>
+            <td>Evitar discrepancias en el DUA ante la AEAT, bloqueos de levante y demoras portuarias.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="loc-trap">
+      <p><strong>Límite técnico claro:</strong> Nuestra auditoría e inspección en planta comprueban hechos observables, funcionamiento real en video sin editar y coherencia documental en China. No sustituyen ensayos destructivos en laboratorio acreditado ISO/IEC 17025 ni la certificación emitida por un organismo notificado de la Unión Europea.</p>
+    </div>
+
+    <h3>Vocabulario técnico en España frente a Alibaba y Latinoamérica</h3>
+    <p>Un malentendido frecuente al comprar desde España en Alibaba ocurre con términos técnicos que significan algo distinto en español peninsular y latinoamericano. Adjunte siempre el término en inglés en su hoja de especificaciones:</p>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <caption>Referencia rápida de términos para especificaciones a fábricas chinas desde España</caption>
+        <thead>
+          <tr>
+            <th>En inglés (Alibaba / fábrica)</th>
+            <th>Uso habitual en España</th>
+            <th>Nota para evitar errores de compra</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Alloy wheels</td>
+            <td>llantas de aleación</td>
+            <td>En México/Colombia «llantas» significa neumáticos; especifique PCD, ET (offset) y buje en mm.</td>
+          </tr>
+          <tr>
+            <td>Tires</td>
+            <td>neumáticos / cubiertas</td>
+            <td>Indique medida completa, índice de carga/velocidad y homologación ECE cuando corresponda.</td>
+          </tr>
+          <tr>
+            <td>Auto spare parts</td>
+            <td>recambios / repuestos de coche</td>
+            <td>Incluya siempre referencia OEM exacta y fotografía comparativa de conectores y anclajes.</td>
+          </tr>
+          <tr>
+            <td>EU plug (Type F)</td>
+            <td>enchufe Schuko (tipo F)</td>
+            <td>Confirme 230V/50Hz y toma de tierra lateral en ficha técnica y muestra dorada.</td>
+          </tr>
+          <tr>
+            <td>Commercial invoice &amp; packing list</td>
+            <td>factura comercial y lista de bultos</td>
+            <td>Asegure que figure su número EORI español y el código TARIC/HS acordado con su transitario.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Ventaja horaria entre España y Guangzhou para verificación en vivo</h3>
+    <p>Guangzhou (UTC+8) lleva <strong>7 horas de adelanto</strong> sobre España peninsular en horario de invierno (CET, UTC+1) y <strong>6 horas en horario de verano</strong> (CEST, UTC+2). Una inspección programada de 15:00 a 17:30 hora de China se realiza entre las 08:00 y las 11:30 de la mañana en Madrid, Barcelona o Valencia, lo que permite revisar hallazgos con usted por WhatsApp durante su jornada laboral y recibir el informe completo con video sin editar en 48 horas.</p>
+
+    <h3>Puertos españoles, IVA 21 % y alcance puerta a puerta</h3>
+    <p>Los principales puertos de entrada marítima para contenedores procedentes de China hacia España son <strong>Valencia, Algeciras, Barcelona y Bilbao</strong>, además de los aeropuertos de Madrid-Barajas y Barcelona-El Prat para reposiciones urgentes. Con carácter general, la importación a la península tributa el arancel según partida TARIC más el <strong>IVA general del 21 %</strong> (con tipos reducidos según bien aplicable) y requiere número <strong>EORI</strong> activo ante la AEAT. Para profundizar en costes y pasos completos de compra, consulte nuestra <a href="/blog/es/agente-de-compras-verificacion-fabricas-china-espana">guía de agente de compras en China para España</a> y nuestra <a href="/blog/es/fob-exw-cif-ddp-cotizacion-proveedor-chino">comparativa de cotizaciones FOB, EXW, CIF y DDP</a>.</p>
+    <p>Coordinamos el envío hasta su puerta; el despacho aduanal lo realiza un agente aduanal autorizado en su país.</p>
+
+    <h3>Cuánto representa una verificación frente al valor de su pedido (Ilustrativo)</h3>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <caption>Referencia ilustrativa del peso de una verificación presencial ($499/persona-día) sobre el valor FOB del pedido (cálculo aritmético verificable)</caption>
+        <thead>
+          <tr>
+            <th>Valor FOB del pedido (USD)</th>
+            <th>Filtro remoto inicial</th>
+            <th>Verificación / FAT en sitio</th>
+            <th>Peso de $499 sobre el pedido (Ilustrativo)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>$10,000 USD</td>
+            <td>$49 USD (100 % acreditable)</td>
+            <td>$499 USD / persona-día</td>
+            <td>4.99 % del pedido</td>
+          </tr>
+          <tr>
+            <td>$30,000 USD</td>
+            <td>$49 USD (100 % acreditable)</td>
+            <td>$499 USD / persona-día</td>
+            <td>1.66 % del pedido</td>
+          </tr>
+          <tr>
+            <td>$50,000 USD</td>
+            <td>$49 USD (100 % acreditable)</td>
+            <td>$499 USD / persona-día</td>
+            <td>1.00 % del pedido</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Herramientas gratuitas y sectores frecuentes para clientes de España</h3>
+    <p>Además de <a href="/es/categorias/autopartes">autopartes y recambios</a>, <a href="/es/categorias/equipos-industriales">equipos industriales</a> y <a href="/es/categorias/construccion">materiales de construcción</a>, apoyamos proyectos B2B europeos de equipamiento para hoteles, terrazas y robótica comercial — como nuestras guías sobre <a href="/blog/es/ventiladores-bluetooth-inteligentes-pequenos-electrodomesticos-china">ventiladores inalámbricos silenciosos para terrazas de hoteles</a> y <a href="/blog/es/robots-reparto-exteriores-comerciales-china-guia-b2b">robots de reparto exteriores comerciales desde China</a>. También puede usar gratis y sin registro nuestra caja de herramientas de control de calidad:</p>
+    <div class="loc-links">
+      <a href="/es/normas-de-inspeccion#calculadora-aql">Calculadora AQL ISO 2859-1 gratis</a>
+      <a href="/es/informe-de-ejemplo">Informe de ejemplo (10 secciones PDF)</a>
+      <a href="/downloads/sourciavera-lista-verificacion-inspeccion-psi-es.pdf" target="_blank" rel="noopener">Checklist PSI en PDF gratis</a>
+      <a href="/es/casos-de-exito">Casos reales con video sin editar</a>
+      <a href="/es/modelos-de-colaboracion">Comparar modelos de colaboración</a>
+      <a href="/es/agente-de-compras-china">Servicio de agente de compras</a>
+      <a href="/es/supervision-fabricas-china">Supervisión de producción</a>
+    </div>
+  </div>
+</section>
+
+<section class="loc" id="faq" style="padding-top:1rem">
+  <div class="loc-in">
+    <div class="loc-tag">Preguntas Frecuentes · España</div>
+    <h2>Dudas frecuentes al verificar fábricas en China desde España</h2>
+    <div class="faq-list">
+      <div class="faq-card">
+        <h3>¿Qué verifica SourciaVera en planta antes de exportar un pedido de China a España?</h3>
+        <p>Comprobamos en sitio el registro GSXT (18 dígitos USCC), líneas de producción, especificación eléctrica 230V/50Hz con enchufe tipo F (Schuko) o C, etiquetado en español, trazabilidad GPSR, coherencia documental del marcado CE/DoC y muestreo ISO 2859-1 Nivel II con video sin editar e informe en 48 horas.</p>
+      </div>
+      <div class="faq-card">
+        <h3>¿Una verificación de fábrica en China reemplaza los ensayos CE, RoHS o RED de laboratorio?</h3>
+        <p>No. La verificación presencial e inspección preembarque comprueban el estado real de la fábrica, las muestras y la correspondencia de certificados en origen, pero no sustituyen ensayos de laboratorio acreditado ISO/IEC 17025 ni la evaluación de un organismo notificado de la UE.</p>
+      </div>
+      <div class="faq-card">
+        <h3>¿Cuál es el mejor horario para hacer una verificación en vivo desde España?</h3>
+        <p>Guangzhou (UTC+8) lleva 7 horas de adelanto frente a España peninsular en horario de invierno (CET) y 6 horas en verano (CEST). Las visitas entre las 15:00 y 17:30 de China coinciden con las 08:00 a 11:30 en España, facilitando seguimiento en tiempo real por WhatsApp.</p>
+      </div>
+      <div class="faq-card">
+        <h3>¿Cuánto cuesta verificar un proveedor chino antes de transferir el anticipo desde España?</h3>
+        <p>La Revisión Remota de Proveedor cuesta $49 USD (informe escrito en 48 horas, 100 % acreditable a auditoría en sitio). La consolidación con video comparativo de 2 a 3 muestras en Guangzhou cuesta $199 USD, y la verificación presencial, FAT o auditoría en planta cuesta $499 USD por persona-día.</p>
+      </div>
+      <div class="faq-card">
+        <h3>¿SourciaVera gestiona el despacho aduanal en España ante la AEAT?</h3>
+        <p>Coordinamos el envío hasta su puerta; el despacho aduanal lo realiza un agente aduanal autorizado en su país. Antes del embarque revisamos que la factura comercial, lista de empaque, código HS y conocimiento de embarque coincidan para evitar bloqueos en puertos españoles.</p>
+      </div>
+    </div>
+    <p class="sv-disclaimer">Nota informativa: Esta guía ofrece orientación operativa sobre verificación e inspección en China y no constituye asesoramiento jurídico, fiscal ni despacho aduanal en España o la Unión Europea. Consulte siempre con su representante aduanero o transitario autorizado los requisitos TARIC, SOIVRE e IVA vigentes para su partida.</p>
+  </div>
+</section>
+
+<section class="pricing">
+  <h2>Tarifas claras para importadores de España</h2>
+  <div class="price-row">
+    <div class="price-item">
+      <span class="price-val">$49 USD</span>
+      <span class="price-name">Revisión Remota (48 h)</span>
+      <p class="price-note">Registro GSXT, fabricante vs. trading y titular bancario. 100 % acreditable.</p>
+    </div>
+    <div class="price-item">
+      <span class="price-val">$199 USD</span>
+      <span class="price-name">Consolidación de Muestras</span>
+      <p class="price-note">2–3 muestras en Guangzhou con video comparativo HD sin editar. Acreditable a pedido.</p>
+    </div>
+    <div class="price-item">
+      <span class="sv-off"><b>$49 abono</b><i>de revisión remota</i></span>
+      <span class="price-val">$499 / persona-día</span>
+      <span class="price-name">Verificación en Planta / FAT / Auditoría</span>
+      <p class="price-note">Visita presencial con nosotros en cámara, video sin editar e informe en 48 h.</p>
+    </div>
+    <div class="price-item">
+      <span class="price-val">Cotización por Escrito</span>
+      <span class="price-name">Compras y Supervisión Completa</span>
+      <p class="price-note">Abastecimiento directo, PSI y seguimiento de producción. 0 % comisiones de fábricas.</p>
+    </div>
+  </div>
+  <div class="sv-ctry-cta">
+    <h2>Confirme su proveedor chino antes de transferir el anticipo desde España</h2>
+    <p>Empiece con una <strong>Revisión Remota de $49 USD</strong> en 48 horas (100 % acreditable) o programe una <strong>Verificación Presencial / PSI de $499/persona-día</strong> con video sin editar desde Guangzhou.</p>
+    <div class="sv-ctry-actions">
+      <a class="sv-ctry-wa" href="https://wa.me/8613688057230?text=Hola%20SourciaVera%2C%20importo%20a%20Espa%C3%B1a%20y%20quiero%20verificar%20un%20proveedor%20en%20China%20%28%2449%20remoto%20o%20%24499%20en%20sitio%29." target="_blank" rel="noopener" data-wa-location="es-bottom"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> Enviar proveedor por WhatsApp</a>
+      <a class="sv-ctry-coral" href="/es#contacto" data-service="verificacion-espana">Consultar gratis en español</a>
+    </div>
+    <p class="sv-ctry-cta-foot"><a href="/blog/es/anticipo-30-alibaba-vendedor-desaparecio-incinerador-shandong-panama">Leer caso real en Shandong</a> &middot; <a href="/es/imparcialidad">Declaración de imparcialidad (0 % comisión)</a></p>
+  </div>
+</section>
+
+<div class="sv-footer" role="contentinfo"><div class="sv-wrap sv-foot-grid"><div><a class="sv-logo" href="/es">Sourcia<span>Vera</span></a><p>Su equipo en China, de principio a fin: elegimos la fábrica, compramos, inspeccionamos en video sin editar —con nosotros en cámara— y coordinamos la entrega hasta su puerta.</p><p>Con base en Guangzhou. Servicio en español e inglés. Solo cobramos al cliente: sin comisión de las fábricas.</p></div><div><div class="sv-foot-h">Servicios</div><ul class="sv-foot-list"><li><a href="/es/proceso-de-compra-china">Proceso de compra en China</a></li><li><a href="/es/verificacion-fabricas">Verificación de fábricas</a></li><li><a href="/es/verificacion-fabrica-videollamada-en-vivo">Verificación por videollamada</a></li><li><a href="/es/agente-de-compras-china">Agente de compras</a></li><li><a href="/es/supervision-fabricas-china">Supervisión de fábricas</a></li><li><a href="/es/lotes-pequenos">Lotes pequeños</a></li><li><a href="/es/verificacion-fabricas/mexico">Verificación para México</a></li><li><a href="/es/normas-de-inspeccion">Normas de inspección y AQL</a></li></ul></div><div><div class="sv-foot-h">Sitio</div><ul class="sv-foot-list"><li><a href="/blog/es">Blog</a></li><li><a href="/es/categorias">Categorías</a></li><li><a href="/es/about">Nosotros</a></li><li><a href="/es#faq">FAQ</a></li><li><a href="/es/contacto">Contacto</a></li><li><a href="/es/prensa">Prensa</a></li><li><a href="/es/imparcialidad">Imparcialidad</a></li><li><a href="/es/casos-de-exito">Casos de éxito</a></li><li><a href="/es/modelos-de-colaboracion">Modelos de colaboración</a></li><li><a href="/es/aliados">Aliados</a></li><li><a href="/es/mapa-del-sitio">Mapa del sitio</a></li></ul></div><div><div class="sv-foot-h">Síganos y escríbanos</div><a class="sv-foot-wa" href="https://wa.me/8613688057230" target="_blank" rel="noopener" data-wa-location="footer"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class="sv-brand"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> WhatsApp</a><div class="sv-social"><a href="https://www.youtube.com/@sourciavera" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 576 512" aria-hidden="true" focusable="false" class=""><path d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/></svg><span class="sr-only">YouTube</span></a><a href="https://www.instagram.com/sourciavera/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg><span class="sr-only">Instagram</span></a><a href="https://www.facebook.com/people/Sourciavera/61573330655140/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 512 512" aria-hidden="true" focusable="false" class=""><path d="M512 256C512 114.6 397.4 0 256 0S0 114.6 0 256C0 376 82.7 476.8 194.2 504.5V334.2H141.4V256h52.8V222.3c0-87.1 39.4-127.5 125-127.5c16.2 0 44.2 3.2 55.7 6.4V172c-6-.6-16.5-1-29.6-1c-42 0-58.2 15.9-58.2 57.2V256h83.6l-14.4 78.2H287V510.1C413.8 494.8 512 386.9 512 256h0z"/></svg><span class="sr-only">Facebook</span></a><a href="https://www.linkedin.com/in/%E9%B9%8F-%E5%BC%A0-192465303" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg><span class="sr-only">LinkedIn</span></a><a href="https://www.pinterest.com/sourciavera/" target="_blank" rel="noopener" aria-label="Pinterest" title="Pinterest"><svg viewBox="0 0 496 512" aria-hidden="true" focusable="false" class=""><path d="M496 256c0 137-111 248-248 248-25.6 0-50.2-3.9-73.4-11.1 10.1-16.5 25.2-43.5 30.8-65 3-11.6 15.4-59 15.4-59 8.1 15.4 31.7 28.5 56.8 28.5 74.8 0 128.7-68.8 128.7-154.3 0-81.9-66.9-143.2-152.9-143.2-107 0-163.9 71.8-163.9 150.1 0 36.4 19.4 81.7 50.3 96.1 4.7 2.2 7.2 1.2 8.3-3.3.8-3.4 5-20.3 6.9-28.1.6-2.5.3-4.7-1.7-7.1-10.1-12.5-18.3-35.3-18.3-56.6 0-54.7 41.4-107.6 112-107.6 60.9 0 103.6 41.5 103.6 100.9 0 67.1-33.9 113.6-78 113.6-24.3 0-42.6-20.1-36.7-44.8 7-29.5 20.5-61.3 20.5-82.6 0-19-10.2-34.9-31.4-34.9-24.9 0-44.9 25.7-44.9 60.2 0 22 7.4 36.8 7.4 36.8s-24.5 103.8-29 123.2c-5 21.4-3 51.6-.9 71.2C65.4 450.9 0 361.1 0 256 0 119 111 8 248 8s248 111 248 248z"/></svg><span class="sr-only">Pinterest</span></a><a href="https://www.quora.com/profile/Miguel-Lopez-2706" target="_blank" rel="noopener" aria-label="Quora" title="Quora"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false" class=""><path d="M440.5 386.7h-29.3c-1.5 13.5-10.5 30.8-33 30.8-20.5 0-35.3-14.2-49.5-35.8 44.2-34.2 74.7-87.5 74.7-153C403.5 111.2 306.8 32 205 32 105.3 32 7.3 111.7 7.3 228.7c0 134.1 131.3 221.6 249 189C276 451.3 302 480 351.5 480c81.8 0 90.8-75.3 89-93.3zM297 329.2C277.5 300 253.3 277 205.5 277c-30.5 0-54.3 10-69 22.8l12.2 24.3c6.2-3 13-4 19.8-4 35.5 0 53.7 30.8 69.2 61.3-10 3-20.7 4.2-32.7 4.2-75 0-107.5-53-107.5-156.7C97.5 124.5 130 71 205 71c76.2 0 108.7 53.5 108.7 157.7.1 41.8-5.4 75.6-16.7 100.5z"/></svg><span class="sr-only">Quora</span></a></div></div></div><div class="sv-foot-bar"><div class="sv-wrap"><div>© 2026 SourciaVera · Operado por Guangzhou Suwei Technology Co., Ltd. (广州溯微科技有限公司) · USCC: 91440106MAKQ9YUN8Q · Guangzhou, China</div><div class="sv-foot-links"><a href="/es/privacy" rel="nofollow">Política de Privacidad</a><a href="/es/terms" rel="nofollow">Términos de Servicio</a><a href="#" role="button" data-cc="show-preferencesModal">Configuración de cookies</a></div><button type="button" class="sv-top-btn" data-sv-top><svg class="sv-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7M12 19V5"/></svg><span>Volver arriba</span></button></div></div></div>
+
+<script type="module">
+import * as CookieConsent from 'https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3.1.0/dist/cookieconsent.esm.js';
+CookieConsent.run({guiOptions:{consentModal:{layout:'bar',position:'bottom'}},onConsent:()=>{if(typeof gtag!=='undefined')gtag('consent','update',{analytics_storage:CookieConsent.acceptedCategory('analytics')?'granted':'denied'});},onChange:()=>{if(typeof gtag!=='undefined')gtag('consent','update',{analytics_storage:CookieConsent.acceptedCategory('analytics')?'granted':'denied'});},categories:{necessary:{enabled:true,readOnly:true},analytics:{autoClear:{cookies:[{name:/^(_ga|_gid)/}]}}},language:{default:'es',translations:{es:{consentModal:{title:'Usamos cookies',description:'Usamos cookies para analizar el tráfico.',acceptAllBtn:'Aceptar todo',acceptNecessaryBtn:'Solo necesarias',showPreferencesBtn:'Preferencias'},preferencesModal:{title:'Preferencias',acceptAllBtn:'Aceptar todo',acceptNecessaryBtn:'Solo necesarias',savePreferencesBtn:'Guardar',sections:[{title:'Necesarias',linkedCategory:'necessary'},{title:'Análisis',linkedCategory:'analytics'}]}}}}});
+</script>
+<div class="sv-ctry-sticky" role="region" aria-label="Acción rápida móvil">
+  <div class="sv-ctry-sticky-info"><strong>$49 remoto · $499 en sitio</strong><span>España · 230V/50Hz · CE/GPSR</span></div>
+  <div class="sv-ctry-sticky-btns">
+    <a class="m-wa" href="https://wa.me/8613688057230?text=Hola%20SourciaVera%2C%20importo%20a%20Espa%C3%B1a%20y%20quiero%20verificar%20mi%20proveedor%20en%20China%20%28%2449%20remoto%20o%20%24499%20en%20sitio%29." target="_blank" rel="noopener" data-wa-location="es-sticky"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> WhatsApp</a>
+    <a class="m-go" href="/es#remote-check-form">Solicitar $49</a>
+  </div>
+</div>
+</body>
+</html>
