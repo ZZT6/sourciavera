@@ -132,3 +132,4 @@ a16d7058  # 2026-12-26 3-pass audit: restore full body/header/footer/side-card/s
 9c8243a6 # defer review_by dates on 5 Mexico regulation pages (no body change)
 
 105e40286ffbcc01ea21b008a79008fa846ce8e2  # 2026-12-30 site-wide footer HTML sitemap links + Organization areaServed ES (no content change)
+d5b82dda3bf566844b2c564000776d372a0bf33c  # 2026-12-30 Organization sameAs ConnectAmericas sync only (no content change)
