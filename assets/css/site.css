@@ -661,3 +661,12 @@ html,body.sv2{overflow-x:clip}
 .sv-inline-proof img{display:block;width:100%;height:auto;max-width:100%}
 .sv-inline-proof figcaption{padding:10px 14px;font-size:13px;line-height:1.5;color:#475569;background:#f8fafc;border-top:1px solid #e2e8f0}
 @media(max-width:767px){.sv-inline-proof{margin:22px auto;border-radius:8px}.sv-inline-proof figcaption{padding:8px 12px;font-size:12.5px}}
+/* Accountability & sample-selection commitment block across blog posts */
+.sv-accountability{margin:28px 0;padding:22px 24px;background:#f7faf9;border:1px solid #d5e6e3;border-left:4px solid #00796B;border-radius:0 12px 12px 0;color:#1e293b}
+.sv-accountability-kicker{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#00796B;margin-bottom:6px}
+.sv-accountability-title{font-family:var(--font-head,system-ui,sans-serif);font-size:19px;line-height:1.35;font-weight:700;color:#0D2240;margin:0 0 12px}
+.sv-accountability p{margin:0 0 10px;font-size:15px;line-height:1.68;color:#1e293b}
+.sv-accountability ul{margin:8px 0 12px;padding-left:20px}
+.sv-accountability li{margin-bottom:7px;font-size:15px;line-height:1.62;color:#1e293b}
+.sv-accountability-quote{margin:12px 0 0;padding:11px 14px;background:#ffffff;border-left:3px solid #C93A1F;border-radius:0 8px 8px 0;font-size:15px;line-height:1.62;font-weight:600;color:#0D2240}
+@media(max-width:767px){.sv-accountability{padding:16px 15px;margin:22px 0}.sv-accountability-title{font-size:17px}.sv-accountability p,.sv-accountability li,.sv-accountability-quote{font-size:14.5px}}
