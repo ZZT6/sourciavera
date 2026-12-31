@@ -135,3 +135,4 @@ a16d7058  # 2026-12-26 3-pass audit: restore full body/header/footer/side-card/s
 d5b82dda3bf566844b2c564000776d372a0bf33c  # 2026-12-30 Organization sameAs ConnectAmericas sync only (no content change)
 d69b0bbf # global blog accountability & sample-selection block (235 posts)
 fae01160  # bulk ES nav Soluciones landing directory (169 pages)
+62bc6b9b  # sync ES nav Soluciones to 5 new industrial blogs
