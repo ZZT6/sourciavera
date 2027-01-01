@@ -535,8 +535,7 @@ html,body.sv2{overflow-x:clip}
 /* ---- wide screens (2026-10-31) ---- */
 .sv-logo{font-size:30px}
 .sv-top-in{min-height:76px}
-.sv-menu a{font-size:14px;padding:15px 22px}
-.sv-menu>li:first-child>a{padding-left:0}
+@media(min-width:1001px){.sv-menu>li>a{font-size:14px;padding:15px 22px}.sv-menu>li:first-child>a{padding-left:0}}
 .hero2{padding:56px 0 44px}
 .hero-grid{display:grid;grid-template-columns:55fr 45fr;gap:clamp(32px,4vw,72px);align-items:center}
 .hero2 h1{font-size:clamp(2.25rem,3.6vw,3.5rem);max-width:none}
@@ -562,7 +561,6 @@ html,body.sv2{overflow-x:clip}
   .intro-grid{grid-template-columns:1fr;gap:8px}
   .photo-grid{padding:0 16px 6px}
   .sv-logo{font-size:22px}.sv-top-in{min-height:60px}
-  .sv-menu>li:first-child>a{padding-left:24px}
   .photo-grid .photo-card{height:230px}
 }
 /* ---- forms layout (2026-10-31) ---- */
@@ -678,7 +676,7 @@ html,body.sv2{overflow-x:clip}
 .sv-menu .has-dd-mega.dd-open>.sv-dd-btn::after{transform:rotate(180deg)}
 .sv-menu .has-dd-mega:hover>.sv-dd-btn,.sv-menu .has-dd-mega:focus-within>.sv-dd-btn,.sv-menu .has-dd-mega.dd-open>.sv-dd-btn{color:var(--accent-light)}
 .sv-menu .has-dd-mega{position:static}
-.sv-dd-mega{display:none;position:absolute;left:16px;right:16px;top:100%;max-width:860px;background:var(--ink-deep);border-top:3px solid var(--accent);box-shadow:0 16px 34px rgba(0,0,0,.34);padding:16px 18px;z-index:350;color:#fff;box-sizing:border-box}
+.sv-dd-mega{display:none;position:absolute;left:clamp(20px,4vw,64px);right:clamp(20px,4vw,64px);top:100%;max-width:860px;background:var(--ink-deep);border-top:3px solid var(--accent);box-shadow:0 16px 34px rgba(0,0,0,.34);padding:16px 18px;z-index:350;color:#fff;box-sizing:border-box}
 .sv-menu .has-dd-mega:hover>.sv-dd-mega,.sv-menu .has-dd-mega:focus-within>.sv-dd-mega,.sv-menu .has-dd-mega.dd-open>.sv-dd-mega{display:grid;grid-template-columns:minmax(220px,280px) minmax(0,1fr);gap:18px}
 .sv-dd-col{min-width:0}
 .sv-dd-head{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#f5c249;padding:4px 10px 8px;margin-bottom:4px;border-bottom:1px solid rgba(255,255,255,.14)}
@@ -690,11 +688,11 @@ html,body.sv2{overflow-x:clip}
 .sv-dd-mega a.is-featured{background:rgba(201,58,31,.18);border-left:3px solid #C93A1F;font-weight:700;color:#fff;margin-bottom:4px}
 .sv-dd-mega a.is-featured:hover{background:rgba(201,58,31,.28);color:#fff}
 @media(min-width:1001px) and (max-width:1280px){
-  .sv-menu a,.sv-menu .sv-dd-btn{font-size:12.5px;padding:14px 12px;letter-spacing:.05em}
+  .sv-menu>li>a,.sv-menu .sv-dd-btn{font-size:12.5px;padding:14px 12px;letter-spacing:.05em}
 }
 @media(min-width:1281px){
   .sv-menu .sv-dd-btn{font-size:14px;padding:15px 18px}
-  .sv-menu a{padding:15px 18px}
+  .sv-menu>li>a{padding:15px 18px}
 }
 @media(max-width:1000px){
   .sv-menu .has-dd-mega{position:relative}
