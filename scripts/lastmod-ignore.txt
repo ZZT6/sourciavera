@@ -140,3 +140,4 @@ f533e6a6bf6aea5f2568fca08dfcc01976b28d97  # 2027-01-02 css/nav/a11y-only: sync S
 6d0fb0f4  # 2027-01-02 native Spanish B2B prose & readability rewrite across 8 latest ES blogs per docs/style-guide-es.md (no fact/price/date changes)
 a2cf61b3  # 2027-01-02 Wave 1 native Spanish B2B tone/readability rewrite across 60 ES blogs per docs/style-guide-es.md (no fact/price/date changes)
 e2aba74c  # 2027-01-02 Wave 2 native Spanish B2B tone/readability rewrite across remaining 49 ES blogs per docs/style-guide-es.md (no fact/price/date changes)
+996cb7f2  # 2027-01-02 Wave 3 native Western B2B tone/readability rewrite across first 62 EN blogs per docs/style-guide-en.md (no fact/price/date changes)
